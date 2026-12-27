@@ -1,0 +1,710 @@
+{
+  "source": "City and County of Denver / Corridor.json",
+  "axes": "District X east, Y south, metres",
+  "radius_m": 1.0,
+  "meaning": "Axis to outline in plan. No sidewalk widths, confirmed overhangs, ground-level walls, elevations or collision results.",
+  "station": "Metres along each original sidewalk record from its first vertex.",
+  "groups": [
+    {
+      "building_id": 1318703,
+      "outline_id": 2087269,
+      "label": "1318703",
+      "review": "Check the identity and base of this small mapped feature before adding a blocking volume.",
+      "sum_m": 1.6157,
+      "intervals": [
+        {
+          "walk_id": 689269,
+          "outline_id": 2087269,
+          "building_id": 1318703,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.93406,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            -78.9984,
+            644.6807
+          ],
+          "outline_xy": [
+            -78.487,
+            643.899
+          ],
+          "walk_uv": [
+            -366.3563,
+            254.0672
+          ],
+          "walk_lon_lat": [
+            -105.01022395,
+            39.75438876
+          ],
+          "station_m": 96.5995,
+          "from_m": 96.2424,
+          "to_m": 97.8581,
+          "length_m": 1.6157,
+          "interval_xy": [
+            [
+              -79.2972,
+              644.4852
+            ],
+            [
+              -77.9451,
+              645.3697
+            ]
+          ]
+        }
+      ],
+      "site": "A"
+    },
+    {
+      "building_id": 28964,
+      "outline_id": 2259806,
+      "label": "REI",
+      "review": "Check the closest REI corner, then follow the frontage back to the three-way sidewalk junction. Locate the wall base and any overhead edge separately.",
+      "sum_m": 27.4946,
+      "intervals": [
+        {
+          "walk_id": 776780,
+          "outline_id": 2259806,
+          "building_id": 28964,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.7618,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            -43.9469,
+            475.6685
+          ],
+          "outline_xy": [
+            -43.406,
+            476.205
+          ],
+          "walk_uv": [
+            -222.0615,
+            159.3427
+          ],
+          "walk_lon_lat": [
+            -105.00981435,
+            39.75590702
+          ],
+          "station_m": 21.3913,
+          "from_m": 0.0,
+          "to_m": 22.0391,
+          "length_m": 22.0391,
+          "interval_xy": [
+            [
+              -59.011,
+              490.856
+            ],
+            [
+              -43.4907,
+              475.2086
+            ]
+          ]
+        },
+        {
+          "walk_id": 720784,
+          "outline_id": 2259806,
+          "building_id": 28964,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.95196,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            -59.011,
+            490.856
+          ],
+          "outline_xy": [
+            -58.3292,
+            491.5204
+          ],
+          "walk_uv": [
+            -243.4526,
+            159.43
+          ],
+          "walk_lon_lat": [
+            -105.00999038,
+            39.75577059
+          ],
+          "station_m": 24.7405,
+          "from_m": 19.3335,
+          "to_m": 24.7405,
+          "length_m": 5.407,
+          "interval_xy": [
+            [
+              -62.8187,
+              494.6949
+            ],
+            [
+              -59.011,
+              490.856
+            ]
+          ]
+        },
+        {
+          "walk_id": 775609,
+          "outline_id": 2259806,
+          "building_id": 28964,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.95196,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            -59.011,
+            490.856
+          ],
+          "outline_xy": [
+            -58.3292,
+            491.5204
+          ],
+          "walk_uv": [
+            -243.4526,
+            159.43
+          ],
+          "walk_lon_lat": [
+            -105.00999038,
+            39.75577059
+          ],
+          "station_m": 0.0,
+          "from_m": 0.0,
+          "to_m": 0.0485,
+          "length_m": 0.0485,
+          "interval_xy": [
+            [
+              -59.011,
+              490.856
+            ],
+            [
+              -59.0406,
+              490.8176
+            ]
+          ]
+        }
+      ],
+      "site": "B"
+    },
+    {
+      "building_id": 30125,
+      "outline_id": 2272637,
+      "label": "30125",
+      "review": "Inspect the two branching sidewalk nodes. Five records approach the same structure. Check whether each branch actually reaches the building.",
+      "sum_m": 5.6745,
+      "intervals": [
+        {
+          "walk_id": 766850,
+          "outline_id": 2272637,
+          "building_id": 30125,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.59628,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            1.2873,
+            430.5075
+          ],
+          "outline_xy": [
+            1.708,
+            430.93
+          ],
+          "walk_uv": [
+            -158.1425,
+            159.3944
+          ],
+          "walk_lon_lat": [
+            -105.00928576,
+            39.7563127
+          ],
+          "station_m": 1.9041,
+          "from_m": 0.0,
+          "to_m": 2.9136,
+          "length_m": 2.9136,
+          "interval_xy": [
+            [
+              -0.062,
+              431.851
+            ],
+            [
+              1.587,
+              430.209
+            ],
+            [
+              1.725,
+              430.153
+            ],
+            [
+              1.872,
+              430.114
+            ],
+            [
+              2.025,
+              430.093
+            ],
+            [
+              2.156,
+              430.09
+            ]
+          ]
+        },
+        {
+          "walk_id": 747512,
+          "outline_id": 2272637,
+          "building_id": 30125,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.60681,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            -0.062,
+            431.851
+          ],
+          "outline_xy": [
+            0.3685,
+            432.2786
+          ],
+          "walk_uv": [
+            -160.0465,
+            159.3904
+          ],
+          "walk_lon_lat": [
+            -105.00930152,
+            39.75630063
+          ],
+          "station_m": 0.0,
+          "from_m": 0.0,
+          "to_m": 0.3932,
+          "length_m": 0.3932,
+          "interval_xy": [
+            [
+              -0.062,
+              431.851
+            ],
+            [
+              -0.3364,
+              431.5693
+            ]
+          ]
+        },
+        {
+          "walk_id": 776780,
+          "outline_id": 2272637,
+          "building_id": 30125,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.60681,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            -0.062,
+            431.851
+          ],
+          "outline_xy": [
+            0.3685,
+            432.2786
+          ],
+          "walk_uv": [
+            -160.0465,
+            159.3904
+          ],
+          "walk_lon_lat": [
+            -105.00930152,
+            39.75630063
+          ],
+          "station_m": 83.4067,
+          "from_m": 81.2011,
+          "to_m": 83.4067,
+          "length_m": 2.2056,
+          "interval_xy": [
+            [
+              -1.6246,
+              433.4077
+            ],
+            [
+              -0.062,
+              431.851
+            ]
+          ]
+        },
+        {
+          "walk_id": 745129,
+          "outline_id": 2272637,
+          "building_id": 30125,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.952,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            2.156,
+            430.09
+          ],
+          "outline_xy": [
+            1.708,
+            430.93
+          ],
+          "walk_uv": [
+            -157.233,
+            159.7135
+          ],
+          "walk_lon_lat": [
+            -105.00927561,
+            39.75631645
+          ],
+          "station_m": 0.0,
+          "from_m": 0.0,
+          "to_m": 0.1132,
+          "length_m": 0.1132,
+          "interval_xy": [
+            [
+              2.156,
+              430.09
+            ],
+            [
+              2.18,
+              430.091
+            ],
+            [
+              2.2685,
+              430.1018
+            ]
+          ]
+        },
+        {
+          "walk_id": 775817,
+          "outline_id": 2272637,
+          "building_id": 30125,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.952,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            2.156,
+            430.09
+          ],
+          "outline_xy": [
+            1.708,
+            430.93
+          ],
+          "walk_uv": [
+            -157.233,
+            159.7135
+          ],
+          "walk_lon_lat": [
+            -105.00927561,
+            39.75631645
+          ],
+          "station_m": 0.0,
+          "from_m": 0.0,
+          "to_m": 0.0489,
+          "length_m": 0.0489,
+          "interval_xy": [
+            [
+              2.156,
+              430.09
+            ],
+            [
+              2.1872,
+              430.0523
+            ]
+          ]
+        }
+      ],
+      "site": "C"
+    },
+    {
+      "building_id": 1318884,
+      "outline_id": 2087447,
+      "label": "1318884",
+      "review": "Check the projecting corner and both short sections. They lie on one sidewalk with a break between them.",
+      "sum_m": 14.5316,
+      "intervals": [
+        {
+          "walk_id": 736895,
+          "outline_id": 2087447,
+          "building_id": 1318884,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.33824,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            19.2716,
+            416.8345
+          ],
+          "outline_xy": [
+            19.574,
+            416.683
+          ],
+          "walk_uv": [
+            -135.7574,
+            162.443
+          ],
+          "walk_lon_lat": [
+            -105.0090756,
+            39.75643553
+          ],
+          "station_m": 3.1151,
+          "from_m": 2.1741,
+          "to_m": 15.8872,
+          "length_m": 13.7131,
+          "interval_xy": [
+            [
+              18.8501,
+              415.9931
+            ],
+            [
+              18.851,
+              415.995
+            ],
+            [
+              20.101,
+              418.49
+            ],
+            [
+              25.803,
+              423.708
+            ],
+            [
+              27.9687,
+              426.0519
+            ]
+          ]
+        },
+        {
+          "walk_id": 736895,
+          "outline_id": 2087447,
+          "building_id": 1318884,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.91243,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            35.0246,
+            432.5299
+          ],
+          "outline_xy": [
+            35.243,
+            431.644
+          ],
+          "walk_uv": [
+            -135.7167,
+            184.6803
+          ],
+          "walk_lon_lat": [
+            -105.00889151,
+            39.75629454
+          ],
+          "station_m": 25.6695,
+          "from_m": 25.2603,
+          "to_m": 26.0787,
+          "length_m": 0.8185,
+          "interval_xy": [
+            [
+              34.6272,
+              432.4319
+            ],
+            [
+              35.4219,
+              432.6279
+            ]
+          ]
+        }
+      ],
+      "site": "D"
+    },
+    {
+      "building_id": 32770,
+      "outline_id": 2299459,
+      "label": "32770",
+      "review": "Trace the wall along the diagonal walk. Check the closest corner and the rest of the long parallel section separately.",
+      "sum_m": 33.3218,
+      "intervals": [
+        {
+          "walk_id": 786012,
+          "outline_id": 2299459,
+          "building_id": 32770,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.4046,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            104.6461,
+            326.4508
+          ],
+          "outline_xy": [
+            104.929,
+            326.74
+          ],
+          "walk_uv": [
+            -11.4775,
+            158.9009
+          ],
+          "walk_lon_lat": [
+            -105.00807794,
+            39.75724746
+          ],
+          "station_m": 13.5457,
+          "from_m": 12.5288,
+          "to_m": 45.8506,
+          "length_m": 33.3218,
+          "interval_xy": [
+            [
+              105.3731,
+              325.7397
+            ],
+            [
+              81.5512,
+              349.0391
+            ]
+          ]
+        }
+      ],
+      "site": "E"
+    },
+    {
+      "building_id": 36712,
+      "outline_id": 2310253,
+      "label": "36712",
+      "review": "The nearest point is at the end of the sidewalk record. Check the continuation beyond this node and the preceding parallel run.",
+      "sum_m": 18.6758,
+      "intervals": [
+        {
+          "walk_id": 715693,
+          "outline_id": 2310253,
+          "building_id": 36712,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.67742,
+          "position": "endpoint",
+          "point_touch": false,
+          "walk_xy": [
+            158.154,
+            164.41
+          ],
+          "outline_xy": [
+            157.675,
+            164.889
+          ],
+          "walk_uv": [
+            140.9384,
+            82.1566
+          ],
+          "walk_lon_lat": [
+            -105.00745266,
+            39.75870309
+          ],
+          "station_m": 53.6535,
+          "from_m": 34.9777,
+          "to_m": 53.6535,
+          "length_m": 18.6758,
+          "interval_xy": [
+            [
+              171.5857,
+              177.386
+            ],
+            [
+              158.154,
+              164.41
+            ]
+          ]
+        }
+      ],
+      "site": "F"
+    },
+    {
+      "building_id": 1507993,
+      "outline_id": 2112691,
+      "label": "1507993",
+      "review": "Check the sustained offset along this frontage, including changes in the outline. One point measurement will miss most of the close approach.",
+      "sum_m": 36.4336,
+      "intervals": [
+        {
+          "walk_id": 741383,
+          "outline_id": 2112691,
+          "building_id": 1507993,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.62197,
+          "position": "interior",
+          "point_touch": false,
+          "walk_xy": [
+            194.474,
+            181.885
+          ],
+          "outline_xy": [
+            194.9153,
+            181.4467
+          ],
+          "walk_uv": [
+            154.2638,
+            120.1954
+          ],
+          "walk_lon_lat": [
+            -105.00702824,
+            39.75854611
+          ],
+          "station_m": 38.097,
+          "from_m": 18.0406,
+          "to_m": 54.4742,
+          "length_m": 36.4336,
+          "interval_xy": [
+            [
+              180.0749,
+              167.9235
+            ],
+            [
+              194.474,
+              181.885
+            ],
+            [
+              205.9908,
+              193.5288
+            ]
+          ]
+        }
+      ],
+      "site": "G"
+    },
+    {
+      "building_id": 41460,
+      "outline_id": 2315983,
+      "label": "41460",
+      "review": "Check where the 3.08 m walk stub ends. Its first node equals an outline vertex. Confirm the structure and any entrance before treating this as an obstruction.",
+      "sum_m": 1.0,
+      "intervals": [
+        {
+          "walk_id": 791612,
+          "outline_id": 2315983,
+          "building_id": 41460,
+          "kind": "Sidewalk",
+          "axis_offset_m": 0.0,
+          "position": "endpoint",
+          "point_touch": true,
+          "walk_xy": [
+            470.607,
+            -31.5
+          ],
+          "outline_xy": [
+            470.607,
+            -31.5
+          ],
+          "walk_uv": [
+            500.4053,
+            164.565
+          ],
+          "walk_lon_lat": [
+            -105.00380144,
+            39.76046297
+          ],
+          "station_m": 0.0,
+          "from_m": 0.0,
+          "to_m": 1.0,
+          "length_m": 1.0,
+          "interval_xy": [
+            [
+              470.607,
+              -31.5
+            ],
+            [
+              469.857,
+              -30.8386
+            ]
+          ]
+        }
+      ],
+      "site": "H"
+    }
+  ]
+}
