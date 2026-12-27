@@ -1,0 +1,2191 @@
+{
+  "kind": "synthetic",
+  "training_pairs": 3072,
+  "holdout_pairs_per_mode": 12288,
+  "selected_seconds": 10,
+  "development": {
+    "baseline": {
+      "trips": 164393,
+      "guest_served": 95189,
+      "guest_requests": 393216,
+      "windows": 121385,
+      "repeats": 5151,
+      "retries": 183545,
+      "wait_60s": 12002,
+      "last_fallback": 18514,
+      "total_wait_s": 1691316,
+      "worst_s": 228,
+      "repeat_per_1000": 42.4352,
+      "wait_60s_per_1000": 73.008,
+      "retries_per_1000": 1116.5013,
+      "last_fallback_per_1000": 112.6204,
+      "retained_reduction_pct": 0.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 15,
+          "mean": 0.004883,
+          "paired_95_per_schedule": [
+            -0.042618,
+            0.052383
+          ],
+          "higher": 438,
+          "equal": 2194,
+          "lower": 440
+        },
+        "wait_60s": {
+          "total": 11,
+          "mean": 0.003581,
+          "paired_95_per_schedule": [
+            -0.019822,
+            0.026983
+          ],
+          "higher": 296,
+          "equal": 2501,
+          "lower": 275
+        },
+        "trips": {
+          "total": -239,
+          "mean": -0.077799,
+          "paired_95_per_schedule": [
+            -0.110602,
+            -0.044997
+          ],
+          "higher": 194,
+          "equal": 2573,
+          "lower": 305
+        }
+      }
+    },
+    "variation": {
+      "trips": 164632,
+      "guest_served": 95174,
+      "guest_requests": 393216,
+      "windows": 121624,
+      "repeats": 2195,
+      "retries": 183614,
+      "wait_60s": 11991,
+      "last_fallback": 18593,
+      "total_wait_s": 1691859,
+      "worst_s": 228,
+      "repeat_per_1000": 18.0474,
+      "wait_60s_per_1000": 72.8352,
+      "retries_per_1000": 1115.2996,
+      "last_fallback_per_1000": 112.9367,
+      "retained_reduction_pct": 100.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -15,
+          "mean": -0.004883,
+          "paired_95_per_schedule": [
+            -0.052383,
+            0.042618
+          ],
+          "higher": 440,
+          "equal": 2194,
+          "lower": 438
+        },
+        "wait_60s": {
+          "total": -11,
+          "mean": -0.003581,
+          "paired_95_per_schedule": [
+            -0.026983,
+            0.019822
+          ],
+          "higher": 275,
+          "equal": 2501,
+          "lower": 296
+        },
+        "trips": {
+          "total": 239,
+          "mean": 0.077799,
+          "paired_95_per_schedule": [
+            0.044997,
+            0.110602
+          ],
+          "higher": 305,
+          "equal": 2573,
+          "lower": 194
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      }
+    },
+    "-5": {
+      "trips": 164672,
+      "guest_served": 95216,
+      "guest_requests": 393216,
+      "windows": 121664,
+      "repeats": 3365,
+      "retries": 183852,
+      "wait_60s": 12034,
+      "last_fallback": 18670,
+      "total_wait_s": 1693666,
+      "worst_s": 228,
+      "repeat_per_1000": 27.6581,
+      "wait_60s_per_1000": 73.0786,
+      "retries_per_1000": 1116.474,
+      "last_fallback_per_1000": 113.3769,
+      "retained_reduction_pct": 60.59,
+      "vs_baseline": {
+        "guest_served": {
+          "total": 27,
+          "mean": 0.008789,
+          "paired_95_per_schedule": [
+            -0.030676,
+            0.048254
+          ],
+          "higher": 316,
+          "equal": 2463,
+          "lower": 293
+        },
+        "wait_60s": {
+          "total": 32,
+          "mean": 0.010417,
+          "paired_95_per_schedule": [
+            -0.00931,
+            0.030144
+          ],
+          "higher": 207,
+          "equal": 2669,
+          "lower": 196
+        },
+        "trips": {
+          "total": 279,
+          "mean": 0.09082,
+          "paired_95_per_schedule": [
+            0.062601,
+            0.11904
+          ],
+          "higher": 251,
+          "equal": 2703,
+          "lower": 118
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 42,
+          "mean": 0.013672,
+          "paired_95_per_schedule": [
+            -0.018687,
+            0.046031
+          ],
+          "higher": 233,
+          "equal": 2628,
+          "lower": 211
+        },
+        "wait_60s": {
+          "total": 43,
+          "mean": 0.013997,
+          "paired_95_per_schedule": [
+            -0.001482,
+            0.029476
+          ],
+          "higher": 149,
+          "equal": 2810,
+          "lower": 113
+        },
+        "trips": {
+          "total": 40,
+          "mean": 0.013021,
+          "paired_95_per_schedule": [
+            -0.007887,
+            0.033928
+          ],
+          "higher": 125,
+          "equal": 2843,
+          "lower": 104
+        }
+      }
+    },
+    "0": {
+      "trips": 164681,
+      "guest_served": 95216,
+      "guest_requests": 393216,
+      "windows": 121673,
+      "repeats": 2986,
+      "retries": 183641,
+      "wait_60s": 12000,
+      "last_fallback": 18646,
+      "total_wait_s": 1692114,
+      "worst_s": 228,
+      "repeat_per_1000": 24.5412,
+      "wait_60s_per_1000": 72.8682,
+      "retries_per_1000": 1115.1317,
+      "last_fallback_per_1000": 113.225,
+      "retained_reduction_pct": 73.37,
+      "vs_baseline": {
+        "guest_served": {
+          "total": 27,
+          "mean": 0.008789,
+          "paired_95_per_schedule": [
+            -0.034107,
+            0.051685
+          ],
+          "higher": 372,
+          "equal": 2359,
+          "lower": 341
+        },
+        "wait_60s": {
+          "total": -2,
+          "mean": -0.000651,
+          "paired_95_per_schedule": [
+            -0.021796,
+            0.020494
+          ],
+          "higher": 217,
+          "equal": 2624,
+          "lower": 231
+        },
+        "trips": {
+          "total": 288,
+          "mean": 0.09375,
+          "paired_95_per_schedule": [
+            0.064017,
+            0.123483
+          ],
+          "higher": 277,
+          "equal": 2659,
+          "lower": 136
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 42,
+          "mean": 0.013672,
+          "paired_95_per_schedule": [
+            -0.012008,
+            0.039351
+          ],
+          "higher": 152,
+          "equal": 2784,
+          "lower": 136
+        },
+        "wait_60s": {
+          "total": 9,
+          "mean": 0.00293,
+          "paired_95_per_schedule": [
+            -0.009394,
+            0.015253
+          ],
+          "higher": 94,
+          "equal": 2895,
+          "lower": 83
+        },
+        "trips": {
+          "total": 49,
+          "mean": 0.015951,
+          "paired_95_per_schedule": [
+            -0.001079,
+            0.03298
+          ],
+          "higher": 89,
+          "equal": 2922,
+          "lower": 61
+        }
+      }
+    },
+    "5": {
+      "trips": 164692,
+      "guest_served": 95170,
+      "guest_requests": 393216,
+      "windows": 121684,
+      "repeats": 2709,
+      "retries": 183482,
+      "wait_60s": 11993,
+      "last_fallback": 18647,
+      "total_wait_s": 1690888,
+      "worst_s": 228,
+      "repeat_per_1000": 22.2626,
+      "wait_60s_per_1000": 72.8208,
+      "retries_per_1000": 1114.0918,
+      "last_fallback_per_1000": 113.2235,
+      "retained_reduction_pct": 82.72,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -19,
+          "mean": -0.006185,
+          "paired_95_per_schedule": [
+            -0.050206,
+            0.037836
+          ],
+          "higher": 390,
+          "equal": 2296,
+          "lower": 386
+        },
+        "wait_60s": {
+          "total": -9,
+          "mean": -0.00293,
+          "paired_95_per_schedule": [
+            -0.024803,
+            0.018944
+          ],
+          "higher": 235,
+          "equal": 2581,
+          "lower": 256
+        },
+        "trips": {
+          "total": 299,
+          "mean": 0.097331,
+          "paired_95_per_schedule": [
+            0.066109,
+            0.128553
+          ],
+          "higher": 292,
+          "equal": 2626,
+          "lower": 154
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": -4,
+          "mean": -0.001302,
+          "paired_95_per_schedule": [
+            -0.022866,
+            0.020262
+          ],
+          "higher": 92,
+          "equal": 2882,
+          "lower": 98
+        },
+        "wait_60s": {
+          "total": 2,
+          "mean": 0.000651,
+          "paired_95_per_schedule": [
+            -0.009599,
+            0.010901
+          ],
+          "higher": 60,
+          "equal": 2953,
+          "lower": 59
+        },
+        "trips": {
+          "total": 60,
+          "mean": 0.019531,
+          "paired_95_per_schedule": [
+            0.005862,
+            0.0332
+          ],
+          "higher": 67,
+          "equal": 2966,
+          "lower": 39
+        }
+      }
+    },
+    "10": {
+      "trips": 164632,
+      "guest_served": 95174,
+      "guest_requests": 393216,
+      "windows": 121624,
+      "repeats": 2195,
+      "retries": 183614,
+      "wait_60s": 11991,
+      "last_fallback": 18593,
+      "total_wait_s": 1691859,
+      "worst_s": 228,
+      "repeat_per_1000": 18.0474,
+      "wait_60s_per_1000": 72.8352,
+      "retries_per_1000": 1115.2996,
+      "last_fallback_per_1000": 112.9367,
+      "retained_reduction_pct": 100.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -15,
+          "mean": -0.004883,
+          "paired_95_per_schedule": [
+            -0.052383,
+            0.042618
+          ],
+          "higher": 440,
+          "equal": 2194,
+          "lower": 438
+        },
+        "wait_60s": {
+          "total": -11,
+          "mean": -0.003581,
+          "paired_95_per_schedule": [
+            -0.026983,
+            0.019822
+          ],
+          "higher": 275,
+          "equal": 2501,
+          "lower": 296
+        },
+        "trips": {
+          "total": 239,
+          "mean": 0.077799,
+          "paired_95_per_schedule": [
+            0.044997,
+            0.110602
+          ],
+          "higher": 305,
+          "equal": 2573,
+          "lower": 194
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      }
+    },
+    "15": {
+      "trips": 164632,
+      "guest_served": 95174,
+      "guest_requests": 393216,
+      "windows": 121624,
+      "repeats": 2195,
+      "retries": 183614,
+      "wait_60s": 11991,
+      "last_fallback": 18593,
+      "total_wait_s": 1691859,
+      "worst_s": 228,
+      "repeat_per_1000": 18.0474,
+      "wait_60s_per_1000": 72.8352,
+      "retries_per_1000": 1115.2996,
+      "last_fallback_per_1000": 112.9367,
+      "retained_reduction_pct": 100.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -15,
+          "mean": -0.004883,
+          "paired_95_per_schedule": [
+            -0.052383,
+            0.042618
+          ],
+          "higher": 440,
+          "equal": 2194,
+          "lower": 438
+        },
+        "wait_60s": {
+          "total": -11,
+          "mean": -0.003581,
+          "paired_95_per_schedule": [
+            -0.026983,
+            0.019822
+          ],
+          "higher": 275,
+          "equal": 2501,
+          "lower": 296
+        },
+        "trips": {
+          "total": 239,
+          "mean": 0.077799,
+          "paired_95_per_schedule": [
+            0.044997,
+            0.110602
+          ],
+          "higher": 305,
+          "equal": 2573,
+          "lower": 194
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      }
+    },
+    "20": {
+      "trips": 164632,
+      "guest_served": 95174,
+      "guest_requests": 393216,
+      "windows": 121624,
+      "repeats": 2195,
+      "retries": 183614,
+      "wait_60s": 11991,
+      "last_fallback": 18593,
+      "total_wait_s": 1691859,
+      "worst_s": 228,
+      "repeat_per_1000": 18.0474,
+      "wait_60s_per_1000": 72.8352,
+      "retries_per_1000": 1115.2996,
+      "last_fallback_per_1000": 112.9367,
+      "retained_reduction_pct": 100.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -15,
+          "mean": -0.004883,
+          "paired_95_per_schedule": [
+            -0.052383,
+            0.042618
+          ],
+          "higher": 440,
+          "equal": 2194,
+          "lower": 438
+        },
+        "wait_60s": {
+          "total": -11,
+          "mean": -0.003581,
+          "paired_95_per_schedule": [
+            -0.026983,
+            0.019822
+          ],
+          "higher": 275,
+          "equal": 2501,
+          "lower": 296
+        },
+        "trips": {
+          "total": 239,
+          "mean": 0.077799,
+          "paired_95_per_schedule": [
+            0.044997,
+            0.110602
+          ],
+          "higher": 305,
+          "equal": 2573,
+          "lower": 194
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      }
+    },
+    "25": {
+      "trips": 164632,
+      "guest_served": 95174,
+      "guest_requests": 393216,
+      "windows": 121624,
+      "repeats": 2195,
+      "retries": 183614,
+      "wait_60s": 11991,
+      "last_fallback": 18593,
+      "total_wait_s": 1691859,
+      "worst_s": 228,
+      "repeat_per_1000": 18.0474,
+      "wait_60s_per_1000": 72.8352,
+      "retries_per_1000": 1115.2996,
+      "last_fallback_per_1000": 112.9367,
+      "retained_reduction_pct": 100.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -15,
+          "mean": -0.004883,
+          "paired_95_per_schedule": [
+            -0.052383,
+            0.042618
+          ],
+          "higher": 440,
+          "equal": 2194,
+          "lower": 438
+        },
+        "wait_60s": {
+          "total": -11,
+          "mean": -0.003581,
+          "paired_95_per_schedule": [
+            -0.026983,
+            0.019822
+          ],
+          "higher": 275,
+          "equal": 2501,
+          "lower": 296
+        },
+        "trips": {
+          "total": 239,
+          "mean": 0.077799,
+          "paired_95_per_schedule": [
+            0.044997,
+            0.110602
+          ],
+          "higher": 305,
+          "equal": 2573,
+          "lower": 194
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      }
+    },
+    "30": {
+      "trips": 164632,
+      "guest_served": 95174,
+      "guest_requests": 393216,
+      "windows": 121624,
+      "repeats": 2195,
+      "retries": 183614,
+      "wait_60s": 11991,
+      "last_fallback": 18593,
+      "total_wait_s": 1691859,
+      "worst_s": 228,
+      "repeat_per_1000": 18.0474,
+      "wait_60s_per_1000": 72.8352,
+      "retries_per_1000": 1115.2996,
+      "last_fallback_per_1000": 112.9367,
+      "retained_reduction_pct": 100.0,
+      "vs_baseline": {
+        "guest_served": {
+          "total": -15,
+          "mean": -0.004883,
+          "paired_95_per_schedule": [
+            -0.052383,
+            0.042618
+          ],
+          "higher": 440,
+          "equal": 2194,
+          "lower": 438
+        },
+        "wait_60s": {
+          "total": -11,
+          "mean": -0.003581,
+          "paired_95_per_schedule": [
+            -0.026983,
+            0.019822
+          ],
+          "higher": 275,
+          "equal": 2501,
+          "lower": 296
+        },
+        "trips": {
+          "total": 239,
+          "mean": 0.077799,
+          "paired_95_per_schedule": [
+            0.044997,
+            0.110602
+          ],
+          "higher": 305,
+          "equal": 2573,
+          "lower": 194
+        }
+      },
+      "vs_variation": {
+        "guest_served": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "wait_60s": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        },
+        "trips": {
+          "total": 0,
+          "mean": 0,
+          "paired_95_per_schedule": [
+            0.0,
+            0.0
+          ],
+          "higher": 0,
+          "equal": 3072,
+          "lower": 0
+        }
+      }
+    }
+  },
+  "validation": {
+    "closures": {
+      "baseline": {
+        "trips": 657582,
+        "guest_served": 380436,
+        "guest_requests": 1572864,
+        "windows": 485550,
+        "repeats": 21304,
+        "retries": 731950,
+        "wait_60s": 47677,
+        "last_fallback": 73123,
+        "total_wait_s": 6755394,
+        "worst_s": 225,
+        "repeat_per_1000": 43.876,
+        "wait_60s_per_1000": 72.5035,
+        "retries_per_1000": 1113.0931,
+        "last_fallback_per_1000": 111.1998,
+        "retained_reduction_pct": 0.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 13,
+            "mean": 0.001058,
+            "paired_95_per_schedule": [
+              -0.023964,
+              0.02608
+            ],
+            "higher": 1912,
+            "equal": 8500,
+            "lower": 1876
+          },
+          "wait_60s": {
+            "total": -231,
+            "mean": -0.018799,
+            "paired_95_per_schedule": [
+              -0.030811,
+              -0.006787
+            ],
+            "higher": 1147,
+            "equal": 9841,
+            "lower": 1300
+          },
+          "trips": {
+            "total": -636,
+            "mean": -0.051758,
+            "paired_95_per_schedule": [
+              -0.067558,
+              -0.035958
+            ],
+            "higher": 878,
+            "equal": 10217,
+            "lower": 1193
+          }
+        }
+      },
+      "variation": {
+        "trips": 658218,
+        "guest_served": 380423,
+        "guest_requests": 1572864,
+        "windows": 486186,
+        "repeats": 9312,
+        "retries": 734758,
+        "wait_60s": 47908,
+        "last_fallback": 73575,
+        "total_wait_s": 6782285,
+        "worst_s": 216,
+        "repeat_per_1000": 19.1532,
+        "wait_60s_per_1000": 72.7844,
+        "retries_per_1000": 1116.2837,
+        "last_fallback_per_1000": 111.7791,
+        "retained_reduction_pct": 100.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": -13,
+            "mean": -0.001058,
+            "paired_95_per_schedule": [
+              -0.02608,
+              0.023964
+            ],
+            "higher": 1876,
+            "equal": 8500,
+            "lower": 1912
+          },
+          "wait_60s": {
+            "total": 231,
+            "mean": 0.018799,
+            "paired_95_per_schedule": [
+              0.006787,
+              0.030811
+            ],
+            "higher": 1300,
+            "equal": 9841,
+            "lower": 1147
+          },
+          "trips": {
+            "total": 636,
+            "mean": 0.051758,
+            "paired_95_per_schedule": [
+              0.035958,
+              0.067558
+            ],
+            "higher": 1193,
+            "equal": 10217,
+            "lower": 878
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        }
+      },
+      "10": {
+        "trips": 658218,
+        "guest_served": 380423,
+        "guest_requests": 1572864,
+        "windows": 486186,
+        "repeats": 9312,
+        "retries": 734758,
+        "wait_60s": 47908,
+        "last_fallback": 73575,
+        "total_wait_s": 6782285,
+        "worst_s": 216,
+        "repeat_per_1000": 19.1532,
+        "wait_60s_per_1000": 72.7844,
+        "retries_per_1000": 1116.2837,
+        "last_fallback_per_1000": 111.7791,
+        "retained_reduction_pct": 100.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": -13,
+            "mean": -0.001058,
+            "paired_95_per_schedule": [
+              -0.02608,
+              0.023964
+            ],
+            "higher": 1876,
+            "equal": 8500,
+            "lower": 1912
+          },
+          "wait_60s": {
+            "total": 231,
+            "mean": 0.018799,
+            "paired_95_per_schedule": [
+              0.006787,
+              0.030811
+            ],
+            "higher": 1300,
+            "equal": 9841,
+            "lower": 1147
+          },
+          "trips": {
+            "total": 636,
+            "mean": 0.051758,
+            "paired_95_per_schedule": [
+              0.035958,
+              0.067558
+            ],
+            "higher": 1193,
+            "equal": 10217,
+            "lower": 878
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        }
+      },
+      "0": {
+        "trips": 658384,
+        "guest_served": 380308,
+        "guest_requests": 1572864,
+        "windows": 486352,
+        "repeats": 12432,
+        "retries": 734897,
+        "wait_60s": 47918,
+        "last_fallback": 73585,
+        "total_wait_s": 6783995,
+        "worst_s": 216,
+        "repeat_per_1000": 25.5617,
+        "wait_60s_per_1000": 72.7812,
+        "retries_per_1000": 1116.2133,
+        "last_fallback_per_1000": 111.7661,
+        "retained_reduction_pct": 74.08,
+        "vs_baseline": {
+          "guest_served": {
+            "total": -128,
+            "mean": -0.010417,
+            "paired_95_per_schedule": [
+              -0.033136,
+              0.012303
+            ],
+            "higher": 1499,
+            "equal": 9231,
+            "lower": 1558
+          },
+          "wait_60s": {
+            "total": 241,
+            "mean": 0.019613,
+            "paired_95_per_schedule": [
+              0.008591,
+              0.030634
+            ],
+            "higher": 1084,
+            "equal": 10277,
+            "lower": 927
+          },
+          "trips": {
+            "total": 802,
+            "mean": 0.065267,
+            "paired_95_per_schedule": [
+              0.050913,
+              0.079621
+            ],
+            "higher": 1055,
+            "equal": 10580,
+            "lower": 653
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": -115,
+            "mean": -0.009359,
+            "paired_95_per_schedule": [
+              -0.022693,
+              0.003975
+            ],
+            "higher": 588,
+            "equal": 11106,
+            "lower": 594
+          },
+          "wait_60s": {
+            "total": 10,
+            "mean": 0.000814,
+            "paired_95_per_schedule": [
+              -0.005314,
+              0.006942
+            ],
+            "higher": 361,
+            "equal": 11580,
+            "lower": 347
+          },
+          "trips": {
+            "total": 166,
+            "mean": 0.013509,
+            "paired_95_per_schedule": [
+              0.005264,
+              0.021754
+            ],
+            "higher": 354,
+            "equal": 11664,
+            "lower": 270
+          }
+        }
+      },
+      "5": {
+        "trips": 658359,
+        "guest_served": 380372,
+        "guest_requests": 1572864,
+        "windows": 486327,
+        "repeats": 11387,
+        "retries": 735001,
+        "wait_60s": 47930,
+        "last_fallback": 73603,
+        "total_wait_s": 6784490,
+        "worst_s": 216,
+        "repeat_per_1000": 23.4143,
+        "wait_60s_per_1000": 72.8022,
+        "retries_per_1000": 1116.4137,
+        "last_fallback_per_1000": 111.7977,
+        "retained_reduction_pct": 82.76,
+        "vs_baseline": {
+          "guest_served": {
+            "total": -64,
+            "mean": -0.005208,
+            "paired_95_per_schedule": [
+              -0.028651,
+              0.018235
+            ],
+            "higher": 1632,
+            "equal": 8976,
+            "lower": 1680
+          },
+          "wait_60s": {
+            "total": 253,
+            "mean": 0.020589,
+            "paired_95_per_schedule": [
+              0.009194,
+              0.031985
+            ],
+            "higher": 1162,
+            "equal": 10123,
+            "lower": 1003
+          },
+          "trips": {
+            "total": 777,
+            "mean": 0.063232,
+            "paired_95_per_schedule": [
+              0.048276,
+              0.078189
+            ],
+            "higher": 1123,
+            "equal": 10439,
+            "lower": 726
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": -51,
+            "mean": -0.00415,
+            "paired_95_per_schedule": [
+              -0.0152,
+              0.0069
+            ],
+            "higher": 408,
+            "equal": 11475,
+            "lower": 405
+          },
+          "wait_60s": {
+            "total": 22,
+            "mean": 0.00179,
+            "paired_95_per_schedule": [
+              -0.003172,
+              0.006753
+            ],
+            "higher": 250,
+            "equal": 11806,
+            "lower": 232
+          },
+          "trips": {
+            "total": 141,
+            "mean": 0.011475,
+            "paired_95_per_schedule": [
+              0.004776,
+              0.018173
+            ],
+            "higher": 252,
+            "equal": 11861,
+            "lower": 175
+          }
+        }
+      }
+    },
+    "guests": {
+      "baseline": {
+        "trips": 752540,
+        "guest_served": 455577,
+        "guest_requests": 1572864,
+        "windows": 580508,
+        "repeats": 15604,
+        "retries": 162074,
+        "wait_60s": 2157,
+        "last_fallback": 132903,
+        "total_wait_s": 1501707,
+        "worst_s": 143,
+        "repeat_per_1000": 26.8799,
+        "wait_60s_per_1000": 2.8663,
+        "retries_per_1000": 215.3693,
+        "last_fallback_per_1000": 176.6059,
+        "retained_reduction_pct": 0.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": -323,
+            "mean": -0.026286,
+            "paired_95_per_schedule": [
+              -0.050267,
+              -0.002305
+            ],
+            "higher": 1264,
+            "equal": 9677,
+            "lower": 1347
+          },
+          "wait_60s": {
+            "total": 2,
+            "mean": 0.000163,
+            "paired_95_per_schedule": [
+              -0.0026,
+              0.002926
+            ],
+            "higher": 133,
+            "equal": 12026,
+            "lower": 129
+          },
+          "trips": {
+            "total": -852,
+            "mean": -0.069336,
+            "paired_95_per_schedule": [
+              -0.080226,
+              -0.058446
+            ],
+            "higher": 651,
+            "equal": 10485,
+            "lower": 1152
+          }
+        }
+      },
+      "variation": {
+        "trips": 753392,
+        "guest_served": 455900,
+        "guest_requests": 1572864,
+        "windows": 581360,
+        "repeats": 8494,
+        "retries": 162071,
+        "wait_60s": 2155,
+        "last_fallback": 133361,
+        "total_wait_s": 1502038,
+        "worst_s": 143,
+        "repeat_per_1000": 14.6106,
+        "wait_60s_per_1000": 2.8604,
+        "retries_per_1000": 215.1217,
+        "last_fallback_per_1000": 177.0141,
+        "retained_reduction_pct": 100.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 323,
+            "mean": 0.026286,
+            "paired_95_per_schedule": [
+              0.002305,
+              0.050267
+            ],
+            "higher": 1347,
+            "equal": 9677,
+            "lower": 1264
+          },
+          "wait_60s": {
+            "total": -2,
+            "mean": -0.000163,
+            "paired_95_per_schedule": [
+              -0.002926,
+              0.0026
+            ],
+            "higher": 129,
+            "equal": 12026,
+            "lower": 133
+          },
+          "trips": {
+            "total": 852,
+            "mean": 0.069336,
+            "paired_95_per_schedule": [
+              0.058446,
+              0.080226
+            ],
+            "higher": 1152,
+            "equal": 10485,
+            "lower": 651
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        }
+      },
+      "10": {
+        "trips": 753392,
+        "guest_served": 455900,
+        "guest_requests": 1572864,
+        "windows": 581360,
+        "repeats": 8494,
+        "retries": 162071,
+        "wait_60s": 2155,
+        "last_fallback": 133361,
+        "total_wait_s": 1502038,
+        "worst_s": 143,
+        "repeat_per_1000": 14.6106,
+        "wait_60s_per_1000": 2.8604,
+        "retries_per_1000": 215.1217,
+        "last_fallback_per_1000": 177.0141,
+        "retained_reduction_pct": 100.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 323,
+            "mean": 0.026286,
+            "paired_95_per_schedule": [
+              0.002305,
+              0.050267
+            ],
+            "higher": 1347,
+            "equal": 9677,
+            "lower": 1264
+          },
+          "wait_60s": {
+            "total": -2,
+            "mean": -0.000163,
+            "paired_95_per_schedule": [
+              -0.002926,
+              0.0026
+            ],
+            "higher": 129,
+            "equal": 12026,
+            "lower": 133
+          },
+          "trips": {
+            "total": 852,
+            "mean": 0.069336,
+            "paired_95_per_schedule": [
+              0.058446,
+              0.080226
+            ],
+            "higher": 1152,
+            "equal": 10485,
+            "lower": 651
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        }
+      },
+      "0": {
+        "trips": 753511,
+        "guest_served": 455918,
+        "guest_requests": 1572864,
+        "windows": 581479,
+        "repeats": 10037,
+        "retries": 161970,
+        "wait_60s": 2157,
+        "last_fallback": 133356,
+        "total_wait_s": 1501221,
+        "worst_s": 143,
+        "repeat_per_1000": 17.2612,
+        "wait_60s_per_1000": 2.8626,
+        "retries_per_1000": 214.9537,
+        "last_fallback_per_1000": 176.9795,
+        "retained_reduction_pct": 78.4,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 341,
+            "mean": 0.027751,
+            "paired_95_per_schedule": [
+              0.005511,
+              0.049991
+            ],
+            "higher": 1147,
+            "equal": 10099,
+            "lower": 1042
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              -0.002562,
+              0.002562
+            ],
+            "higher": 106,
+            "equal": 12071,
+            "lower": 111
+          },
+          "trips": {
+            "total": 971,
+            "mean": 0.07902,
+            "paired_95_per_schedule": [
+              0.068909,
+              0.089132
+            ],
+            "higher": 1070,
+            "equal": 10734,
+            "lower": 484
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 18,
+            "mean": 0.001465,
+            "paired_95_per_schedule": [
+              -0.009855,
+              0.012785
+            ],
+            "higher": 357,
+            "equal": 11606,
+            "lower": 325
+          },
+          "wait_60s": {
+            "total": 2,
+            "mean": 0.000163,
+            "paired_95_per_schedule": [
+              -0.001153,
+              0.001478
+            ],
+            "higher": 29,
+            "equal": 12229,
+            "lower": 30
+          },
+          "trips": {
+            "total": 119,
+            "mean": 0.009684,
+            "paired_95_per_schedule": [
+              0.004768,
+              0.0146
+            ],
+            "higher": 257,
+            "equal": 11856,
+            "lower": 175
+          }
+        }
+      },
+      "5": {
+        "trips": 753482,
+        "guest_served": 455871,
+        "guest_requests": 1572864,
+        "windows": 581450,
+        "repeats": 9438,
+        "retries": 161963,
+        "wait_60s": 2153,
+        "last_fallback": 133356,
+        "total_wait_s": 1500983,
+        "worst_s": 143,
+        "repeat_per_1000": 16.2318,
+        "wait_60s_per_1000": 2.8574,
+        "retries_per_1000": 214.9527,
+        "last_fallback_per_1000": 176.9863,
+        "retained_reduction_pct": 86.79,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 294,
+            "mean": 0.023926,
+            "paired_95_per_schedule": [
+              0.001064,
+              0.046787
+            ],
+            "higher": 1227,
+            "equal": 9925,
+            "lower": 1136
+          },
+          "wait_60s": {
+            "total": -4,
+            "mean": -0.000326,
+            "paired_95_per_schedule": [
+              -0.002985,
+              0.002334
+            ],
+            "higher": 115,
+            "equal": 12051,
+            "lower": 122
+          },
+          "trips": {
+            "total": 942,
+            "mean": 0.07666,
+            "paired_95_per_schedule": [
+              0.066279,
+              0.087042
+            ],
+            "higher": 1100,
+            "equal": 10649,
+            "lower": 539
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": -29,
+            "mean": -0.00236,
+            "paired_95_per_schedule": [
+              -0.011544,
+              0.006824
+            ],
+            "higher": 216,
+            "equal": 11870,
+            "lower": 202
+          },
+          "wait_60s": {
+            "total": -2,
+            "mean": -0.000163,
+            "paired_95_per_schedule": [
+              -0.00112,
+              0.000794
+            ],
+            "higher": 15,
+            "equal": 12255,
+            "lower": 18
+          },
+          "trips": {
+            "total": 90,
+            "mean": 0.007324,
+            "paired_95_per_schedule": [
+              0.003285,
+              0.011364
+            ],
+            "higher": 168,
+            "equal": 12008,
+            "lower": 112
+          }
+        }
+      }
+    },
+    "quiet": {
+      "baseline": {
+        "trips": 762689,
+        "guest_served": 0,
+        "guest_requests": 0,
+        "windows": 590657,
+        "repeats": 41482,
+        "retries": 0,
+        "wait_60s": 0,
+        "last_fallback": 57387,
+        "total_wait_s": 0,
+        "worst_s": 0,
+        "repeat_per_1000": 70.2303,
+        "wait_60s_per_1000": 0.0,
+        "retries_per_1000": 0.0,
+        "last_fallback_per_1000": 75.243,
+        "retained_reduction_pct": 0.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": -2716,
+            "mean": -0.221029,
+            "paired_95_per_schedule": [
+              -0.235554,
+              -0.206504
+            ],
+            "higher": 1241,
+            "equal": 8005,
+            "lower": 3042
+          }
+        }
+      },
+      "variation": {
+        "trips": 765405,
+        "guest_served": 0,
+        "guest_requests": 0,
+        "windows": 593373,
+        "repeats": 6835,
+        "retries": 0,
+        "wait_60s": 0,
+        "last_fallback": 57717,
+        "total_wait_s": 0,
+        "worst_s": 0,
+        "repeat_per_1000": 11.5189,
+        "wait_60s_per_1000": 0.0,
+        "retries_per_1000": 0.0,
+        "last_fallback_per_1000": 75.4071,
+        "retained_reduction_pct": 100.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 2716,
+            "mean": 0.221029,
+            "paired_95_per_schedule": [
+              0.206504,
+              0.235554
+            ],
+            "higher": 3042,
+            "equal": 8005,
+            "lower": 1241
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        }
+      },
+      "10": {
+        "trips": 765405,
+        "guest_served": 0,
+        "guest_requests": 0,
+        "windows": 593373,
+        "repeats": 6835,
+        "retries": 0,
+        "wait_60s": 0,
+        "last_fallback": 57717,
+        "total_wait_s": 0,
+        "worst_s": 0,
+        "repeat_per_1000": 11.5189,
+        "wait_60s_per_1000": 0.0,
+        "retries_per_1000": 0.0,
+        "last_fallback_per_1000": 75.4071,
+        "retained_reduction_pct": 100.0,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 2716,
+            "mean": 0.221029,
+            "paired_95_per_schedule": [
+              0.206504,
+              0.235554
+            ],
+            "higher": 3042,
+            "equal": 8005,
+            "lower": 1241
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          }
+        }
+      },
+      "0": {
+        "trips": 766324,
+        "guest_served": 0,
+        "guest_requests": 0,
+        "windows": 594292,
+        "repeats": 15323,
+        "retries": 0,
+        "wait_60s": 0,
+        "last_fallback": 58001,
+        "total_wait_s": 0,
+        "worst_s": 0,
+        "repeat_per_1000": 25.7836,
+        "wait_60s_per_1000": 0.0,
+        "retries_per_1000": 0.0,
+        "last_fallback_per_1000": 75.6873,
+        "retained_reduction_pct": 75.7,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 3635,
+            "mean": 0.295817,
+            "paired_95_per_schedule": [
+              0.281722,
+              0.309912
+            ],
+            "higher": 3280,
+            "equal": 8178,
+            "lower": 830
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 919,
+            "mean": 0.074788,
+            "paired_95_per_schedule": [
+              0.066378,
+              0.083199
+            ],
+            "higher": 1108,
+            "equal": 10741,
+            "lower": 439
+          }
+        }
+      },
+      "5": {
+        "trips": 766179,
+        "guest_served": 0,
+        "guest_requests": 0,
+        "windows": 594147,
+        "repeats": 12874,
+        "retries": 0,
+        "wait_60s": 0,
+        "last_fallback": 57991,
+        "total_wait_s": 0,
+        "worst_s": 0,
+        "repeat_per_1000": 21.668,
+        "wait_60s_per_1000": 0.0,
+        "retries_per_1000": 0.0,
+        "last_fallback_per_1000": 75.6886,
+        "retained_reduction_pct": 82.71,
+        "vs_baseline": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 3490,
+            "mean": 0.284017,
+            "paired_95_per_schedule": [
+              0.269826,
+              0.298208
+            ],
+            "higher": 3252,
+            "equal": 8131,
+            "lower": 905
+          }
+        },
+        "vs_variation": {
+          "guest_served": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "wait_60s": {
+            "total": 0,
+            "mean": 0,
+            "paired_95_per_schedule": [
+              0.0,
+              0.0
+            ],
+            "higher": 0,
+            "equal": 12288,
+            "lower": 0
+          },
+          "trips": {
+            "total": 774,
+            "mean": 0.062988,
+            "paired_95_per_schedule": [
+              0.055454,
+              0.070523
+            ],
+            "higher": 899,
+            "equal": 11056,
+            "lower": 333
+          }
+        }
+      }
+    }
+  }
+}
