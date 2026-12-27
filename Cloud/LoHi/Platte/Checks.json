@@ -1,0 +1,25 @@
+{
+  "streetM": 917.483,
+  "outlineRecords": 37,
+  "buildingIds": 30,
+  "sidewalkLines": 67,
+  "walkAxisTouches": [
+    [
+      791612,
+      41460
+    ]
+  ],
+  "holes": 3,
+  "minStreetAxisToBuildingM": 9.2567,
+  "minWalkAxisToBuildingM": 0.0,
+  "REI": {
+    "cityId": 28964,
+    "landmark": 24,
+    "cityHeightFt": 64,
+    "areaM2": 4774.97,
+    "parcelOverlapM2": 4676.92,
+    "recordInside": true,
+    "closestWalkAxisM": 0.762
+  },
+  "limits": "Plan only. Verify live terrain, stairs, sidewalk widths, entrances and traffic sightlines in Unreal."
+}
