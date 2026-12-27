@@ -1,0 +1,551 @@
+{
+  "city_map": {
+    "pedestrian_bridge_id": 393,
+    "excluded_vehicle_bridge_id": 394,
+    "ramp_id": 6127,
+    "concrete_width_m": 3.048,
+    "ramp_length_xy_m": 56.89693,
+    "grade_pct": null,
+    "bottom_xy": [
+      408.031,
+      63.223
+    ],
+    "upper_xy": [
+      413.827,
+      10.739
+    ],
+    "deck_head_xy": [
+      422.395,
+      6.956
+    ],
+    "approach_from_north_turn_deg": 125.44784,
+    "approach_from_south_turn_deg": 54.59132,
+    "endpoint_separation_m": 9.36599,
+    "through_trail_and_bridge_same_xy": [
+      432.14,
+      17.756
+    ],
+    "connected_in_z": null,
+    "deck_two_segments_m": 61.03728,
+    "game_to_city_ramp_toe_offset_m": 162.1914,
+    "game_to_city_deck_east_offset_m": 160.753
+  },
+  "game_reference": {
+    "pedestrian_anchor_count": 47,
+    "plan_length_m": 148.30375,
+    "upper_climb_U256_to_283_5_grade_pct": 6.61337,
+    "peak_pedestrian_segment_grade_pct": 6.62135,
+    "pivot_uvz": [
+      289.0,
+      194.45,
+      -14.878
+    ],
+    "turn_deg": 90.0,
+    "old_park_U_overshoot_m": 6.0,
+    "levels_at_crossing_uv": [
+      289.0,
+      202.88167
+    ],
+    "upper_anchor_interpolated_z_m": -14.86912,
+    "lower_anchor_interpolated_z_m": -17.83167,
+    "surface_height_difference_m": 2.96255,
+    "reported_static_margins_m": {
+      "lateral_m": 0.014,
+      "detail_m": 0.081,
+      "split_m": 0.204,
+      "step_m": 0.054
+    },
+    "rider_profile_source": "aggregate staged measures only",
+    "game_engine_ride_verified": false
+  },
+  "model": "2D swept start positions, nominal outbound heading. No physical replay.",
+  "trial_grid": [
+    {
+      "direction": "west_to_east",
+      "stride_m": 0.001,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 378,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "west_to_east",
+      "stride_m": 0.03,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 284,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "west_to_east",
+      "stride_m": 0.06,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 195,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "west_to_east",
+      "stride_m": 0.12,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 51,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "east_to_west",
+      "stride_m": 0.001,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 378,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "east_to_west",
+      "stride_m": 0.03,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 284,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "east_to_west",
+      "stride_m": 0.06,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 195,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    },
+    {
+      "direction": "east_to_west",
+      "stride_m": 0.12,
+      "grid_positions": 2109,
+      "arriving_inside": 1527,
+      "restart_outside": 51,
+      "inner_10cm_positions": 317,
+      "inner_10cm_outside": 0
+    }
+  ],
+  "examples": [
+    {
+      "direction": "west_to_east",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.001,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.539
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": -0.12,
+      "dv_m": -0.18,
+      "stride_m": 0.001,
+      "arrival_inside": true,
+      "restart_inside": false,
+      "front_distance_m": 0.09624,
+      "center_distance_m": 0.179,
+      "rear_distance_m": 0.71848
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.03,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.51
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": -0.12,
+      "dv_m": -0.18,
+      "stride_m": 0.03,
+      "arrival_inside": true,
+      "restart_inside": false,
+      "front_distance_m": 0.09497,
+      "center_distance_m": 0.15003,
+      "rear_distance_m": 0.68951
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.06,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.48
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": -0.12,
+      "dv_m": -0.18,
+      "stride_m": 0.06,
+      "arrival_inside": true,
+      "restart_inside": false,
+      "front_distance_m": 0.09365,
+      "center_distance_m": 0.12006,
+      "rear_distance_m": 0.65954
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.12,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.42
+    },
+    {
+      "direction": "west_to_east",
+      "du_m": -0.12,
+      "dv_m": -0.18,
+      "stride_m": 0.12,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.09102,
+      "center_distance_m": 0.06012,
+      "rear_distance_m": 0.59959
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.001,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.539
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.18,
+      "dv_m": 0.12,
+      "stride_m": 0.001,
+      "arrival_inside": true,
+      "restart_inside": false,
+      "front_distance_m": 0.10857,
+      "center_distance_m": 0.179,
+      "rear_distance_m": 0.71888
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.03,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.51
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.18,
+      "dv_m": 0.12,
+      "stride_m": 0.03,
+      "arrival_inside": true,
+      "restart_inside": false,
+      "front_distance_m": 0.10796,
+      "center_distance_m": 0.15001,
+      "rear_distance_m": 0.68989
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.06,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.48
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.18,
+      "dv_m": 0.12,
+      "stride_m": 0.06,
+      "arrival_inside": true,
+      "restart_inside": false,
+      "front_distance_m": 0.10733,
+      "center_distance_m": 0.12001,
+      "rear_distance_m": 0.65989
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.0,
+      "dv_m": 0.0,
+      "stride_m": 0.12,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.0,
+      "center_distance_m": 0.0,
+      "rear_distance_m": 0.42
+    },
+    {
+      "direction": "east_to_west",
+      "du_m": 0.18,
+      "dv_m": 0.12,
+      "stride_m": 0.12,
+      "arrival_inside": true,
+      "restart_inside": true,
+      "front_distance_m": 0.10606,
+      "center_distance_m": 0.06003,
+      "rear_distance_m": 0.59991
+    }
+  ],
+  "shifted_aim_uv": [
+    288.82,
+    194.63
+  ],
+  "shifted_sweeps": [
+    {
+      "yaw_error_deg": -4,
+      "rows": [
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.001,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.03,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.06,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.12,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.001,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.03,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.06,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.12,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        }
+      ]
+    },
+    {
+      "yaw_error_deg": 0,
+      "rows": [
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.001,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.03,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.06,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.12,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.001,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.03,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.06,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.12,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        }
+      ]
+    },
+    {
+      "yaw_error_deg": 4,
+      "rows": [
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.001,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.03,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.06,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "west_to_east",
+          "stride_m": 0.12,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.001,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.03,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.06,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        },
+        {
+          "direction": "east_to_west",
+          "stride_m": 0.12,
+          "grid_positions": 2109,
+          "arriving_inside": 2109,
+          "restart_outside": 0,
+          "inner_10cm_positions": 317,
+          "inner_10cm_outside": 0
+        }
+      ]
+    }
+  ]
+}

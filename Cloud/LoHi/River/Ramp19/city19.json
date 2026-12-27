@@ -1,0 +1,897 @@
+{
+  "axes": [
+    "east",
+    "south"
+  ],
+  "origin": [
+    -105.0093008,
+    39.76018
+  ],
+  "units": "m",
+  "sources": {
+    "Trails": {
+      "id": "8f9ab04f80024198aa74457014d803bd",
+      "title": "Trails and Sidewalks",
+      "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_PARKTRAILSWALKS_L/FeatureServer",
+      "layer": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_PARKTRAILSWALKS_L/FeatureServer/140",
+      "modified": 1797683854000,
+      "accessInformation": "The City and County of Denver",
+      "licenseInfo": "USE CONSTRAINTS \u2014 The City and County of Denver is not responsible and shall not be liable to any user or recipient for damages of any kind arising out of the use of data or information provided by the City and County of Denver, including the installation of the data or information, its use, or the results obtained from its use. ANY DATA OR INFORMATION PROVIDED BY THE City and County of Denver IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, AND THE RECIPIENT HEREBY WAIVES ANY AND ALL SUCH WARRANTIES, INCLUDING, BUT NOT LIMITED TO, ANY WARANTY AS TO THE ACCURACY OR COMPLETENESS OF THE INFORMATION AND THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Data or information provided by the City and County of Denver shall be used and relied upon only at the user's sole risk, and the user agrees to indemnify and hold harmless the City and County of Denver, its officials, officers and employees from any liability arising out of the use, reproduction or dissemination of the data or information provided. NOT FOR ENGINEERING PURPOSES."
+    },
+    "Bridges": {
+      "id": "3baa7e654681491e9612d7e398ad9915",
+      "title": "Denver Bridges and Retaining Walls",
+      "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_BRIDGE_A/FeatureServer",
+      "layer": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_BRIDGE_A/FeatureServer/129",
+      "modified": 1716922910000,
+      "accessInformation": "The City and County of Denver",
+      "licenseInfo": "USE CONSTRAINTS \u2014 The City and County of Denver is not responsible and shall not be liable to any user or recipient for damages of any kind arising out of the use of data or information provided by the City and County of Denver, including the installation of the data or information, its use, or the results obtained from its use. ANY DATA OR INFORMATION PROVIDED BY THE City and County of Denver IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, AND THE RECIPIENT HEREBY WAIVES ANY AND ALL SUCH WARRANTIES, INCLUDING, BUT NOT LIMITED TO, ANY WARANTY AS TO THE ACCURACY OR COMPLETENESS OF THE INFORMATION AND THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Data or information provided by the City and County of Denver shall be used and relied upon only at the user's sole risk, and the user agrees to indemnify and hold harmless the City and County of Denver, its officials, officers and employees from any liability arising out of the use, reproduction or dissemination of the data/information provided. NOT FOR ENGINEERING PURPOSES."
+    }
+  },
+  "Trails": {
+    "424": {
+      "OBJECTID": 424,
+      "LOCATION": "Commons Park",
+      "TRAIL_NAME": null,
+      "TYPE_CLASS": "Park Circulation",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 10,
+      "xy": [
+        [
+          461.78,
+          93.077
+        ],
+        [
+          458.532,
+          88.362
+        ],
+        [
+          458.317,
+          86.52
+        ],
+        [
+          458.222,
+          86.11
+        ],
+        [
+          458.172,
+          85.405
+        ],
+        [
+          458.155,
+          85.259
+        ],
+        [
+          458.082,
+          84.275
+        ],
+        [
+          458.094,
+          83.233
+        ],
+        [
+          458.029,
+          80.677
+        ],
+        [
+          458.064,
+          79.859
+        ],
+        [
+          458.081,
+          79.444
+        ],
+        [
+          458.095,
+          74.334
+        ],
+        [
+          458.037,
+          69.435
+        ],
+        [
+          458.008,
+          68.609
+        ],
+        [
+          458.01,
+          66.992
+        ],
+        [
+          457.895,
+          66.55
+        ],
+        [
+          457.912,
+          66.066
+        ],
+        [
+          457.678,
+          65.411
+        ],
+        [
+          457.707,
+          64.831
+        ],
+        [
+          457.759,
+          64.137
+        ],
+        [
+          457.903,
+          63.261
+        ],
+        [
+          458.106,
+          62.226
+        ],
+        [
+          458.401,
+          61.177
+        ],
+        [
+          458.414,
+          61.145
+        ],
+        [
+          458.954,
+          59.794
+        ],
+        [
+          460.479,
+          56.809
+        ],
+        [
+          461.483,
+          55.064
+        ],
+        [
+          461.514,
+          55.023
+        ],
+        [
+          464.542,
+          51.095
+        ]
+      ]
+    },
+    "426": {
+      "OBJECTID": 426,
+      "LOCATION": "Commons Park",
+      "TRAIL_NAME": "South Platte River Trail",
+      "TYPE_CLASS": "Regional",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 10,
+      "xy": [
+        [
+          484.009,
+          71.157
+        ],
+        [
+          464.542,
+          51.095
+        ]
+      ]
+    },
+    "2869": {
+      "OBJECTID": 2869,
+      "LOCATION": "South Platte River Greenway",
+      "TRAIL_NAME": "South Platte River Trail",
+      "TYPE_CLASS": "Regional",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 8,
+      "xy": [
+        [
+          485.428,
+          -35.166
+        ],
+        [
+          480.492,
+          -30.575
+        ],
+        [
+          479.33,
+          -29.514
+        ],
+        [
+          476.606,
+          -26.981
+        ],
+        [
+          473.99,
+          -24.602
+        ],
+        [
+          472.158,
+          -23.594
+        ],
+        [
+          469.59,
+          -21.618
+        ],
+        [
+          468.401,
+          -21.185
+        ],
+        [
+          466.8,
+          -20.524
+        ],
+        [
+          465.216,
+          -19.855
+        ],
+        [
+          462.978,
+          -17.988
+        ],
+        [
+          461.026,
+          -16.589
+        ],
+        [
+          460.939,
+          -16.498
+        ],
+        [
+          460.909,
+          -16.478
+        ],
+        [
+          455.325,
+          -10.686
+        ],
+        [
+          449.608,
+          -4.746
+        ],
+        [
+          449.425,
+          -4.556
+        ],
+        [
+          449.013,
+          -4.156
+        ],
+        [
+          448.56,
+          -3.685
+        ],
+        [
+          448.403,
+          -3.521
+        ],
+        [
+          447.242,
+          -2.114
+        ],
+        [
+          446.488,
+          -0.991
+        ],
+        [
+          445.543,
+          0.427
+        ],
+        [
+          443.341,
+          3.908
+        ],
+        [
+          442.354,
+          5.49
+        ],
+        [
+          441.367,
+          7.052
+        ],
+        [
+          440.22,
+          8.605
+        ],
+        [
+          439.57,
+          9.437
+        ],
+        [
+          439.173,
+          9.892
+        ],
+        [
+          438.771,
+          10.194
+        ],
+        [
+          437.935,
+          10.964
+        ],
+        [
+          437.418,
+          11.394
+        ],
+        [
+          437.304,
+          11.474
+        ],
+        [
+          436.841,
+          11.83
+        ],
+        [
+          436.346,
+          12.286
+        ],
+        [
+          435.907,
+          12.668
+        ],
+        [
+          435.439,
+          13.151
+        ],
+        [
+          435.025,
+          13.562
+        ],
+        [
+          434.75,
+          13.877
+        ],
+        [
+          434.7,
+          13.933
+        ],
+        [
+          434.532,
+          14.127
+        ],
+        [
+          432.14,
+          17.756
+        ],
+        [
+          430.034,
+          22.57
+        ],
+        [
+          429.848,
+          23.217
+        ],
+        [
+          429.794,
+          23.451
+        ],
+        [
+          429.699,
+          24.027
+        ],
+        [
+          429.32,
+          24.779
+        ],
+        [
+          428.541,
+          26.405
+        ],
+        [
+          427.764,
+          27.759
+        ],
+        [
+          425.766,
+          31.281
+        ],
+        [
+          423.999,
+          34.265
+        ],
+        [
+          423.558,
+          35.074
+        ],
+        [
+          422.028,
+          37.887
+        ],
+        [
+          420.702,
+          40.311
+        ],
+        [
+          420.486,
+          40.709
+        ],
+        [
+          418.806,
+          44.001
+        ],
+        [
+          417.615,
+          46.378
+        ],
+        [
+          417.01,
+          47.72
+        ],
+        [
+          415.26,
+          51.075
+        ],
+        [
+          413.422,
+          54.468
+        ],
+        [
+          411.57,
+          57.68
+        ],
+        [
+          409.696,
+          60.915
+        ],
+        [
+          408.031,
+          63.223
+        ],
+        [
+          406.399,
+          65.482
+        ],
+        [
+          404.7,
+          67.924
+        ],
+        [
+          402.962,
+          70.762
+        ],
+        [
+          402.727,
+          71.052
+        ],
+        [
+          401.454,
+          73.26
+        ],
+        [
+          400.181,
+          75.45
+        ],
+        [
+          399.799,
+          76.19
+        ],
+        [
+          398.968,
+          77.205
+        ],
+        [
+          398.551,
+          77.684
+        ],
+        [
+          397.845,
+          78.287
+        ],
+        [
+          397.018,
+          78.866
+        ],
+        [
+          395.873,
+          79.678
+        ],
+        [
+          394.806,
+          80.379
+        ],
+        [
+          393.839,
+          81.081
+        ],
+        [
+          392.873,
+          81.85
+        ],
+        [
+          391.94,
+          82.809
+        ],
+        [
+          390.809,
+          84.219
+        ],
+        [
+          388.865,
+          87.063
+        ],
+        [
+          386.986,
+          89.758
+        ],
+        [
+          383.867,
+          94.351
+        ],
+        [
+          379.887,
+          100.343
+        ],
+        [
+          376.126,
+          105.925
+        ]
+      ]
+    },
+    "2871": {
+      "OBJECTID": 2871,
+      "LOCATION": "South Platte River Greenway",
+      "TRAIL_NAME": "South Platte River Trail",
+      "TYPE_CLASS": "Regional",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 10,
+      "xy": [
+        [
+          464.542,
+          51.095
+        ],
+        [
+          468.539,
+          46.644
+        ],
+        [
+          468.782,
+          46.402
+        ],
+        [
+          469.463,
+          45.679
+        ],
+        [
+          471.316,
+          43.897
+        ],
+        [
+          473.8,
+          41.458
+        ],
+        [
+          474.107,
+          41.168
+        ],
+        [
+          475.027,
+          40.276
+        ],
+        [
+          475.301,
+          39.989
+        ],
+        [
+          475.668,
+          39.644
+        ],
+        [
+          477.358,
+          38.056
+        ],
+        [
+          478.231,
+          37.231
+        ],
+        [
+          483.72,
+          32.055
+        ],
+        [
+          489.534,
+          26.589
+        ],
+        [
+          490.439,
+          25.735
+        ],
+        [
+          491.903,
+          24.333
+        ],
+        [
+          493.035,
+          23.597
+        ],
+        [
+          494.211,
+          22.766
+        ],
+        [
+          495.256,
+          22.324
+        ],
+        [
+          497.567,
+          21.356
+        ],
+        [
+          499.492,
+          20.588
+        ],
+        [
+          499.764,
+          20.478
+        ],
+        [
+          501.302,
+          19.58
+        ],
+        [
+          506.119,
+          16.984
+        ],
+        [
+          508.285,
+          15.721
+        ],
+        [
+          510.567,
+          14.398
+        ],
+        [
+          515.321,
+          11.518
+        ],
+        [
+          516.188,
+          11.015
+        ],
+        [
+          517.828,
+          9.857
+        ],
+        [
+          519.625,
+          8.587
+        ],
+        [
+          523.742,
+          5.429
+        ],
+        [
+          524.091,
+          5.182
+        ],
+        [
+          524.796,
+          4.523
+        ],
+        [
+          526.852,
+          2.603
+        ],
+        [
+          528.848,
+          0.787
+        ],
+        [
+          528.851,
+          0.785
+        ],
+        [
+          533.817,
+          -3.855
+        ],
+        [
+          538.867,
+          -8.45
+        ],
+        [
+          540.285,
+          -9.774
+        ],
+        [
+          541.725,
+          -11.084
+        ],
+        [
+          548.061,
+          -17.003
+        ],
+        [
+          554.992,
+          -23.302
+        ]
+      ]
+    },
+    "2872": {
+      "OBJECTID": 2872,
+      "LOCATION": "South Platte River Greenway",
+      "TRAIL_NAME": "South Platte River Trail",
+      "TYPE_CLASS": "Access/Ramp",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 24,
+      "xy": [
+        [
+          464.542,
+          51.095
+        ],
+        [
+          432.14,
+          17.756
+        ]
+      ]
+    },
+    "6127": {
+      "OBJECTID": 6127,
+      "LOCATION": "South Platte River Greenway",
+      "TRAIL_NAME": "South Platte River Trail",
+      "TYPE_CLASS": "Access/Ramp",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 10,
+      "xy": [
+        [
+          408.031,
+          63.223
+        ],
+        [
+          406.005,
+          57.253
+        ],
+        [
+          405.742,
+          54.625
+        ],
+        [
+          407.031,
+          50.733
+        ],
+        [
+          415.106,
+          30.761
+        ],
+        [
+          418.44,
+          22.503
+        ],
+        [
+          418.97,
+          19.839
+        ],
+        [
+          418.625,
+          17.57
+        ],
+        [
+          417.686,
+          15.575
+        ],
+        [
+          413.827,
+          10.739
+        ]
+      ]
+    },
+    "6128": {
+      "OBJECTID": 6128,
+      "LOCATION": "South Platte River Greenway",
+      "TRAIL_NAME": "South Platte River Trail",
+      "TYPE_CLASS": "Access/Ramp",
+      "SURFACE_TYPE": "Concrete",
+      "WIDTH_FT": 24,
+      "xy": [
+        [
+          432.14,
+          17.756
+        ],
+        [
+          422.395,
+          6.956
+        ]
+      ]
+    }
+  },
+  "Bridges": {
+    "393": {
+      "OBJECTID": 393,
+      "STRUCTURE_NUM": "D-02-PR-060",
+      "BRIDGE_NAM": "19th Street Pedestrian Bridge over South Platte River",
+      "YEARBUILT": 1887,
+      "PRIMARY_ON": "Pedestrian",
+      "STRUCTURE_TYPE": "Minor",
+      "LENGTH_FT": 202,
+      "WIDTH_FT": 32,
+      "xy": [
+        [
+          [
+            426.767,
+            5.594
+          ],
+          [
+            419.804,
+            12.585
+          ],
+          [
+            420.409,
+            13.237
+          ],
+          [
+            442.056,
+            34.749
+          ],
+          [
+            463.626,
+            56.297
+          ],
+          [
+            470.591,
+            49.115
+          ],
+          [
+            462.416,
+            40.971
+          ],
+          [
+            440.769,
+            19.499
+          ],
+          [
+            426.767,
+            5.594
+          ]
+        ]
+      ]
+    },
+    "394": {
+      "OBJECTID": 394,
+      "STRUCTURE_NUM": "D-02-PR-062",
+      "BRIDGE_NAM": "19th Street over South Platte River",
+      "YEARBUILT": 1992,
+      "PRIMARY_ON": "Vehicular",
+      "STRUCTURE_TYPE": "Major",
+      "LENGTH_FT": 205.8,
+      "WIDTH_FT": 52,
+      "xy": [
+        [
+          [
+            454.786,
+            -25.079
+          ],
+          [
+            448.586,
+            -18.429
+          ],
+          [
+            444.529,
+            -14.134
+          ],
+          [
+            458.268,
+            6.302
+          ],
+          [
+            475.328,
+            31.607
+          ],
+          [
+            484.235,
+            44.873
+          ],
+          [
+            494.412,
+            34.5
+          ],
+          [
+            483.543,
+            18.167
+          ],
+          [
+            466.636,
+            -7.251
+          ],
+          [
+            454.786,
+            -25.079
+          ]
+        ]
+      ]
+    }
+  }
+}

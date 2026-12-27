@@ -4,6 +4,7 @@ These are separate development studies for the Unreal 5.9 project. None has been
 
 | Work | Start here | Decision for integration |
 |---|---|---|
+| Riverfront | [Commons Park to the north bend](River/README.md) | Compare the mapped walks, 19th Street replay and north reach with live terrain before integration. |
 | 15th Street bridge | [Geometry and alignment](Bridge/README.md) | Preserve the extra approach spans over the two displaced game trails. Compare the latest StreetData against the recovered profile. |
 | West 34th | [Four-address infill](Neighborhood/README.md) | Check the 2214 and 2220 boundary, trees and current terrain before replacing the generic shell. |
 | Casa Bonita | [Entrance study and patch](Casa/README.md) | Check the current letter emitter. The patch fixes eight backward-facing triangles in the recorded version. |

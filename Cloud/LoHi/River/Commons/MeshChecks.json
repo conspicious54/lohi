@@ -1,0 +1,73 @@
+{
+  "triangles": 116203,
+  "objects": 290,
+  "treeOriginsMatched": 271,
+  "walkAreaM2": 4032.078,
+  "minFaceAreaM2": 1.9749277271330357e-06,
+  "renderedCenterlineProbes": 3435,
+  "treesUnderTwoMetresFromPath": 0,
+  "padSeparate": true,
+  "routes": {
+    "Meadow loop": {
+      "lengthM": 692.03,
+      "targets": 582,
+      "minLateralClearanceM": 0.852,
+      "directions": [
+        -223,
+        -231,
+        232,
+        233,
+        -422,
+        420,
+        130,
+        129,
+        -224
+      ]
+    },
+    "Natural surface return": {
+      "lengthM": 730.73,
+      "targets": 615,
+      "minLateralClearanceM": 0.852,
+      "directions": [
+        224,
+        -129,
+        -131,
+        -420,
+        422,
+        -233,
+        -232,
+        -229,
+        228,
+        223
+      ]
+    },
+    "Spur 421 return": {
+      "lengthM": 150.06,
+      "targets": 127,
+      "minLateralClearanceM": 0.714,
+      "directions": [
+        421,
+        -421
+      ]
+    },
+    "Narrow walk 419 return": {
+      "lengthM": 144.3,
+      "targets": 123,
+      "minLateralClearanceM": 0.41,
+      "directions": [
+        -419,
+        419
+      ]
+    },
+    "East fork return": {
+      "lengthM": 343.03,
+      "targets": 287,
+      "minLateralClearanceM": 1.483,
+      "directions": [
+        -423,
+        423
+      ]
+    }
+  },
+  "routeTargets": 1734
+}

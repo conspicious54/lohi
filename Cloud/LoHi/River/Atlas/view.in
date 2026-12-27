@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>South Platte • LoHi field atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#183b36;font:15px/1.45 system-ui,sans-serif}
+header{background:#163b37;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 26px}
+b,small,.over,label{font-weight:650}small,.over,label{font-size:11px;letter-spacing:1.4px;text-transform:uppercase}header small{color:#c2e1d6}
+main{display:grid;grid-template-columns:362px 1fr;min-height:calc(100dvh - 54px)}
+aside{padding:24px 24px 8px;z-index:1}h1{font:normal 34px/1.03 Georgia,serif;letter-spacing:-1px;margin:4px 0 21px}h2{font:25px Georgia,serif;margin:13px 0 6px}
+.over,label{display:block;color:#537164}button,select,.choose{color:inherit;font:600 13px system-ui;background:#fff;border:1px solid #cad3c8;border-radius:8px;cursor:pointer;padding:10px 11px;max-width:100%;text-transform:none;letter-spacing:normal}button:hover,.choose:hover{background:#e3f0e6}button:focus-visible,select:focus-visible,.choose:focus-within{outline:3px solid #d59016}
+select{display:block;width:100%;margin:6px 0 13px}p,summary{color:#455f58;font-size:13px;margin:8px 0 12px}summary{cursor:pointer}
+.row{display:flex;justify-content:space-between;gap:6px;align-items:center;flex-wrap:wrap}
+.panel{border-top:1px solid #ced8cc;margin-top:17px;padding-top:16px}
+input[type=range]{width:100%;accent-color:#c84a2e;margin:10px 0}
+.choose{background:#175947;color:white;position:relative;overflow:hidden}.choose:hover{background:#104537}.choose input{opacity:0;position:absolute;inset:0;cursor:pointer;width:100%}
+#stats{font-size:13px;margin:10px 0;color:#056254}#pos,#distance{font-variant-numeric:tabular-nums}
+#map{position:relative;isolation:isolate;min-height:580px;overflow:hidden}
+canvas{height:100%;width:100%;position:absolute;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.legend,.controls,.scale{position:absolute;display:flex;align-items:center;gap:12px;box-shadow:0 2px 7px #10291e12;background:#fffef8ed;border-radius:9px;font:600 12px system-ui;padding:12px}
+.legend{left:17px;top:17px;flex-wrap:wrap;right:auto;max-width:calc(100% - 98px)}.legend span:before{display:inline-block;content:'';vertical-align:middle;width:17px;border-top:3px solid;margin-right:6px}
+.controls{top:17px;right:16px;flex-direction:column;gap:0;padding:3px}
+.controls button{border:none;font-size:21px;background:transparent}.controls button:hover{background:#e3f0e6}
+.scale{left:18px;bottom:16px}#ruler{height:7px;border:solid #1d3833;border-width:0 2px 2px}
+#north{position:absolute;right:25px;bottom:18px;text-align:center;font:bold 16px system-ui;color:#143a34;text-shadow:0 1px 5px white}
+@media(max-width:735px){header{padding:12px 14px}header small{font-size:9px}main{display:flex;flex-direction:column}aside{display:contents}#map{order:1;min-height:390px;height:56dvh}aside>section{padding:16px;margin:0!important}aside>section:nth-child(n+2){order:2}h1{font-size:28px;margin:3px 0 12px}select{margin:3px 0 6px}.legend{font-size:10px;gap:7px;padding:7px}}
+</style>
+<header><b>LoHi &nbsp; / &nbsp; Field atlas</b><small>Denver &nbsp; • &nbsp; Colorado</small></header>
+<main>
+<aside>
+<section>
+<div class="over">27 survey routes</div><h1>South Platte River</h1>
+<label for="pick">Route</label><select id="pick"></select>
+<div class="row"><b id="distance"></b><small id="source"></small></div>
+<input id="track" type="range" min="0" max="1000" step="any" value="0" aria-label="Distance from start">
+<div class="row"><span id="pos"></span><button id="reverse">Reverse</button><button id="fit">Fit route</button></div>
+</section>
+<section class="panel">
+<div class="over">Local comparison</div>
+<p>Overlay a game file to check which parts of the survey pass within 3 m of its routes. Data stays in this tab.</p>
+<div class="row"><label class="choose">Choose file<input id="file" type="file"></label><button id="clear" hidden>Clear</button></div>
+<div id="stats" role="status"></div><button id="missing" hidden>Next unmatched stretch</button>
+<details><summary>Supported inputs</summary><p>PlatteAtlas.html, PlatteWalks.json, Commons.paths, BikeLanes.inl, or a Platte walking target text file. Keep the original filename.</p></details>
+</section>
+<section class="panel">
+<div class="over">Field checks</div>
+<p>Seven locations need a closer look at the ground, water or street crossing.</p>
+<button id="gap">Inspect first site</button>
+<p id="gapnote" role="status"></p>
+<p>Denver Open Data · horizontal distances only. Confirm grades and crossings in Unreal.</p>
+</section>
+</aside>
+<div id="map">
+<canvas aria-label="Interactive survey map, north up"></canvas>
+<div class="legend"><span style="color:#be4028">Survey</span><span style="color:#747961">Trails</span><span style="color:#98520f">Check</span><span id="local" hidden style="color:#00695f">Local</span></div>
+<div class="controls"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="all" aria-label="Fit all routes" title="Fit all routes">⊞</button></div>
+<div class="scale"><div id="ruler"></div><span id="unit"></span></div><div id="north">↑<br>N</div>
+</div>
+</main>
+<script>
+'use strict'
+__INTAKE__
+__COMPARE__
+const A=__ATLAS__;
+const $=id=>document.getElementById(id), c=document.querySelector('canvas'), ctx=c.getContext('2d')
+let w,h,center,z,route,p,d,L,rev=false,local=[],lookup=null,miss=[],jump=-1,gap=-1,drag,serial=0
+const display=m=>m>=1000?(m/1000).toFixed(2)+' km':m.toFixed(1)+' m'
+function fit(points){
+ const xs=points.map(q=>q[0]),ys=points.map(q=>q[1]),x=Math.min(...xs),y=Math.min(...ys),X=Math.max(...xs),Y=Math.max(...ys)
+ center=[(x+X)/2,(y+Y)/2]
+ z=Math.min(16,.78*w/Math.max(12,X-x),.68*h/Math.max(12,Y-y));draw()
+}
+function draw(){
+ const g=ctx
+ g.setTransform(c.width/w,0,0,c.height/h,0,0)
+ g.fillStyle='#eae8dc';g.fillRect(0,0,w,h)
+ g.translate(w/2,h/2);g.scale(z,z);g.translate(-center[0],-center[1]);g.lineCap=g.lineJoin='round'
+ function path(a){g.moveTo(...a[0]);for(let i=1;i<a.length;i++)g.lineTo(...a[i])}
+ function line(a,col,width){g.beginPath();path(a);g.strokeStyle=col;g.lineWidth=width/z;g.stroke()}
+ function fill(rings,col){g.beginPath();rings.forEach(path);g.fillStyle=col;g.fill('evenodd')}
+ function dot(q,col,size){g.beginPath();g.arc(...q,size/z,0,Math.PI*2);g.fillStyle=col;g.fill()}
+ A.parks.forEach(r=>fill(r,'#c4d9b8'))
+ A.roads.forEach(([major,a])=>line(a,'#fffdf5',Math.max(1,z*(major?14:6))))
+ A.water.forEach(r=>fill(r,'#96c9d3'))
+ A.bridges.forEach(r=>fill(r,'#d5cfc1'))
+ A.buildings.forEach(([rei,r])=>fill(r,rei?'#b57b52':'#cabda8'))
+ A.trees.forEach(([x,y,pine])=>dot([x,y],pine?'#79a485':'#a1c69c',Math.max(.8,z*1.9)))
+ A.trails.forEach(([,b,a])=>line(a,'#868d75',Math.max(1.3,z*Math.max(.8,b*.42))))
+ fill([A.deck],'#807e76');fill([A.pad],'#949784');line(A.ramp,'#606664',2)
+ if(z>.23){
+  function labelAt(pts,txt){
+   const mean=i=>pts.reduce((sum,q)=>sum+q[i],0)/pts.length
+   g.save();g.translate(mean(0),mean(1));g.scale(1/z,1/z)
+   g.font='bold 11px system-ui';g.textAlign='center';g.lineWidth=4
+   g.strokeStyle='#ffffef';g.strokeText(txt,0,4);g.fillStyle='#34493c';g.fillText(txt,0,4);g.restore()
+  }
+  for(const [rei,rings] of A.buildings)if(rei)labelAt(rings[0],'REI')
+  if(z>.55)labelAt(A.deck,'15th St')
+ }
+ for(const row of local)line(row.p,'#008577',9)
+ line(p,'#fffdf5',7);line(p,'#d9482e',3.8)
+ for(const pair of A.gaps){for(const q of pair){dot(q,'#fffaf3',6);dot(q,'#b16b18',4);dot(q,'#fffaf3',1.8)}}
+ for(const q of [p[0],p.at(-1)]){dot(q,'#ba3824',6);dot(q,'white',3)}
+ const marker=along(p,d,L*Number($('track').value)/1000)
+ dot(marker,'white',10);dot(marker,'#173d38',7);dot(marker,'#ffcd78',3)
+ const size=[.5,1,2,5,10,20,50,100,200,500,1000,2000].filter(x=>x*z<=88).at(-1)||.5
+ $('ruler').style.width=size*z+'px';$('unit').textContent=size+' m'
+}
+function progress(follow=false){
+ const s=L*Number($('track').value)/1000
+ $('pos').textContent=display(s)
+ if(follow)center=along(p,d,s)
+ draw()
+}
+function compare(){
+ $('local').hidden=$('clear').hidden=!lookup
+ $('stats').textContent='';$('missing').hidden=true;jump=-1;miss=[]; $('missing').textContent='Next unmatched stretch'
+ if(!lookup)return
+ const r=scoreRoute(p,lookup)
+ miss=r.spans.filter(s=>!s.hit)
+ $('stats').textContent=local.length+(local.length===1?' local line · ':' local lines · ')+(100*r.within/L).toFixed(1)+'% nearby · '+display(L-r.within)+' unmatched'
+ $('missing').hidden=!miss.length
+}
+function select(reset=true){
+ route=A.routes[+$('pick').value]
+ p=rev?route.p.slice().reverse():route.p;d=positions(p);L=d.at(-1)
+ $('distance').textContent=display(L);$('source').textContent=route.group
+ $('track').value=reset?0:1000-Number($('track').value)
+ $('reverse').textContent=rev?'Forward':'Reverse'
+ $('gapnote').textContent=''
+ compare();fit(p);progress()
+}
+const groups=new Map()
+A.routes.forEach((r,i)=>{
+ if(!groups.has(r.group)){const el=document.createElement('optgroup');el.label=r.group;groups.set(r.group,el);$('pick').append(el)}
+ groups.get(r.group).append(new Option(r.name,i))
+})
+$('pick').onchange=()=>{rev=false;select()}
+$('reverse').onclick=()=>{rev=!rev;select(false)}
+$('track').oninput=()=>progress(true)
+$('fit').onclick=()=>fit(p)
+$('all').onclick=()=>fit(A.routes.flatMap(r=>r.p))
+function zoom(mult,x=w/2,y=h/2){
+ const v=Math.min(40,Math.max(.04,z*mult))
+ center=[center[0]+(x-w/2)*(1/z-1/v),center[1]+(y-h/2)*(1/z-1/v)]
+ z=v;draw()
+}
+$('plus').onclick=()=>zoom(1.5);$('minus').onclick=()=>zoom(1/1.5)
+c.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?.82:1.22,e.offsetX,e.offsetY)}
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,...center]}
+c.onpointermove=e=>{if(drag){center=[drag[2]+(drag[0]-e.clientX)/z,drag[3]+(drag[1]-e.clientY)/z];draw()}}
+c.onlostpointercapture=()=>drag=null
+$('gap').onclick=()=>{
+ gap=(gap+1)%A.gaps.length;const pair=A.gaps[gap];fit(pair)
+ $('gapnote').textContent='Site '+(gap+1)+' of '+A.gaps.length+' · '+dist(...pair).toFixed(3)+' m · '+A.reasons[gap]
+ $('gap').textContent='Inspect next site'
+}
+$('missing').onclick=()=>{
+ jump=(jump+1)%miss.length
+ const q=miss[jump];$('track').value=500*(q.from+q.to)/L
+ z=Math.max(z,Math.min(8,w/Math.max(10,q.to-q.from)*.7));progress(true)
+ $('missing').textContent='Next stretch · '+(jump+1)+' / '+miss.length
+}
+function clearFile(){
+ serial++;local=[];lookup=null;$('file').value='';compare();draw()
+}
+$('clear').onclick=clearFile
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ clearFile();const current=serial
+ try{
+  if(f.size>(f.name==='PlatteAtlas.html'?32:4)*1048576)throw Error('Input too large')
+  const text=await f.text();if(current!==serial)return
+  const rows=parseGameFile(f.name,text);lookup=lineIndex(rows);local=rows;compare();draw()
+ }catch(err){if(current===serial){clearFile();$('stats').textContent=err.message}}
+}
+function size(){
+ const rect=c.getBoundingClientRect(),ratio=Math.min(2,devicePixelRatio||1)
+ w=rect.width;h=rect.height;c.width=Math.round(w*ratio);c.height=Math.round(h*ratio)
+ if(p)draw()
+}
+size();$('pick').value=7;select()
+new ResizeObserver(()=>{if(Math.abs(w-c.clientWidth)>.5||Math.abs(h-c.clientHeight)>.5)size()}).observe(c)
+</script>
+</html>

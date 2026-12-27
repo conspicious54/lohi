@@ -1,0 +1,80 @@
+{
+  "lengthM":1714.673,
+  "waterClearanceM":2.895,
+  "paths":25,
+  "junctions":15,
+  "widthsFt":[
+    3,
+    5,
+    6,
+    8,
+    10,
+    16
+  ],
+  "padAreaM2":61.087,
+  "padTo233M":2.634,
+  "padToTreeM":9.79,
+  "pathAreaM2":4032.08,
+  "footprintComponents":1,
+  "probeCount":14627,
+  "trees":271,
+  "minTreeCentreToWalkM":2.031,
+  "species":{
+    "Honey Locust":31,
+    "Oak, Bur":31,
+    "Oak, Swamp White":1,
+    "Pine, Ponderosa":99,
+    "Pine, Pinyon":5,
+    "Pine, Austrian":3,
+    "Oak, Gambel":18,
+    "Oak, White":6,
+    "Chokecherry":6,
+    "Maple, Bigtooth":2,
+    "Crabapple, Flowering":1,
+    "Cottonwood":18,
+    "Hackberry, Common":6,
+    "Cottonwood, Narrowleaf":11,
+    "Elm, American":1,
+    "Maple, Freeman 'Autumn Blaze'":1,
+    "Willow, Black":1,
+    "Horsechestnut":3,
+    "Hornbeam, American":3,
+    "Linden, Littleleaf":3,
+    "Maple, Three-flowered":2,
+    "Cottonwood, Plains":4,
+    "Fir, White":3,
+    "Oak, Northern Red":1,
+    "Coffeetree, Kentucky":3,
+    "Maple, Norway":1,
+    "Japanese Pagoda Tree":4,
+    "Spruce, Blue":1,
+    "Buckeye, Ohio":2
+  },
+  "earliestSurvey":"2014-05-17",
+  "latestSurvey":"2023-04-30",
+  "inspect":{
+    "fromTrail":421,
+    "toTrail":233,
+    "separationM":10.353,
+    "uv":[
+      [
+        185.6191,
+        311.9706
+      ],
+      [
+        179.0632,
+        303.9579
+      ]
+    ],
+    "districtXY":[
+      [
+        352.251,
+        295.319
+      ],
+      [
+        341.9495,
+        294.2889
+      ]
+    ]
+  }
+}
