@@ -1,0 +1,222 @@
+{
+  "stations": 11808,
+  "review_stations": 1767,
+  "routes": [
+    {
+      "key": "commons0",
+      "length_m": 691.74,
+      "stations": 347,
+      "review_stations": 0,
+      "minimum_open_m": 1577.46,
+      "maximum_open_m": 1581.86
+    },
+    {
+      "key": "commons1",
+      "length_m": 730.36,
+      "stations": 367,
+      "review_stations": 0,
+      "minimum_open_m": 1577.46,
+      "maximum_open_m": 1581.85
+    },
+    {
+      "key": "commons2",
+      "length_m": 149.55,
+      "stations": 76,
+      "review_stations": 0,
+      "minimum_open_m": 1579.14,
+      "maximum_open_m": 1579.62
+    },
+    {
+      "key": "commons3",
+      "length_m": 144.26,
+      "stations": 74,
+      "review_stations": 0,
+      "minimum_open_m": 1575.54,
+      "maximum_open_m": 1578.55
+    },
+    {
+      "key": "commons4",
+      "length_m": 343.0,
+      "stations": 173,
+      "review_stations": 0,
+      "minimum_open_m": 1577.83,
+      "maximum_open_m": 1580.63
+    },
+    {
+      "key": "central_approach",
+      "length_m": 59.79,
+      "stations": 31,
+      "review_stations": 0,
+      "minimum_open_m": 1577.86,
+      "maximum_open_m": 1580.86
+    },
+    {
+      "key": "central_west15",
+      "length_m": 819.46,
+      "stations": 411,
+      "review_stations": 95,
+      "minimum_open_m": 1575.68,
+      "maximum_open_m": 1580.72
+    },
+    {
+      "key": "central_east15",
+      "length_m": 1031.67,
+      "stations": 517,
+      "review_stations": 83,
+      "minimum_open_m": 1575.75,
+      "maximum_open_m": 1580.63
+    },
+    {
+      "key": "central_bridge16",
+      "length_m": 218.71,
+      "stations": 111,
+      "review_stations": 40,
+      "minimum_open_m": 1576.83,
+      "maximum_open_m": 1580.08
+    },
+    {
+      "key": "central_bridge19",
+      "length_m": 61.04,
+      "stations": 32,
+      "review_stations": 31,
+      "minimum_open_m": 1579.92,
+      "maximum_open_m": 1579.92
+    },
+    {
+      "key": "central_ramp19",
+      "length_m": 56.9,
+      "stations": 30,
+      "review_stations": 0,
+      "minimum_open_m": 1576.88,
+      "maximum_open_m": 1579.94
+    },
+    {
+      "key": "central_north_east",
+      "length_m": 213.59,
+      "stations": 108,
+      "review_stations": 47,
+      "minimum_open_m": 1574.24,
+      "maximum_open_m": 1576.05
+    },
+    {
+      "key": "central_north_west",
+      "length_m": 118.75,
+      "stations": 61,
+      "review_stations": 9,
+      "minimum_open_m": 1574.34,
+      "maximum_open_m": 1577.87
+    },
+    {
+      "key": "south_west",
+      "length_m": 2123.3,
+      "stations": 1063,
+      "review_stations": 137,
+      "minimum_open_m": 1578.47,
+      "maximum_open_m": 1583.91
+    },
+    {
+      "key": "south_east",
+      "length_m": 2172.03,
+      "stations": 1088,
+      "review_stations": 201,
+      "minimum_open_m": 1578.54,
+      "maximum_open_m": 1583.63
+    },
+    {
+      "key": "south_loop",
+      "length_m": 3143.5,
+      "stations": 1573,
+      "review_stations": 198,
+      "minimum_open_m": 1578.47,
+      "maximum_open_m": 1583.91
+    },
+    {
+      "key": "south_east_outer",
+      "length_m": 2181.29,
+      "stations": 1092,
+      "review_stations": 202,
+      "minimum_open_m": 1578.54,
+      "maximum_open_m": 1583.64
+    },
+    {
+      "key": "south_gulch",
+      "length_m": 2336.63,
+      "stations": 1170,
+      "review_stations": 128,
+      "minimum_open_m": 1578.47,
+      "maximum_open_m": 1583.91
+    },
+    {
+      "key": "south_long_south",
+      "length_m": 2454.62,
+      "stations": 1229,
+      "review_stations": 193,
+      "minimum_open_m": 1577.86,
+      "maximum_open_m": 1583.63
+    },
+    {
+      "key": "south_colfax_access",
+      "length_m": 459.31,
+      "stations": 231,
+      "review_stations": 50,
+      "minimum_open_m": 1580.84,
+      "maximum_open_m": 1584.56
+    },
+    {
+      "key": "south_first_street",
+      "length_m": 29.24,
+      "stations": 16,
+      "review_stations": 0,
+      "minimum_open_m": 1581.91,
+      "maximum_open_m": 1582.02
+    },
+    {
+      "key": "north_park_loop",
+      "length_m": 613.24,
+      "stations": 308,
+      "review_stations": 85,
+      "minimum_open_m": 1573.73,
+      "maximum_open_m": 1578.28
+    },
+    {
+      "key": "north_north_bend",
+      "length_m": 871.73,
+      "stations": 437,
+      "review_stations": 94,
+      "minimum_open_m": 1572.87,
+      "maximum_open_m": 1579.25
+    },
+    {
+      "key": "north_downstream",
+      "length_m": 1165.71,
+      "stations": 584,
+      "review_stations": 80,
+      "minimum_open_m": 1571.33,
+      "maximum_open_m": 1573.89
+    },
+    {
+      "key": "north_d5_south",
+      "length_m": 245.82,
+      "stations": 124,
+      "review_stations": 10,
+      "minimum_open_m": 1578.01,
+      "maximum_open_m": 1579.32
+    },
+    {
+      "key": "north_d5_north",
+      "length_m": 722.37,
+      "stations": 363,
+      "review_stations": 43,
+      "minimum_open_m": 1578.21,
+      "maximum_open_m": 1581.39
+    },
+    {
+      "key": "north_east_return",
+      "length_m": 381.05,
+      "stations": 192,
+      "review_stations": 41,
+      "minimum_open_m": 1574.62,
+      "maximum_open_m": 1582.53
+    }
+  ]
+}
