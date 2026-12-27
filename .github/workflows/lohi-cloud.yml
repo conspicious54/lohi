@@ -1,0 +1,61 @@
+name: LoHi cloud checks
+on:
+  push:
+    branches: [cloud/parallel-builds]
+    paths:
+      - .github/workflows/lohi-cloud.yml
+      - Cloud/LoHi/Build/**
+permissions:
+  contents: read
+jobs:
+  check:
+    name: ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    container: debian:trixie-slim
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {part: bridge, revision: '83539c50e134e45477abb1b1c87faaaedf497466'}
+          - {part: casa, revision: '83539c50e134e45477abb1b1c87faaaedf497466'}
+          - {part: traffic, revision: '83539c50e134e45477abb1b1c87faaaedf497466'}
+          - {part: platte, revision: '4cfe5313bfbfe03a3f0f183cb83f01417e21930b'}
+          - {part: river, revision: '13b50a9d6eece3634bff240f371683a12efa3370'}
+          - {part: shotgun, revision: '08b4d89a4f5ca414011ffaa24d8216589e0aa421'}
+    env:
+      PART: ${{ matrix.part }}
+      REVISION: ${{ matrix.revision }}
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - name: Install Linux build tools
+        run: |
+          set -eu
+          apt-get update -qq
+          packages="git ca-certificates python3 python3-venv python3-numpy"
+          case "$PART" in
+            bridge|casa|shotgun) packages="$packages blender nodejs npm" ;;
+            platte) packages="$packages blender" ;;
+            traffic|river) packages="$packages g++" ;;
+          esac
+          apt-get install -y --no-install-recommends $packages
+          python3 -m venv /tmp/py
+          /tmp/py/bin/python3 -m pip install 'numpy>=1.26,<3' 'shapely>=2.1,<3' 'pillow>=10'
+      - name: Fetch reviewed commits without credentials
+        run: |
+          set -eu
+          for folder in driver source; do
+            sha="$REVISION"
+            if [ "$folder" = driver ]; then sha="$GITHUB_SHA"; fi
+            git init -q "$folder"
+            git -C "$folder" fetch -q --depth=1 https://github.com/conspicious54/lohi.git "$sha"
+            git -C "$folder" checkout -q --detach FETCH_HEAD
+            test "$(git -C "$folder" rev-parse HEAD)" = "$sha"
+          done
+      - name: Check the selected scene or simulation
+        run: |
+          set -eu
+          . /tmp/py/bin/activate
+          bash driver/Cloud/LoHi/Build/check.sh source "$PART" results
+          printf 'Passed %s at %s\n' "$PART" "$REVISION" >> "$GITHUB_STEP_SUMMARY"
