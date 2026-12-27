@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Platte Street · Field plan</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f3ec;color:#132f35;font:16px/1.45 system-ui;margin:0}main{max-width:1220px;margin:auto;padding:2rem 3%}
+header,aside,nav,footer{display:flex;flex-wrap:wrap;gap:.6em 1.3em;align-items:center;justify-content:space-between}
+header{font:600 12px monospace;text-transform:uppercase;letter-spacing:.11em;border-bottom:2px solid;padding-bottom:.9em}
+h1{font:normal clamp(2.2em,5vw,4.6em)/1 Georgia;margin:.4em 0}p{max-width:780px}
+button,select{font:inherit;color:inherit;border:1px solid #819391;border-radius:4px;background:none;padding:.45em .8em;cursor:pointer}
+[aria-pressed=true]{background:#163c41;color:white}button:hover{border-color:#b44520}#map{width:100%;display:block;background:#e9e6d9;margin-top:1em;border:1px solid #d4d2c2}
+.b{fill:#8d9b8d;stroke:#344e48;stroke-width:.65;cursor:pointer;fill-rule:evenodd}.b:hover,.b.sel{fill:#b44626;stroke:#532417}
+#walk path{stroke:#187776;stroke-width:1.13;fill:none}#walk,#parcel{pointer-events:none}
+aside{padding:1rem;background:#173c41;color:white}article{display:grid;grid-template-columns:1fr 1fr;gap:3em}h2{font:normal 1.55em Georgia}strong{font-weight:600}footer{border-top:1px solid #d4d2c2;padding:1em 0;font-size:.88em}a{color:#126361}
+@media(max-width:660px){article{display:block}main{padding:1em 4%}#map{height:330px}select{width:100%}#zones{display:flex;gap:.3em;flex-wrap:wrap}button{font-size:.9em}aside{font-size:.88em}header{font-size:10px}}
+</style>
+<main>
+<header><span>LoHiAvanti / Denver</span><span>Platte Street · 917 m</span></header>
+<h1>The powerhouse and its neighbors</h1>
+<p>Explore 37 building outlines across the street’s four mapped sections. Select a roof to read its height and footprint. The teal lines show sidewalk and crossing records.</p>
+<nav><div id="zones"><button data-box="-440 0 1000 343">Full street</button> <button data-box="-343 100 242 221">REI</button> <button data-box="-169 56 340 253">15th–17th</button> <button data-box="132 51 408 220">Northeast</button></div><label><input type="checkbox" id="walkBox" checked> Sidewalks</label><select aria-label="Choose outline" id="pick"></select></nav>
+<svg xmlns="http://www.w3.org/2000/svg" id="map" aria-label="Rotated plan with northeast to the right" viewBox="-440 0 1000 343"></svg>
+<aside aria-live="polite"><strong id="name"></strong><span id="dims"></span><span id="dist"></span></aside>
+<article><div><h2>1416 Platte Street</h2><p>Denver’s landmark marker puts REI inside outline 28964. The former tramway power plant dates to 1901. The gold dashed line traces the parcel, and the green-and-white point marks the municipal landmark location.</p></div>
+<div><h2>Protect the public way</h2><p>A sidewalk centerline passes within 0.76 m of REI. At the northeast end, line 791612 touches structure 41460. Verify both in the game before placing stairs, awnings or street furniture.</p></div></article>
+<footer><span>Rotated district plan · northeast to the right · real-world reference only</span><a href="https://denverarchitecture.org/event/design-meets-the-outdoors-the-rei-flagship-building-through-time/">Denver Architecture Foundation</a></footer>
+</main>
+<script>
+const d=__KIT__, el=id=>document.getElementById(id), svg=el('map'),line=p=>'M'+p.map(x=>x.join(',')).join('L'),poly=r=>r.map(p=>line(p)+'Z').join(' '),street=line(d.street)
+svg.innerHTML='<path d="'+street+'" fill="none" stroke="#fffdf4" stroke-width="12" stroke-linejoin="round"/><path d="'+street+'" fill="none" stroke="#867c64" stroke-width=".7" stroke-dasharray="4 3"/>'+d.buildings.map(b=>'<path class="b" id="o'+b.oid+'" d="'+poly(b.rings)+'"><title>Building '+b.building+'</title></path>').join('')+'<g id="walk">'+d.walks.map(p=>'<path d="'+line(p)+'"/>').join('')+'</g><g id="parcel"><path d="'+poly(d.parcel)+'" fill="none" stroke="#a96c05" stroke-dasharray="3.5 2" stroke-width="1.2"/><circle cx="'+d.landmark[0]+'" cy="'+d.landmark[1]+'" r="3.2" stroke="white" stroke-width="1.4" fill="#10363c"/></g>'
+const zones=Array.from(document.querySelectorAll('button'))
+function zone(i){svg.setAttribute('viewBox',zones[i].dataset.box);zones.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+function choose(b){document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));el('o'+b.oid).classList.add('sel');el('name').textContent=(b.building===28964?'REI · ':'')+'Building '+b.building;el('dims').textContent=b.area.toLocaleString('en-US')+' m² footprint';el('dist').textContent=(b.h/.3048).toFixed(0)+' ft recorded height · '+b.h.toFixed(2)+' m';el('pick').value=b.oid}
+const sorted=d.buildings.slice().sort((a,b)=>a.rings[0][0][0]-b.rings[0][0][0])
+sorted.forEach(b=>{el('pick').add(new Option(b.building===28964?'REI · 28964':b.building+' · '+b.oid,b.oid));el('o'+b.oid).onclick=()=>choose(b)})
+el('pick').onchange=e=>{zone(0);choose(sorted.find(b=>b.oid==e.target.value))}
+el('walkBox').onchange=e=>el('walk').style.display=e.target.checked?'':'none'
+const rei=sorted.find(b=>b.building===28964)
+zones.forEach((b,i)=>b.onclick=()=>{zone(i);if(i===1)choose(rei)})
+zone(innerWidth<660?1:0);choose(rei)
+</script></html>
