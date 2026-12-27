@@ -1,0 +1,7 @@
+__pycache__/
+*.blend*
+*.glb
+*.png
+*.npz
+faces.json
+audit.json
