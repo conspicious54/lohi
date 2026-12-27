@@ -1,0 +1,451 @@
+{
+  "datum_m": {
+    "W": 1583.6213448815918,
+    "E": 1580.0,
+    "G": 1583.62
+  },
+  "ports": {
+    "276_W": {
+      "target_xy": [
+        -4.921,
+        647.668
+      ],
+      "encoded_xyz": [
+        [
+          -3.66600006,
+          648.99898438,
+          -2.22846542
+        ],
+        [
+          -4.50299988,
+          648.11199219,
+          -2.22842377
+        ],
+        [
+          -5.33900024,
+          647.22398438,
+          -2.22839081
+        ],
+        [
+          -6.17599976,
+          646.33699219,
+          -2.22843384
+        ]
+      ],
+      "end_chord_m": 3.658729,
+      "width_4m_in_m": 3.658544,
+      "local_z_m": -2.2284073,
+      "common_z_m": 1581.3929376
+    },
+    "276_E": {
+      "target_xy": [
+        39.69,
+        695.916
+      ],
+      "encoded_xyz": [
+        [
+          40.76899902,
+          696.99203125,
+          1.86949905
+        ],
+        [
+          40.05,
+          696.275,
+          1.86980759
+        ],
+        [
+          39.33,
+          695.55703125,
+          1.87009277
+        ],
+        [
+          38.61100098,
+          694.84,
+          1.87032806
+        ]
+      ],
+      "end_chord_m": 3.047654,
+      "width_4m_in_m": 3.047271,
+      "local_z_m": 1.8699502,
+      "common_z_m": 1581.8699502
+    },
+    "south_5713": {
+      "target_xy": [
+        -1053.002,
+        2469.078
+      ],
+      "encoded_xyz": [
+        [
+          -1053.00203125,
+          2469.07796875,
+          -0.25375313
+        ],
+        [
+          -1052.04359375,
+          2469.07796875,
+          -0.25840885
+        ],
+        [
+          -1051.08523438,
+          2469.07796875,
+          -0.26306459
+        ]
+      ],
+      "end_chord_m": 1.916797,
+      "width_4m_in_m": 3.047976,
+      "local_z_m": -0.2537536,
+      "common_z_m": 1583.3662464
+    },
+    "south_5714": {
+      "target_xy": [
+        -770.69,
+        2469.078
+      ],
+      "encoded_xyz": [
+        [
+          -772.21640625,
+          2469.07796875,
+          -1.61128906
+        ],
+        [
+          -771.45320312,
+          2469.07796875,
+          -1.61086258
+        ],
+        [
+          -770.69,
+          2469.07796875,
+          -1.6104361
+        ]
+      ],
+      "end_chord_m": 1.526406,
+      "width_4m_in_m": 3.048033,
+      "local_z_m": -1.6104361,
+      "common_z_m": 1582.0095639
+    },
+    "stadium_W": {
+      "target_xy": [
+        -634.361,
+        1916.09
+      ],
+      "encoded_xyz": [
+        [
+          -635.83101562,
+          1915.68796875,
+          0.0
+        ],
+        [
+          -634.85101562,
+          1915.9559375,
+          0.0
+        ],
+        [
+          -633.87101563,
+          1916.2240625,
+          0.0
+        ],
+        [
+          -632.89097656,
+          1916.49203125,
+          0.0
+        ]
+      ],
+      "end_chord_m": 3.048007,
+      "width_4m_in_m": 3.048163,
+      "local_z_m": 0.0,
+      "common_z_m": 1583.6213449
+    },
+    "stadium_G": {
+      "target_xy": [
+        -634.361,
+        1916.09
+      ],
+      "encoded_xyz": [
+        [
+          -632.89097656,
+          1916.49203125,
+          0.0
+        ],
+        [
+          -633.87101563,
+          1916.2240625,
+          0.0
+        ],
+        [
+          -634.85101562,
+          1915.9559375,
+          0.0
+        ],
+        [
+          -635.83101562,
+          1915.68796875,
+          0.0
+        ]
+      ],
+      "end_chord_m": 3.048007,
+      "width_4m_in_m": 3.047992,
+      "local_z_m": 0.0,
+      "common_z_m": 1583.62
+    },
+    "707_E": {
+      "target_xy": [
+        -589.7954666206166,
+        1928.8406703907172
+      ],
+      "encoded_xyz": [
+        [
+          -589.45398438,
+          1927.3559375,
+          2.88889801
+        ],
+        [
+          -589.68199219,
+          1928.3459375,
+          2.90181152
+        ],
+        [
+          -589.90898438,
+          1929.3359375,
+          2.91444977
+        ],
+        [
+          -590.13699219,
+          1930.3259375,
+          2.92682404
+        ]
+      ],
+      "end_chord_m": 3.047524,
+      "width_4m_in_m": 3.048319,
+      "local_z_m": 2.9081273,
+      "common_z_m": 1582.9081273
+    }
+  },
+  "stadium_contact_m": 3.0480069,
+  "north_transfer": {
+    "276_W": {
+      "central": "1857lead",
+      "width_m": 3.6576,
+      "edge_miss_mm": [
+        0.599,
+        0.621
+      ]
+    },
+    "276_E": {
+      "central": "6189b",
+      "width_m": 3.048,
+      "edge_miss_mm": [
+        0.175,
+        0.204
+      ]
+    }
+  },
+  "seam_skirt_faces": 6,
+  "seam_skirt_low_m": -0.16,
+  "shoulder_20mm_insets": [
+    {
+      "across_m": -15,
+      "west_m": 1583.24635,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.31865
+    },
+    {
+      "across_m": -12,
+      "west_m": 1583.3662,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.1988
+    },
+    {
+      "across_m": -9,
+      "west_m": 1583.46926,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.09574
+    },
+    {
+      "across_m": -6,
+      "west_m": 1583.53867,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.02633
+    },
+    {
+      "across_m": -4,
+      "west_m": 1583.56687,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": -0.00187
+    },
+    {
+      "across_m": -3,
+      "west_m": 1583.59648,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": -0.03148
+    },
+    {
+      "across_m": -2,
+      "west_m": 1583.61485,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": -0.04985
+    },
+    {
+      "across_m": -1.8,
+      "west_m": 1583.61758,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": -0.05258
+    },
+    {
+      "across_m": 1.8,
+      "west_m": 1583.59143,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": -0.02643
+    },
+    {
+      "across_m": 2,
+      "west_m": 1583.56975,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": -0.00475
+    },
+    {
+      "across_m": 2.5,
+      "west_m": 1583.51556,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.04944
+    },
+    {
+      "across_m": 3,
+      "west_m": 1583.2905,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.2745
+    },
+    {
+      "across_m": 3.5,
+      "west_m": 1582.98748,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": 0.57752
+    },
+    {
+      "across_m": 4,
+      "west_m": null,
+      "gulch_m": 1583.565,
+      "gulch_minus_west_m": null
+    }
+  ],
+  "western_seam_dz_mm": 1.344882,
+  "crossings": {
+    "276": {
+      "axis_m": 65.71157,
+      "missing_axis_m": 63.88213,
+      "missing_off_deck_m": 4.44661,
+      "nearest_deck_edge_m": [
+        2.21092,
+        0.61727
+      ],
+      "east_minus_west_m": 0.477013,
+      "axis_inside_deck_m": 59.43552
+    },
+    "707": {
+      "axis_m": 46.36876,
+      "missing_axis_m": 44.84432,
+      "missing_off_deck_m": 2.76343,
+      "nearest_deck_edge_m": [
+        2.2341,
+        0.41974
+      ],
+      "east_minus_west_m": -0.713218,
+      "axis_inside_deck_m": 42.08089
+    }
+  },
+  "projected_overlaps": {
+    "W_water minus G_water": {
+      "area_m2": 158.9065883,
+      "dz_min_m": -0.107903,
+      "dz_max_m": -0.079458,
+      "mean_signed_dz_m": -0.10036,
+      "largest_abs_dz_xy": [
+        -623.3174,
+        1930.3125
+      ]
+    },
+    "W_water minus E_water": {
+      "area_m2": 10535.2245224,
+      "dz_min_m": -1.920864,
+      "dz_max_m": 0.254147,
+      "mean_signed_dz_m": -0.053768,
+      "largest_abs_dz_xy": [
+        24.248,
+        693.4248
+      ]
+    },
+    "W_water minus E_ground": {
+      "area_m2": 0.0113571,
+      "dz_min_m": -1.920864,
+      "dz_max_m": 0.026456,
+      "mean_signed_dz_m": -0.082299,
+      "largest_abs_dz_xy": [
+        24.248,
+        693.4248
+      ]
+    },
+    "W_water minus G_ground": {
+      "area_m2": 0.0029909,
+      "dz_min_m": -3.786666,
+      "dz_max_m": -2.504298,
+      "mean_signed_dz_m": -3.388285,
+      "largest_abs_dz_xy": [
+        -623.1562,
+        1919.3901
+      ]
+    },
+    "G_ground minus W_ground": {
+      "area_m2": 0.001892,
+      "dz_min_m": -0.049055,
+      "dz_max_m": 0.751774,
+      "mean_signed_dz_m": 0.109376,
+      "largest_abs_dz_xy": [
+        -630.708,
+        1917.0891
+      ]
+    }
+  },
+  "projected_props": {
+    "W_Rails": {
+      "foreign_walk_hits": 0,
+      "transfer_strip_hits": {
+        "276": 0,
+        "707": 0
+      }
+    },
+    "W_Meadow": {
+      "foreign_walk_hits": 0,
+      "transfer_strip_hits": {
+        "276": 0,
+        "707": 0
+      }
+    },
+    "E_Rail": {
+      "foreign_walk_hits": 0,
+      "transfer_strip_hits": {
+        "276": 0,
+        "707": 0
+      }
+    },
+    "E_Plants": {
+      "foreign_walk_hits": 0,
+      "transfer_strip_hits": {
+        "276": 0,
+        "707": 0
+      }
+    },
+    "G_Rails": {
+      "foreign_walk_hits": 0,
+      "transfer_strip_hits": {
+        "276": 0,
+        "707": 0
+      }
+    },
+    "G_Plants": {
+      "foreign_walk_hits": 0,
+      "transfer_strip_hits": {
+        "276": 0,
+        "707": 0
+      }
+    }
+  }
+}

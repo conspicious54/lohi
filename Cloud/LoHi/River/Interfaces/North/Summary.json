@@ -1,0 +1,200 @@
+{
+  "teamCTriangles": 5798,
+  "commonsDisplayZ": 0.042,
+  "teamCOffsetM": 1570,
+  "districtLinesChecked": 12,
+  "outfall422OverlapWithSurvey4419M": 3.476,
+  "navigationApproved": false,
+  "coveredAxis": {
+    "424": {
+      "lengthM": 44.9382,
+      "widthM": 3.048,
+      "commonsCoveredM": 24.4759,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 20.4624
+    },
+    "2871": {
+      "lengthM": 117.8975,
+      "widthM": 3.048,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 117.8975
+    },
+    "4329": {
+      "lengthM": 80.1159,
+      "widthM": 3.6576,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 80.1159
+    },
+    "4330": {
+      "lengthM": 15.5785,
+      "widthM": 3.6576,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 15.5784
+    },
+    "4333": {
+      "lengthM": 195.6582,
+      "widthM": 3.6576,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 195.6582,
+      "unmodeledM": 0.0
+    },
+    "2869a": {
+      "lengthM": 155.9414,
+      "widthM": 2.4384,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 155.9414
+    },
+    "4334": {
+      "lengthM": 39.5141,
+      "widthM": 3.6576,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 1.518,
+      "unmodeledM": 37.9962
+    },
+    "4417": {
+      "lengthM": 79.2388,
+      "widthM": 3.048,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 79.2388,
+      "unmodeledM": 0.0
+    },
+    "4419": {
+      "lengthM": 68.0223,
+      "widthM": 3.048,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 62.9224,
+      "unmodeledM": 5.0999
+    },
+    "6127": {
+      "lengthM": 56.8969,
+      "widthM": 3.048,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 56.8969
+    },
+    "6128": {
+      "lengthM": 14.5466,
+      "widthM": 7.3152,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 14.5466
+    },
+    "2872": {
+      "lengthM": 46.4906,
+      "widthM": 7.3152,
+      "commonsCoveredM": 0.0,
+      "cuernavacaCoveredM": 0.0,
+      "unmodeledM": 46.4906
+    }
+  },
+  "seams": {
+    "east": {
+      "fromTrail": "4330",
+      "toTrail": "4333",
+      "widthM": [
+        3.6576,
+        3.6576
+      ],
+      "centerlineGapM": 0,
+      "teamCEdgeDistanceM": 0.0,
+      "centerOffPavementM": 0.0,
+      "proposedStripOverlapM2": 0.0008,
+      "areaMissedByAxisTrimM2": 0.0,
+      "joinDiskUncoveredM2": 0.0008,
+      "next10mSectionWidthsM": [
+        3.658,
+        3.657,
+        3.657,
+        3.658,
+        3.658
+      ],
+      "peakAlongAndAcrossPct": [
+        1.861,
+        0.034
+      ],
+      "first10mAverageGradePct": 0.8,
+      "teamCPavementM": 1574.186,
+      "teamCTileGroundM": 1574.188,
+      "groundReviewM": 1574.186,
+      "groundSampleDistanceM": 0.0,
+      "groundReviewZone": "structure"
+    },
+    "westStart": {
+      "fromTrail": "4334",
+      "toTrail": "4417",
+      "widthM": [
+        3.6576,
+        3.048
+      ],
+      "centerlineGapM": 0,
+      "teamCEdgeDistanceM": 1.51662,
+      "centerOffPavementM": 0.0,
+      "proposedStripOverlapM2": 3.9346,
+      "areaMissedByAxisTrimM2": 1.6177,
+      "joinDiskUncoveredM2": 0.0001,
+      "next10mSectionWidthsM": [
+        4.325,
+        5.618,
+        6.523,
+        3.048,
+        3.048
+      ],
+      "peakAlongAndAcrossPct": [
+        5.007,
+        1.044
+      ],
+      "first10mAverageGradePct": -1.299,
+      "teamCPavementM": 1577.868,
+      "teamCTileGroundM": 1577.823,
+      "groundReviewM": 1577.834,
+      "groundSampleDistanceM": 0.07,
+      "groundReviewZone": "open"
+    },
+    "westNominal": {
+      "fromTrail": "4417",
+      "toTrail": "4419",
+      "widthM": [
+        3.048,
+        3.048
+      ],
+      "centerlineGapM": 0,
+      "teamCEdgeDistanceM": 1.52366,
+      "centerOffPavementM": 0.0,
+      "proposedStripOverlapM2": 241.451,
+      "areaMissedByAxisTrimM2": 0.0174,
+      "joinDiskUncoveredM2": 0.0,
+      "next10mSectionWidthsM": [
+        3.048,
+        3.048,
+        3.048,
+        3.049,
+        3.049
+      ],
+      "peakAlongAndAcrossPct": [
+        2.644,
+        0.018
+      ],
+      "first10mAverageGradePct": -0.649,
+      "teamCPavementM": 1574.33,
+      "teamCTileGroundM": 1574.351,
+      "groundReviewM": 1574.366,
+      "groundSampleDistanceM": 0.0,
+      "groundReviewZone": "structure"
+    }
+  },
+  "commonsFlatCapOverlayM2": 1.2059,
+  "commonsFlatCapWedgeM2": 1.1898,
+  "eastMissingFromCommonsM": 234.054,
+  "eastMissingFrom19M": 213.592,
+  "westMissingFrom19MExcludingGap": 193.938,
+  "westSurveyBreakM": 0.1444,
+  "rampToDeckBreakM": 9.366,
+  "gameToCityRampAndEastOffsetsM": [
+    162.1914,
+    160.753
+  ]
+}

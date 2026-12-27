@@ -1,0 +1,138 @@
+{
+  "fit": {
+    "deck_m": 1579.9240010295612,
+    "landing_controls_m": [
+      1579.9411141713404,
+      1579.9068878877817
+    ],
+    "water_proxy_m": 1574.1464487769401,
+    "shore_stations_m": [
+      16.758297511629394,
+      50.322962629622445
+    ],
+    "underpasses": {
+      "east": {
+        "station_m": 63.133256938210764,
+        "raw_dem_m": 1577.5576314522054,
+        "path_proxy_m": 1576.2766879066503,
+        "reference_pair_m": [
+          1576.1275052833191,
+          1576.4258705299812
+        ]
+      },
+      "west": {
+        "station_m": 12.518757439428235,
+        "raw_dem_m": 1576.8343313285163,
+        "path_proxy_m": 1576.7750151216067,
+        "reference_pair_m": [
+          1576.862542052118,
+          1576.6874881910953
+        ]
+      }
+    },
+    "assumed_datum": true,
+    "path_area_m2": 755.3002713115658,
+    "source": "Offline study. Absolute deck, water and route elevations are assumptions."
+  },
+  "checks": {
+    "tree_sites": 9,
+    "deck_above_proxy_m": 5.777552252621035,
+    "meshes": 22,
+    "triangles": 495905,
+    "east": {
+      "path_rays": 325,
+      "covered": 180,
+      "minimum_gap_m": 2.9966068267822266,
+      "below_2_5_m": 0,
+      "largest_step_m": 0.0053462982177734375
+    },
+    "west": {
+      "path_rays": 325,
+      "covered": 179,
+      "minimum_gap_m": 2.5170295238494873,
+      "below_2_5_m": 0,
+      "largest_step_m": 0.0018367767333984375
+    },
+    "water": {
+      "clear_central_rays": 2225,
+      "other_blocked_rays": 204,
+      "closest_blocked_offset_m": 2.125
+    },
+    "upper_rays": 8811,
+    "largest_upper_step_m": 0.05000114440917969
+  },
+  "surface": {
+    "soilFaces": 325376,
+    "trailFaces": 29644,
+    "overlapPolygons": 31646,
+    "pavementM2": 755.300244,
+    "minimumSeparationMM": 39.99944,
+    "worstST": [
+      19.731066,
+      -30.018934
+    ],
+    "soilAboveM2": 0.0,
+    "patches": [],
+    "soilAboveInside2870M2": 0.0,
+    "soilAboveOutside2870M2": 0.0,
+    "conflictCount": 0
+  },
+  "clearance": {
+    "west": {
+      "minimumGapM": 2.5118733,
+      "criticalMesh": "River16_Pan",
+      "localST": [
+        14.25,
+        -1.9
+      ],
+      "trailZM": 2.660679,
+      "memberZM": 5.172552,
+      "signedMarginTo2_5m": 0.011873,
+      "pavementFaces": 1956,
+      "bandAreaM2": 49.75125,
+      "bandT": [
+        -9,
+        9
+      ],
+      "perMeshMinM": {
+        "River16_Timber": 3.07143,
+        "River16_Pan": 2.511873,
+        "River16_Guardrails": 3.105241,
+        "River16_GuideLights": 3.56285,
+        "River16_Stays": 5.014049
+      },
+      "uniformRaiseM": 0.05,
+      "gapAfterRaiseM": 2.461873,
+      "rawMinusProxyAtAxisM": 0.059316,
+      "gapIfDeltaAppliedUniformlyM": 2.452557
+    },
+    "east": {
+      "minimumGapM": 2.991329,
+      "criticalMesh": "River16_Pan",
+      "localST": [
+        61.668253,
+        1.9
+      ],
+      "trailZM": 2.181223,
+      "memberZM": 5.172552,
+      "signedMarginTo2_5m": 0.491329,
+      "pavementFaces": 1809,
+      "bandAreaM2": 45.0846,
+      "bandT": [
+        -9,
+        9
+      ],
+      "perMeshMinM": {
+        "River16_Timber": 3.554162,
+        "River16_Pan": 2.991329,
+        "River16_Guardrails": 3.585082,
+        "River16_Stays": 4.131262
+      },
+      "uniformRaiseM": 0.05,
+      "gapAfterRaiseM": 2.941329,
+      "rawMinusProxyAtAxisM": 1.280944,
+      "gapIfDeltaAppliedUniformlyM": 1.710385
+    }
+  },
+  "engine_verified": false
+}
