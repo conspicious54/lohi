@@ -30,6 +30,28 @@ The 29.6% reduction counts overlapping windows. This includes a tradeoff of 31 a
 
 A separate exhaustive check covered 5,836,800 combinations of relevant post-mix residues, eight clock regimes, direction, previous stop, prediction and every legal-stop availability subset. It checked that closed or wrong-side stops never reach the callback, no reservation is attempted twice, and the chooser preserves an available fallback. The candidate changed 345,600 decisions in this test matrix. [Raw results](tests/results.txt).
 
+## Competing reservations and temporary closures
+
+**Keep the variation in isolated testing.** It reduced repeated circuits under all three simulated loads. It did little for the longest waits. The selector still needs a separate fairness test before any in-game rollout. [Aggregate results](tests/coupled.json) · [C++ simulation](tests/coupled.cpp)
+
+The arrows compare the original chooser with the variation. Repeats count overlapping eight-arrival windows where the same four destinations occur twice. Fallback means selecting the previous stop on that side because no different stop is available. A wait counts time from the first reservation attempt to a successful claim and excludes ordinary dwell and travel.
+
+| Synthetic demand | Repeats per 1,000 windows | Fallbacks per 1,000 trips | Retry attempts | Waits ≥60 s | Longest wait |
+|---|---:|---:|---:|---:|---:|
+| Two walkers | 71.135 → 11.741 | 75.113 → 74.844 | 0 → 0 | 0 → 0 | 0 s |
+| Walkers and guests | 27.455 → 14.922 | 176.676 → 177.163 | 40,647 → 40,680 | 541 → 539 | 176 s |
+| Walkers, guests and closures | 42.435 → 18.047 | 112.620 → 112.937 | 183,545 → 183,614 | 12,002 → 11,991 | 228 s |
+
+During closures the variation completed 164,632 trips, up from 164,393. It used the last-stop fallback 79 more times, admitted 15 fewer guests out of 393,216 requests and accumulated 543 more seconds of reservation wait. The number of waits lasting at least a minute increased in 275 paired runs, decreased in 296 and stayed equal in 2,501. The mixed results matter even though repeated windows fell 57.5% per 1,000.
+
+The longest wait occurred under **both policies with seed 1725**. Starting at game hour 21, a walker requested the east side at second 1,003 and reserved a stop at second 1,231. Eight retries coincided with a temporary closure and eleven found no free eligible stop. Shops and the deck were outside opening hours throughout that wait. The next useful comparison is whether a waiting walker gets a fair chance when a destination reopens, while retaining guest access and protecting current reservations.
+
+### How to interpret the simulation
+
+Each demand level uses 3,072 paired schedules, with 128 starts at each of 24 game hours. The clock advances one game hour per 120 simulated seconds. Both walkers initially request the east side together. Each keeps their existing stop until departure and reserves their destination until their next departure. Each stop has one owner. Existing reservations survive later closures. At the same second, releases occur first, then visiting guests claim free stops and walkers take turns in a deterministic order. New guests request a stop every 17 seconds with another request at the same stop every 85 seconds. In the closure scenario six side-wide disruptions last 66–110 seconds each. These are chosen stress conditions.
+
+The two policies share the same guest schedule, closure intervals and per-walker, per-visit random draws. The test uses the project's stop chooser and dwell function with surrogate post-mix inputs, the earlier probe's route lengths and speeds, and a fixed six-second signal delay. A denied walker waits 7–12 seconds and retries the same decision without advancing history. After 1,800 seconds the simulation stops admitting new demand and allows up to 600 seconds to finish pending trips. Every run finished with all claims released. Assertions check ownership, open hours when reserving, opposite-side selection, valid fallback, exactly one accepted reservation and unchanged history on failure. This experiment omits vehicle physics, collisions, actual player input and the real world's guest schedule. The modeled waits are separate from engine queue measurements.
+
 ## Reproduce
 
 Run from this folder. The replay generator needs Python 3. The policy test requires a C++17 compiler. The diff dry run uses Git. The optional browser check uses Playwright and Chromium.
@@ -38,8 +60,11 @@ Run from this folder. The replay generator needs Python 3. The policy test requi
 python3 -B replay.py
 python3 -B test_replay.py
 python3 -B test_policy.py
+python3 -B compare_reservations.py
 python3 -B tests/ui.py
 ```
+
+The comparison checks every aggregate, paired count and longest-wait example against the reference JSON. Use `--write` only to refresh that reference after reviewing a change.
 
 For newer Umatilla logs, pass their paths to `replay.py`. It writes `Umatilla.html` in the current directory. Use a separate output directory to keep this copy. Supply one run per file with `UmatillaStop` and `YieldSummary` lines. The viewer assumes the same seven IDs, spawn sides and pad coordinates. Keep the game's full log verifier for acceptance.
 

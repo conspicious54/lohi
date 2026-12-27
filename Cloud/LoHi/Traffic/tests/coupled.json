@@ -1,0 +1,319 @@
+{
+  "kind": "synthetic",
+  "max_drain_s": 600,
+  "pairs_per_scenario": 3072,
+  "request_window_s": 1800,
+  "scenarios": {
+    "guests": {
+      "baseline": {
+        "closure_denials": 0,
+        "delayed": 14777,
+        "drain_commits": 177,
+        "first_longest_wait": {
+          "request_second": 661,
+          "reserved_second": 837,
+          "retry_no_free_stop": 22,
+          "retry_side_closed": 0,
+          "seed": 359,
+          "side": "east",
+          "starting_hour": 23
+        },
+        "guest_closed": 50448,
+        "guest_denials": 100516,
+        "guest_occupied": 228947,
+        "guest_requests": 393216,
+        "guest_served": 113821,
+        "guest_served_per_1000_guest_requests": 289.462,
+        "last_fallback": 33230,
+        "last_fallback_per_1000_trips": 176.676,
+        "peer_denials": 105366,
+        "predicted_reused": 4228,
+        "repeats": 3983,
+        "repeats_per_1000_windows": 27.455,
+        "retries": 40647,
+        "retries_per_1000_trips": 216.111,
+        "ties": 5145,
+        "total_wait_s": 376317,
+        "trips": 188084,
+        "wait_60s": 541,
+        "wait_60s_per_1000_trips": 2.876,
+        "windows": 145076,
+        "worst_s": 176
+      },
+      "variation": {
+        "closure_denials": 0,
+        "delayed": 14831,
+        "drain_commits": 173,
+        "first_longest_wait": {
+          "request_second": 661,
+          "reserved_second": 837,
+          "retry_no_free_stop": 22,
+          "retry_side_closed": 0,
+          "seed": 359,
+          "side": "east",
+          "starting_hour": 23
+        },
+        "guest_closed": 50494,
+        "guest_denials": 100755,
+        "guest_occupied": 228877,
+        "guest_requests": 393216,
+        "guest_served": 113845,
+        "guest_served_per_1000_guest_requests": 289.523,
+        "last_fallback": 33360,
+        "last_fallback_per_1000_trips": 177.163,
+        "peer_denials": 105574,
+        "predicted_reused": 2331,
+        "repeats": 2168,
+        "repeats_per_1000_windows": 14.922,
+        "retries": 40680,
+        "retries_per_1000_trips": 216.037,
+        "ties": 5153,
+        "total_wait_s": 376572,
+        "trips": 188301,
+        "wait_60s": 539,
+        "wait_60s_per_1000_trips": 2.862,
+        "windows": 145293,
+        "worst_s": 176
+      },
+      "variation_vs_baseline": {
+        "guest_served": {
+          "higher": 335,
+          "lower": 322,
+          "same": 2415
+        },
+        "last_fallback": {
+          "higher": 328,
+          "lower": 283,
+          "same": 2461
+        },
+        "repeats": {
+          "higher": 27,
+          "lower": 766,
+          "same": 2279
+        },
+        "retries": {
+          "higher": 286,
+          "lower": 257,
+          "same": 2529
+        },
+        "trips": {
+          "higher": 294,
+          "lower": 162,
+          "same": 2616
+        },
+        "wait_60s": {
+          "higher": 30,
+          "lower": 31,
+          "same": 3011
+        },
+        "worst_s": {
+          "higher": 171,
+          "lower": 174,
+          "same": 2727
+        }
+      }
+    },
+    "guests_and_closures": {
+      "baseline": {
+        "closure_denials": 457138,
+        "delayed": 36908,
+        "drain_commits": 75,
+        "first_longest_wait": {
+          "request_second": 1003,
+          "reserved_second": 1231,
+          "retry_no_free_stop": 11,
+          "retry_side_closed": 8,
+          "seed": 1725,
+          "side": "east",
+          "starting_hour": 21
+        },
+        "guest_closed": 86101,
+        "guest_denials": 76080,
+        "guest_occupied": 211926,
+        "guest_requests": 393216,
+        "guest_served": 95189,
+        "guest_served_per_1000_guest_requests": 242.078,
+        "last_fallback": 18514,
+        "last_fallback_per_1000_trips": 112.62,
+        "peer_denials": 70802,
+        "predicted_reused": 5456,
+        "repeats": 5151,
+        "repeats_per_1000_windows": 42.435,
+        "retries": 183545,
+        "retries_per_1000_trips": 1116.501,
+        "ties": 11250,
+        "total_wait_s": 1691316,
+        "trips": 164393,
+        "wait_60s": 12002,
+        "wait_60s_per_1000_trips": 73.008,
+        "windows": 121385,
+        "worst_s": 228
+      },
+      "variation": {
+        "closure_denials": 457553,
+        "delayed": 36951,
+        "drain_commits": 80,
+        "first_longest_wait": {
+          "request_second": 1003,
+          "reserved_second": 1231,
+          "retry_no_free_stop": 11,
+          "retry_side_closed": 8,
+          "seed": 1725,
+          "side": "east",
+          "starting_hour": 21
+        },
+        "guest_closed": 86238,
+        "guest_denials": 76136,
+        "guest_occupied": 211804,
+        "guest_requests": 393216,
+        "guest_served": 95174,
+        "guest_served_per_1000_guest_requests": 242.04,
+        "last_fallback": 18593,
+        "last_fallback_per_1000_trips": 112.937,
+        "peer_denials": 71088,
+        "predicted_reused": 2387,
+        "repeats": 2195,
+        "repeats_per_1000_windows": 18.047,
+        "retries": 183614,
+        "retries_per_1000_trips": 1115.3,
+        "ties": 11396,
+        "total_wait_s": 1691859,
+        "trips": 164632,
+        "wait_60s": 11991,
+        "wait_60s_per_1000_trips": 72.835,
+        "windows": 121624,
+        "worst_s": 228
+      },
+      "variation_vs_baseline": {
+        "guest_served": {
+          "higher": 440,
+          "lower": 438,
+          "same": 2194
+        },
+        "last_fallback": {
+          "higher": 414,
+          "lower": 370,
+          "same": 2288
+        },
+        "repeats": {
+          "higher": 25,
+          "lower": 1139,
+          "same": 1908
+        },
+        "retries": {
+          "higher": 526,
+          "lower": 452,
+          "same": 2094
+        },
+        "trips": {
+          "higher": 305,
+          "lower": 194,
+          "same": 2573
+        },
+        "wait_60s": {
+          "higher": 275,
+          "lower": 296,
+          "same": 2501
+        },
+        "worst_s": {
+          "higher": 243,
+          "lower": 230,
+          "same": 2599
+        }
+      }
+    },
+    "walkers": {
+      "baseline": {
+        "closure_denials": 0,
+        "delayed": 0,
+        "drain_commits": 0,
+        "first_longest_wait": null,
+        "guest_closed": 0,
+        "guest_denials": 0,
+        "guest_occupied": 0,
+        "guest_requests": 0,
+        "guest_served": 0,
+        "guest_served_per_1000_guest_requests": null,
+        "last_fallback": 14323,
+        "last_fallback_per_1000_trips": 75.113,
+        "peer_denials": 52523,
+        "predicted_reused": 11284,
+        "repeats": 10505,
+        "repeats_per_1000_windows": 71.135,
+        "retries": 0,
+        "retries_per_1000_trips": 0.0,
+        "ties": 4791,
+        "total_wait_s": 0,
+        "trips": 190685,
+        "wait_60s": 0,
+        "wait_60s_per_1000_trips": 0.0,
+        "windows": 147677,
+        "worst_s": 0
+      },
+      "variation": {
+        "closure_denials": 0,
+        "delayed": 0,
+        "drain_commits": 0,
+        "first_longest_wait": null,
+        "guest_closed": 0,
+        "guest_denials": 0,
+        "guest_occupied": 0,
+        "guest_requests": 0,
+        "guest_served": 0,
+        "guest_served_per_1000_guest_requests": null,
+        "last_fallback": 14323,
+        "last_fallback_per_1000_trips": 74.844,
+        "peer_denials": 52798,
+        "predicted_reused": 2055,
+        "repeats": 1742,
+        "repeats_per_1000_windows": 11.741,
+        "retries": 0,
+        "retries_per_1000_trips": 0.0,
+        "ties": 4824,
+        "total_wait_s": 0,
+        "trips": 191371,
+        "wait_60s": 0,
+        "wait_60s_per_1000_trips": 0.0,
+        "windows": 148363,
+        "worst_s": 0
+      },
+      "variation_vs_baseline": {
+        "guest_served": {
+          "higher": 0,
+          "lower": 0,
+          "same": 3072
+        },
+        "last_fallback": {
+          "higher": 402,
+          "lower": 428,
+          "same": 2242
+        },
+        "repeats": {
+          "higher": 35,
+          "lower": 1903,
+          "same": 1134
+        },
+        "retries": {
+          "higher": 0,
+          "lower": 0,
+          "same": 3072
+        },
+        "trips": {
+          "higher": 758,
+          "lower": 329,
+          "same": 1985
+        },
+        "wait_60s": {
+          "higher": 0,
+          "lower": 0,
+          "same": 3072
+        },
+        "worst_s": {
+          "higher": 0,
+          "lower": 0,
+          "same": 3072
+        }
+      }
+    }
+  }
+}
