@@ -1,0 +1,43 @@
+{
+  "query": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_PROP_PARCELS_A/FeatureServer/245/query?geometry=-105.01163793597533%2C39.75389182177506%2C-105.00287367606786%2C39.76125797340999&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&where=OBJECTID+IN+%281054728%2C1054515%2C1054230%2C1054300%2C1054514%29&outFields=OBJECTID%2CSITUS_ADDRESS_LINE1&orderByFields=OBJECTID+ASC&geometryPrecision=8&returnGeometry=true&f=geojson",
+  "buildings": {
+    "2298968": [
+      {
+        "parcel": 1054728,
+        "address": "2401 15TH ST",
+        "percentOfFootprint": 99.66
+      }
+    ],
+    "2307344": [
+      {
+        "parcel": 1054230,
+        "address": "1549 PLATTE ST",
+        "percentOfFootprint": 7.56
+      },
+      {
+        "parcel": 1054300,
+        "address": "1553 PLATTE ST",
+        "percentOfFootprint": 63.44
+      },
+      {
+        "parcel": 1054515,
+        "address": "1537 PLATTE ST",
+        "percentOfFootprint": 27.75
+      }
+    ],
+    "2309236": [
+      {
+        "parcel": 1054514,
+        "address": "1615 PLATTE ST",
+        "percentOfFootprint": 100.0
+      }
+    ],
+    "2309237": [
+      {
+        "parcel": 1054514,
+        "address": "1615 PLATTE ST",
+        "percentOfFootprint": 100.0
+      }
+    ]
+  }
+}
