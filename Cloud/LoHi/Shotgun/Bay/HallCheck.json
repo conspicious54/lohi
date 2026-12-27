@@ -1,0 +1,22 @@
+{
+  "SouthBay.hall": [
+    {
+      "section": 0,
+      "vertices": 23376,
+      "triangles": 7792,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 2.0076641811821085e-07,
+      "min_xyz": [
+        -1.383,
+        10.31549,
+        0.01
+      ],
+      "max_xyz": [
+        16.5,
+        16.499,
+        5.1816
+      ]
+    }
+  ]
+}

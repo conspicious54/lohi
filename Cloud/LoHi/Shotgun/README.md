@@ -40,3 +40,5 @@ python3 -B Pipeline/hall.py --strict out/Canopy.hall out/Bay.hall out/Details.ha
 ```
 
 Before any game integration compare the current entrance, canopy supports and drop-off paths against the detail module. Preserve the working door collision and navigation. Run the original two-venue test as well as the extended Casa Bonita route. [Casa Bonita's lettering candidate](../Casa/README.md) targets a previous generator version. Check the current output for the eight reversed triangles before considering that patch.
+
+The [revised south bay](Bay/README.md) follows all 28 segments of the mapped projection. The [shared venue guard](Guard/README.md) checks protected sections against an independently prepared baseline receipt. Neither study authorizes installing a new combined venue file.
