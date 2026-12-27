@@ -1,0 +1,54 @@
+{
+  "objects": 25,
+  "triangles": 63396,
+  "walkAxes": 67,
+  "outlines": 37,
+  "components": {
+    "2298968": {
+      "building": 32722,
+      "heightM": 14.9352,
+      "footprintM2": 1243.353,
+      "originalWalkAxisM": 2.049,
+      "detailWalkAxisM": 1.469,
+      "detailBelow2_4WalkAxisM": 1.829,
+      "detailStreetAxisM": 10.702,
+      "maxProjectionM": 0.612
+    },
+    "2307344": {
+      "building": 34092,
+      "heightM": 13.4112,
+      "footprintM2": 1691.637,
+      "originalWalkAxisM": 2.878,
+      "detailWalkAxisM": 2.283,
+      "detailBelow2_4WalkAxisM": 2.674,
+      "detailStreetAxisM": 10.262,
+      "maxProjectionM": 0.612
+    },
+    "2309236": {
+      "building": 35850,
+      "heightM": 18.8976,
+      "footprintM2": 2335.581,
+      "originalWalkAxisM": 1.76,
+      "detailWalkAxisM": 1.164,
+      "detailBelow2_4WalkAxisM": 1.517,
+      "detailStreetAxisM": 10.268,
+      "maxProjectionM": 0.596
+    },
+    "2309237": {
+      "building": 35850,
+      "heightM": 25.908,
+      "footprintM2": 205.93,
+      "originalWalkAxisM": 2.86,
+      "detailWalkAxisM": 2.264,
+      "detailBelow2_4WalkAxisM": 2.606,
+      "detailStreetAxisM": 10.173,
+      "maxProjectionM": 0.596
+    }
+  },
+  "collisionOrAccessApproved": false,
+  "matchedViews": [
+    "Street",
+    "Block",
+    "Lantern"
+  ]
+}

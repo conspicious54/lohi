@@ -1,0 +1,6 @@
+__pycache__/
+work/
+*.png
+*.glb
+*.zip
+Frontage.html
