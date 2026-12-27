@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shotgun Willie’s / South bay study</title><style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui;background:#1c191d;color:#f9edda;margin:0}main{max-width:1120px;margin:auto;padding:18px 3.8%}
+header,nav,footer,.row{display:flex;justify-content:space-between;gap:.6em;align-items:center;flex-wrap:wrap}header{font:12px monospace;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid #96684b;padding-bottom:14px;color:#f5bb79}h1{font:normal clamp(2em,6vw,4.3em)/1.1 Georgia;margin:.3em 0}p{max-width:780px}button{color:inherit;border:1px solid #9d7d66;background:none;font:inherit;border-radius:.35em;padding:.38em .92em;cursor:pointer}[aria-pressed=true]{color:#1c191d;background:#f5bb79}figure{position:relative;width:100%;margin:1em 0 .3em;overflow:hidden;aspect-ratio:1.6;background:#342d30}img{position:absolute;inset:0;width:100%;height:100%}#line{position:absolute;width:2px;top:0;bottom:0;background:white;left:50%}input{accent-color:#efab63;width:100%;margin:0}footer{border-top:1px solid #926a51;padding:1em 0;color:#ddc3ad;font-size:.86em}a{color:#f5bb79}strong{color:#ffcc95}.row{font-size:.9em}
+</style><main><header><span>LoHiAvanti / Shotgun Willie’s</span><span>Exterior study · Glendale</span></header>
+<nav><h1>The southern bay</h1><div><button data-id="Corner" aria-pressed="false">Corner</button> <button data-id="Curve" aria-pressed="true">Close view</button></div></nav>
+<figure><img id="after" alt="Proposed bay"><img id="before" alt="Earlier study" style="clip-path:inset(0 50% 0 0)"><div id="line"></div></figure>
+<input type="range" value="50" id="slider" aria-label="Width of earlier study in percent"><div class="row"><span>Earlier study · 6 chords</span><span>Revised · 28 segments</span></div>
+<p>Move the slider to compare the same camera and lighting. The revised coping follows the city roofline over <strong>22.33 m</strong>. The stacked glass, bronze fins and lamps are design proposals. The canopy and entrance are unchanged.</p>
+<footer><a href="SouthBay.glb">Detached GLB</a><a href="README.md">Evidence and limits</a><span>Blender study · Unreal verification pending</span></footer></main>
+<script>
+const el=x=>document.getElementById(x),tabs=Array.from(document.querySelectorAll('button'))
+function choose(key){tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===key));el('before').src=key+'Before.png';el('after').src=key+'After.png'}
+tabs.forEach(b=>b.onclick=()=>choose(b.dataset.id))
+el('slider').oninput=e=>{const x=e.target.value;el('line').style.left=x+'%';el('before').style.clipPath='inset(0 '+(100-x)+'% 0 0)'}
+choose('Curve')
+</script></html>

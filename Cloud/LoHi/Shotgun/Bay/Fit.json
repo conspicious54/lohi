@@ -1,0 +1,14 @@
+{
+  "feature": 2239740,
+  "reference_m": 22.3279,
+  "proxy_m": 22.2121,
+  "after_m": 22.3279,
+  "proxy_chords": 6,
+  "after_chords": 28,
+  "before_Hausdorff_m": 0.1907,
+  "after_Hausdorff_m": 0.0,
+  "min_new_y": 10.3155,
+  "height_limit": 5.1816,
+  "parts": 339,
+  "unchanged_study_boxes": 377
+}
