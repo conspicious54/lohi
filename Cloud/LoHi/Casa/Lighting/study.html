@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Bonita · Light at the entrance</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101d25;color:#f7eedc;font:15px/1.43 system-ui,sans-serif}
+main{margin:auto;padding:24px 18px;max-width:1140px}
+header,.controls,.switch,figcaption,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #536068;padding-bottom:12px}
+h1{font:normal clamp(27px,4vw,42px)/1 Georgia,serif;margin:0}
+aside{font:700 11px/1.4 system-ui;letter-spacing:2px;text-transform:uppercase;color:#f6b688}
+.controls{margin:16px 0}
+.switch{gap:4px;background:#20323e;border-radius:7px;padding:3px}
+button{border:0;border-radius:5px;padding:8px 15px;cursor:pointer;font:600 14px system-ui;background:none;color:#d1dfe6}
+button[aria-pressed=true]{background:#f4bc95;color:#251711}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+p{max-width:900px;color:#c0d1da;margin:12px 0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+figure{margin:0}
+figcaption{font-size:14px;margin:0 0 8px;font-weight:600}
+span{font-weight:400;color:#a9c0cf;font-size:13px}
+img{background:#213640;display:block;width:100%;height:auto;aspect-ratio:20/23;border-radius:5px}
+footer{border-top:1px solid #536068;padding-top:12px}
+strong{color:#f4bc95}
+@media(max-width:630px){main{padding:16px 10px}.pair{gap:6px}button{font-size:13px;padding:7px 10px}.pair span{display:none}figcaption{font-size:12px}p,footer{font-size:13px}}
+</style>
+<main>
+<header><h1>Casa Bonita</h1><aside>Lakewood · Evening light study</aside></header>
+<div class="controls">
+<div class="switch" role="group" aria-label="Select a camera">
+<button aria-pressed="true" data-view="Fountain">Fountain</button>
+<button aria-pressed="false" data-view="Entrance">Entrance</button>
+</div>
+<div class="switch" role="group" aria-label="Select a comparison">
+<button aria-pressed="true" data-state="Ambient">Dusk control</button>
+<button aria-pressed="false" data-state="Day">Daylight</button>
+</div>
+</div>
+<div class="pair">
+<figure><figcaption id="caption">Dusk control</figcaption><img id="left" alt=""></figure>
+<figure><figcaption>Proposed dusk <span>Accent lights on</span></figcaption><img id="right" alt=""></figure>
+</div>
+<p id="note" aria-live="polite"></p>
+<footer><span id="optics"></span><span>Blender · Staged lighting only · No game changes</span></footer>
+</main>
+<script>
+const frames=__IMAGES__;
+const metrics=__METRICS__;
+const el=id=>document.getElementById(id);
+let view='Fountain',state='Ambient';
+function update(){
+ const fountain=view==='Fountain',control=state==='Ambient';
+ const label=control?'Dusk control':'Daylight';
+ el('caption').innerHTML=label+' <span>'+(control?'Existing lights':'Original studio')+'</span>';
+ for (const [key,phase] of [['left',state],['right','Dusk']]) {
+  el(key).src=frames[view+phase];
+  el(key).alt=view+' in '+(phase==='Dusk'?'proposed dusk lighting':label.toLowerCase());
+ }
+ const region=fountain?'Lower cascade':'Lettering and clock';
+ const luma=phase=>metrics[view][phase][region].mean_luma_8bit.toFixed(1);
+ const focus=fountain?'Cool fill separates the falling streams from the dark backdrop. The warm light follows the existing wall lantern.':'Warm fill reaches the clock and doorway. The smaller FAMILY DINING letters still have low contrast. The dark panel is studio scenery.';
+ el('note').innerHTML=focus+' <strong>'+region+' · '+luma(state)+' → '+luma('Dusk')+'</strong> mean luma on a 0–255 scale, measured before denoising.';
+ el('optics').textContent=(fountain?'32 mm · Fountain':'26 mm · Clock')+' · Fixed camera and exposure';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view||b.dataset.state===state)));
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ view=b.dataset.view||view;state=b.dataset.state||state;update();
+});
+update();
+</script>
+</html>
