@@ -1,0 +1,35 @@
+{
+  "measure": "Projected shell triangles, including exterior steps, compared with municipal roof outlines. Shape 50691 clipped at the 2220 parcel split.",
+  "template": {
+    "reference_m2": 431.54,
+    "model_m2": 377.23,
+    "overlap_m2": 235.4,
+    "overlap_over_union": 0.41054
+  },
+  "study": {
+    "reference_m2": 431.54,
+    "model_m2": 442.49,
+    "overlap_m2": 416.34,
+    "overlap_over_union": 0.90969
+  },
+  "buildings": {
+    "2220": {
+      "reference_m2": 132.47,
+      "model_m2": 135.29,
+      "overlap_m2": 129.28,
+      "overlap_over_union": 0.93359
+    },
+    "2232": {
+      "reference_m2": 112.23,
+      "model_m2": 110.54,
+      "overlap_m2": 106.74,
+      "overlap_over_union": 0.91985
+    },
+    "pair": {
+      "reference_m2": 186.84,
+      "model_m2": 196.65,
+      "overlap_m2": 180.32,
+      "overlap_over_union": 0.88759
+    }
+  }
+}

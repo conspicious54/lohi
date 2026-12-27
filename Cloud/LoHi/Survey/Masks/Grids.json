@@ -1,0 +1,38 @@
+{
+  "Corridor": {
+    "x_min": -1792,
+    "y_min": -1408,
+    "x_max": 2304,
+    "y_max": 2688,
+    "meters_per_pixel": 1,
+    "pixels": 4096,
+    "channels": [
+      "grass",
+      "shrub",
+      "forb"
+    ],
+    "nonzero_texels": [
+      206664,
+      77735,
+      132565
+    ]
+  },
+  "Commons": {
+    "x_min": -128,
+    "y_min": -160,
+    "x_max": 896.0,
+    "y_max": 864.0,
+    "meters_per_pixel": 0.25,
+    "pixels": 4096,
+    "channels": [
+      "grass",
+      "shrub",
+      "forb"
+    ],
+    "nonzero_texels": [
+      1142166,
+      181925,
+      407398
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "raw": 17011,
+  "raw_commons": 720,
+  "all": {
+    "records": 14027,
+    "species": 230,
+    "screened": 1769,
+    "dates": {
+      "2014": 3377,
+      "2019": 206,
+      "2017": 487,
+      "2015": 7653,
+      "2024": 91,
+      "2018": 290,
+      "2016": 321,
+      "2022": 119,
+      "2021": 78,
+      "2025": 267,
+      "2026": 5,
+      "2020": 115,
+      "2023": 1018
+    },
+    "common": [
+      [
+        "Honey Locust",
+        2020
+      ],
+      [
+        "Ash, Green",
+        916
+      ],
+      [
+        "Linden, Littleleaf",
+        838
+      ],
+      [
+        "Pear, Flowering",
+        780
+      ],
+      [
+        "Hackberry, Common",
+        544
+      ],
+      [
+        "Oak, Swamp White",
+        484
+      ],
+      [
+        "Coffeetree, Kentucky",
+        401
+      ],
+      [
+        "Oak, Bur",
+        375
+      ],
+      [
+        "Crabapple, Flowering",
+        371
+      ],
+      [
+        "Ash, White",
+        341
+      ],
+      [
+        "Maple, Silver",
+        325
+      ],
+      [
+        "Oak, English",
+        313
+      ]
+    ]
+  },
+  "commons": {
+    "records": 674,
+    "species": 46,
+    "screened": 382,
+    "dates": {
+      "2014": 600,
+      "2023": 25,
+      "2019": 4,
+      "2022": 12,
+      "2016": 24,
+      "2020": 4,
+      "2021": 3,
+      "2015": 1,
+      "2018": 1
+    },
+    "common": [
+      [
+        "Pine, Ponderosa",
+        124
+      ],
+      [
+        "Honey Locust",
+        83
+      ],
+      [
+        "Oak, Bur",
+        72
+      ],
+      [
+        "Cottonwood",
+        64
+      ],
+      [
+        "Oak, Gambel",
+        62
+      ],
+      [
+        "Oak, White",
+        44
+      ],
+      [
+        "Linden, Littleleaf",
+        37
+      ],
+      [
+        "Cottonwood, Narrowleaf",
+        31
+      ],
+      [
+        "Cottonwood, Plains",
+        16
+      ],
+      [
+        "Hackberry, Common",
+        13
+      ],
+      [
+        "Ash, White",
+        12
+      ],
+      [
+        "Oak, Northern Red",
+        12
+      ]
+    ]
+  },
+  "shortlist": {
+    "records": 1769,
+    "species": 122,
+    "screened": 1769,
+    "dates": {
+      "2023": 38,
+      "2014": 1445,
+      "2022": 30,
+      "2018": 15,
+      "2016": 78,
+      "2019": 17,
+      "2020": 25,
+      "2021": 22,
+      "2017": 57,
+      "2015": 42
+    },
+    "common": [
+      [
+        "Pine, Ponderosa",
+        220
+      ],
+      [
+        "Linden, Littleleaf",
+        155
+      ],
+      [
+        "Honey Locust",
+        118
+      ],
+      [
+        "Spruce, Blue",
+        103
+      ],
+      [
+        "Crabapple, Flowering",
+        98
+      ],
+      [
+        "Pine, Austrian",
+        95
+      ],
+      [
+        "Oak, Bur",
+        73
+      ],
+      [
+        "Cottonwood",
+        52
+      ],
+      [
+        "Hackberry, Common",
+        50
+      ],
+      [
+        "Oak, Swamp White",
+        49
+      ],
+      [
+        "Cottonwood, Narrowleaf",
+        40
+      ],
+      [
+        "Pear, Flowering",
+        40
+      ]
+    ]
+  },
+  "hold_reasons": {
+    "outside_park": 11603,
+    "condition": 1282,
+    "street": 2771,
+    "spacing": 345,
+    "trail": 816,
+    "water": 35
+  },
+  "parks_ground_pieces": {
+    "Centennial": 11,
+    "City of Cuernavaca": 34,
+    "Commons": 72,
+    "Fishback": 18,
+    "Lower Lakewood Gulch": 14,
+    "Skatepark": 9,
+    "Platte River at Elitch Gardens": 12,
+    "Gates Crescent": 30,
+    "Diamond Hill": 2
+  }
+}

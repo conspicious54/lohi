@@ -1,0 +1,15 @@
+Maximum numerical residual from source XY and inverse Commons UV (m) 0.000706064030097528 0.001262607778508933
+Valid features Trails 596
+Valid features Land 121
+Valid features Parks 32
+Valid features Streets 1594
+Valid features Water 4
+Valid features Bridges 164
+Review points passed XY exclusion tests 1769
+Corridor [206664, 77735, 132565]
+Commons [1142166, 181925, 407398]
+Commons 30 m cluster Pine, Ponderosa 12182 22
+Commons 30 m cluster Cottonwood 12077 18
+Commons 30 m cluster Oak, Bur 11695 7
+Commons 30 m cluster Honey Locust 11675 7
+PASS

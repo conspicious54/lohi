@@ -1,0 +1,8 @@
+ThroughCheck PASS drivers=26 switches=21 arrived=16 repeats=3 seconds=177.4
+PatrolCheck PASS units=3 switches=6 arrivals=5 repeat=2 districts=5 t=290.1
+SidewalkCheck PASS changed=12 visitors=1 recrossed=1 seconds=307.1
+RiderRoutes PASS riders=5 switches=3 arrived=4 repeats=2 seconds=330.1
+VisitorCheck PASS done=4 garage=1 reverse=1 linked=1 t=777.7 exitWait=0.00 padWait=1.73
+RosterCheck PASS passed=31 required=31 frames=46661
+QueueStall id=283 foot=1 point=1 seconds=60 frame=50280 world=X=-13159.963 Y=15370.886 Z=190.000
+QueueCheck FAIL cars=71 visitors=4 carWait=35 car=83 footWait=92 person=283 frames=54000

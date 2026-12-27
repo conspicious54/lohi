@@ -1,0 +1,7 @@
+RavenDrive 8400 id=505 866.2m pos=132.4,138.4 next=0 speed=686.0 stop=0.0s flags=3 passes=7
+RavenDrive 8400 id=506 872.7m pos=273.2,140.5 next=2 speed=330.0 stop=0.0s flags=3 passes=8
+RavenDrive 8400 id=507 853.1m pos=227.7,135.6 next=15 speed=728.0 stop=0.0s flags=3 passes=8
+RavenDrive 8400 id=508 882.5m pos=-1.2,138.4 next=0 speed=749.0 stop=0.0s flags=3 passes=7
+RavenDrive 8400 id=509 925.8m pos=-56.7,140.4 next=27 speed=330.0 stop=0.0s flags=3 passes=8
+RavenDrive 8400 id=510 983.8m pos=-23.3,135.7 next=15 speed=437.8 stop=0.0s flags=3 passes=9
+RavenClearance 76.5 cm walks 3 3 3

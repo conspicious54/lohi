@@ -1,0 +1,58 @@
+{
+  "Arrival.hall": [
+    {
+      "section": 0,
+      "vertices": 2928,
+      "triangles": 976,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 0.0030239740371702144,
+      "min_xyz": [
+        88.52519,
+        322.44611,
+        -15.41
+      ],
+      "max_xyz": [
+        107.37666,
+        341.97637,
+        3.76
+      ]
+    },
+    {
+      "section": 1,
+      "vertices": 24228,
+      "triangles": 8076,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 6.863361391388132e-05,
+      "min_xyz": [
+        90.7053,
+        324.59533,
+        -13.39699
+      ],
+      "max_xyz": [
+        104.19502,
+        338.79477,
+        6.924
+      ]
+    },
+    {
+      "section": 2,
+      "vertices": 103599,
+      "triangles": 34533,
+      "degenerate": 0,
+      "opposed_normals": 8,
+      "min_area_m2": 5.042771759314023e-07,
+      "min_xyz": [
+        88.31659,
+        322.17387,
+        -14.512
+      ],
+      "max_xyz": [
+        107.06199,
+        341.32336,
+        11.44
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "flat": true,
+  "stair_probes": 2238,
+  "entries": [
+    {
+      "entry": "2220",
+      "probes": 558,
+      "max_step_m": 0.114,
+      "x": -356.612,
+      "first_y": -460.183,
+      "end_y": -458.34,
+      "landing_z": 0.362
+    },
+    {
+      "entry": "2232",
+      "probes": 600,
+      "max_step_m": 0.14133,
+      "x": -367.865,
+      "first_y": -460.21,
+      "end_y": -458.22499999999997,
+      "landing_z": 0.444
+    },
+    {
+      "entry": "2240",
+      "probes": 540,
+      "max_step_m": 0.112,
+      "x": -379.521,
+      "first_y": -459.15,
+      "end_y": -457.364,
+      "landing_z": 0.356
+    },
+    {
+      "entry": "2242",
+      "probes": 540,
+      "max_step_m": 0.112,
+      "x": -382.529,
+      "first_y": -458.116,
+      "end_y": -456.33,
+      "landing_z": 0.356
+    }
+  ]
+}

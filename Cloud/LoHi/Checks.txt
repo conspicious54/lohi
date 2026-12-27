@@ -1,0 +1,138 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.027s
+
+OK
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.102s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK
+5836800 combinations checked, 345600 choices varied, 277200 predicted stops retained when needed.
+Paired synthetic schedules: 24000 per policy, 1920000 arrivals per policy.
+Overlapping four-stop repeat windows: 24061 -> 16941. Same-side last reused: 379871 -> 379902. Retry counts: 6418 -> 6418.
+[
+  {
+    tie: 196.06942381906387,
+    west: -145.98393767113785,
+    axis: -146.85,
+    deckLength: 105,
+    stations: 295
+  },
+  {
+    stations: 72,
+    throat: -136.54999999999998,
+    join: [ -66, 486.962, -0.257 ]
+  },
+  {
+    girders: 8,
+    columns: 10,
+    main: [ 316, 345.74045, 376.4 ],
+    lights: 12,
+    westClearance: 3.130000000000001,
+    eastClearance: 3.4800000000000004
+  },
+  {
+    posts: 152,
+    railMetres: 485.4400000000002,
+    returns: 4,
+    fixtures: 4
+  }
+] [ 4077, 27329, 784, 22426 ]
+[
+  {
+    tie: 196.06942381906387,
+    west: -145.98393767113785,
+    axis: -146.85,
+    deckLength: 105,
+    stations: 295
+  },
+  {
+    stations: 72,
+    throat: -136.54999999999998,
+    join: [ -66, 486.962, -0.257 ]
+  },
+  {
+    girders: 8,
+    columns: 10,
+    main: [ 316, 345.74045, 376.4 ],
+    lights: 12,
+    westClearance: 3.130000000000001,
+    eastClearance: 3.4800000000000004
+  },
+  {
+    posts: 152,
+    railMetres: 485.4400000000002,
+    returns: 4,
+    fixtures: 4
+  }
+] [ 4077, 27329, 784, 22426 ]
+Reversed corner order, zero-based detail triangle IDs [7903, 8241, 8556, 8894, 11239, 11495, 11943, 12199]
+Original packed vertices, attributes and collision preserved
+[{"id":"2220","base":0,"groundRange":[0,0],"lo":[-365.053515625,-460.2425,-1.03],"hi":[-352.31046875,-447.8230078125,9.309175415039062],"triangles":[96,24,3852]},{"id":"2232","base":0,"groundRange":[0,0],"lo":[-373.8599609375,-460.4220703125,-1.03],"hi":[-366.3340625,-442.271015625,7.221932983398437],"triangles":[104,12,8068]},{"id":"pair","base":0,"groundRange":[0,0],"lo":[-387.135,-459.195,-1.03],"hi":[-374.915,-440.4919921875,9.8525],"triangles":[144,24,7088]}]
+{
+  "flat": true,
+  "stair_probes": 2238,
+  "entries": [
+    {
+      "entry": "2220",
+      "probes": 558,
+      "max_step_m": 0.114,
+      "x": -356.612,
+      "first_y": -460.183,
+      "end_y": -458.34,
+      "landing_z": 0.362
+    },
+    {
+      "entry": "2232",
+      "probes": 600,
+      "max_step_m": 0.14133,
+      "x": -367.865,
+      "first_y": -460.21,
+      "end_y": -458.22499999999997,
+      "landing_z": 0.444
+    },
+    {
+      "entry": "2240",
+      "probes": 540,
+      "max_step_m": 0.112,
+      "x": -379.521,
+      "first_y": -459.15,
+      "end_y": -457.364,
+      "landing_z": 0.356
+    },
+    {
+      "entry": "2242",
+      "probes": 540,
+      "max_step_m": 0.112,
+      "x": -382.529,
+      "first_y": -458.116,
+      "end_y": -456.33,
+      "landing_z": 0.356
+    }
+  ]
+}
+Maximum numerical residual from source XY and inverse Commons UV (m) 0.000706064030097528 0.001262607778508933
+Valid features Trails 596
+Valid features Land 121
+Valid features Parks 32
+Valid features Streets 1594
+Valid features Water 4
+Valid features Bridges 164
+Review points passed XY exclusion tests 1769
+Corridor [206664, 77735, 132565]
+Commons [1142166, 181925, 407398]
+Commons 30 m cluster Pine, Ponderosa 12182 22
+Commons 30 m cluster Cottonwood 12077 18
+Commons 30 m cluster Oak, Bur 11695 7
+Commons 30 m cluster Honey Locust 11675 7
+PASS
+Road.hall 55032c79effb645e6da10c114b6188411951999048cf34ff37f52183c66d321b
+Span.hall 7b2bccf50472ee76477c9fb34d267113d0f44e1b9887ef531a167eb9e19c4783
+ArrivalAligned.hall f7553d5206b0ed982ac20c809c0b266ad89f9ad8da6bb719c10b1a9087ffcfb8
+PASS cloud review. Unreal runtime tests require the complete project.

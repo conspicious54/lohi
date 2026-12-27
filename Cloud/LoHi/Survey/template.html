@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LoHi · South Platte field atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ee;color:#20382d;font:14px/1.45 system-ui,sans-serif;--edge:#d8dfd5}button,select,input{font:inherit;color:inherit;cursor:pointer;accent-color:#116b56}
+button,select,input[type=search]{background:#fff;border:1px solid #c7d1c8;padding:8px 11px;border-radius:7px;min-height:36px}
+button:hover,select:hover{background:#e3efe4}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #4b967d}
+h1,h2,h3,p{margin:0}h1{font-size:22px;letter-spacing:-.6px;line-height:1.15}h2{font-size:23px;letter-spacing:-.5px;line-height:1.25;margin:5px 0}
+small,.small{color:#607367;font-size:12px}.eyebrow{font-weight:750;letter-spacing:1.7px;font-size:10px;text-transform:uppercase;color:#42715d}
+header{display:flex;align-items:center;gap:16px;padding:0 22px;height:72px;background:#153f34;color:white}
+header .eyebrow{color:#9fe4bc}header span{border-left:1px solid #557869;padding-left:15px;color:#d4e8da}
+header button{margin-left:auto;background:#d9f19e;color:#173c2a;font-weight:650;border:0}
+main{display:grid;grid-template-columns:310px 1fr;height:calc(100dvh - 72px)}
+aside{padding:20px;background:#fbfbf6;border-right:1px solid var(--edge);overflow:auto}
+aside section{margin-bottom:18px;padding-bottom:15px;border-bottom:1px solid var(--edge)}
+aside section:last-child{border:none;padding:0;margin:0}
+input[type=search],select{display:block;width:100%;margin:7px 0 10px}
+.toggle{display:flex;align-items:center;gap:5px;margin:5px 0;font-size:13px;cursor:pointer}.toggle input{width:15px;height:15px;margin-left:0}
+#totals{display:flex;gap:19px;margin:12px 0 9px}#totals b{display:block;font-size:25px;font-variant-numeric:tabular-nums;line-height:1.15}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:9px 0 14px;font-size:12px}
+.dot{border-radius:50%;display:inline-block;width:10px;height:10px;margin-right:5px;border:1px solid #0002}
+#map{position:relative;min-height:0;overflow:hidden;background:#eeeae1}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;display:block}
+#zoom{position:absolute;top:16px;right:16px;display:grid;gap:6px}#zoom button{font-size:20px;font-weight:600;line-height:1;padding:9px;min-width:40px}
+#help{position:absolute;left:16px;bottom:14px;background:#fffe;color:#35473e;padding:8px 12px;border-radius:6px;box-shadow:0 2px 10px #31483a12;font-size:12px;pointer-events:none}
+#readout{position:absolute;left:16px;top:16px;padding:8px 11px;border-radius:6px;background:#163e34eb;color:#fff;font:12px monospace;pointer-events:none}
+#info{position:absolute;bottom:55px;left:16px;width:min(322px,calc(100% - 30px));background:#fffffa;padding:18px;border-radius:9px;border:1px solid #b8c9bf;box-shadow:0 8px 25px #26392836;font-size:13px}
+#info h2{font-size:20px}#close{position:absolute;right:8px;top:8px;border:none;background:transparent;padding:0;min-width:30px;min-height:28px;font-size:19px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 11px;margin:12px 0 5px;font-size:12px}dt{font-weight:550;color:#627262}dd{margin:0;overflow-wrap:anywhere}#info p{margin-top:7px}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}a{color:inherit}
+#label{font-size:12px;margin-top:7px}#sources a{display:block;margin:4px 0}
+#mobile{display:none}
+@media(max-width:730px){
+header{height:62px;padding:0 12px;gap:10px}header h1{font-size:16px}header span{display:none}header button{font-size:12px;padding:6px 9px}
+main{height:calc(100dvh - 62px);display:block;position:relative}aside{position:absolute;z-index:5;bottom:0;left:0;right:0;max-height:62%;padding:14px 18px;border-radius:16px 16px 0 0;box-shadow:0 -4px 25px #0002}
+aside.fold{display:none}#map{height:100%}#mobile{display:block;position:absolute;bottom:13px;left:13px;background:#173f32;color:white}
+#readout{top:10px;left:10px;font-size:10px;padding:7px}#zoom{right:10px;top:10px}
+#help{display:none}#info{bottom:60px;padding:14px;left:12px}#info h2{font-size:17px}
+#dismiss{float:right;display:block!important;padding:4px;min-height:26px;border:0;font-weight:650}
+}
+</style>
+<header><div><div class="eyebrow">LoHiAvanti &nbsp; / &nbsp; Denver</div><h1>South Platte field atlas</h1></div><span>Trees, ground cover &amp; paths</span><button id="download">Export view ↓</button></header>
+<main>
+<aside id="panel" class="fold">
+<section><button id="dismiss" style="display:none">Done</button>
+<label class="eyebrow" for="jump">Focus area</label>
+<select id="jump"><option>Commons Park</option><option>Confluence &amp; 15th</option><option>Cuernavaca</option><option>Fishback &amp; Centennial</option><option>Gates Crescent</option><option>LoHi core</option><option>Full survey</option></select>
+<div id="totals"><div><b id="seen">0</b><small>In view</small></div><div><b id="diversity">0</b><small>Tree labels</small></div><div><b id="screen">0</b><small>For review</small></div></div>
+<div class="small">Counts and CSV follow the visible map and filters. Locations are historical reference points.</div>
+</section>
+<section>
+<label class="eyebrow" for="search">Find a tree</label>
+<input id="search" type="search" placeholder="Species, site ID or park">
+<select id="filter" aria-label="Tree screening status"><option value="all">All qualifying records</option><option value="review">For review only</option><option value="hold">Held for conflicts</option><option value="none">Hide trees</option></select>
+<div class="legend" id="legend"></div>
+<label class="toggle"><input type="checkbox" id="commons">Tagged Commons Park only</label>
+<label class="toggle"><input type="checkbox" id="newer">Inventoried since 2020</label>
+<label class="toggle"><input type="checkbox" id="status">Color by screening result</label>
+</section>
+<section>
+<div class="eyebrow">Layers</div>
+<label class="toggle"><input type="checkbox" id="paths" checked>Trail widths and surfaces</label>
+<label class="toggle"><input type="checkbox" id="land" checked>2018 vegetation survey</label>
+<label class="toggle"><input type="checkbox" id="patch">Screened ground patches</label>
+<label class="toggle"><input type="checkbox" id="bridge">15th Street deck comparison</label>
+<div class="small" id="decknote" hidden>Rust shows the 105 m game deck. Navy traces Denver’s 61.57 m bridge footprint. Teal rings mark city path crossings. The game trails are offset.</div>
+<label class="toggle"><input type="checkbox" id="roads" checked>Street centerlines</label>
+<label class="toggle"><input type="checkbox" id="names" checked>Place names</label>
+<div class="small" id="label">Pale green shows parks. Darker fills indicate woodier cover. Gold outlines show ground patches when enabled. Dashed paths use an assumed width.</div>
+</section>
+<section class="small">Select a point, trail or habitat for details. XY and UV use project metres. No height or game clearance is implied.
+<details><summary>Methods and sources</summary><p>USGS water and Denver public GIS, archived 27 Dec 2026. Denver inventory dates vary widely. Records with dead, vacant or unresolved status are excluded. Review points pass conservative park, street, trail, spacing, water and condition screens. Check against game surfaces and existing assets before placement. See README for thresholds.</p><p id="sources"></p></details>
+</section>
+</aside>
+<div id="map"><canvas id="canvas" aria-label="Interactive district map. Drag to pan, wheel to zoom, tap points for site details."></canvas>
+<div id="readout">XY · metres</div>
+<div id="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset area" title="Recenter area">⌖</button></div>
+<div id="help">Drag to pan &nbsp; · &nbsp; Scroll or pinch to zoom &nbsp; · &nbsp; Select for details</div>
+<section id="info" hidden><button id="close" aria-label="Close selection">×</button><div id="record"></div></section>
+<button id="mobile">Layers &amp; areas</button>
+</div>
+</main>
+<script>
+const A=/*DATA*/;
+const $=id=>document.getElementById(id),c=$('canvas'),ctx=c.getContext('2d'),L=A.layers;
+const sites=A.rows.map(r=>Object.fromEntries(A.keys.map((k,i)=>[k,r[i]])));
+const palette={'Cottonwood':'#177476','Pine / spruce':'#1e4639','Oak':'#9a462b','Honey locust':'#ba7600','Other':'#627242'};
+const statuses={'For review':'#007762','Held':'#bc6540'};
+for(const s of sites){
+ s.family=s.species.startsWith('Cottonwood')?'Cottonwood':/^(Pine|Spruce)/.test(s.species)?'Pine / spruce':s.species.startsWith('Oak')?'Oak':s.species.startsWith('Honey Locust')?'Honey locust':'Other';
+ s.search=[s.site_id,s.species,s.botanical,s.location].join(' ').toLowerCase()
+}
+const fmt=i=>i.toLocaleString('en-US'),q=Math.SQRT1_2;
+const focus=[[358,345,515,675],[145,560,245,225],[745,-332,770,890],[-122,803,510,410],[-557,1455,690,850],[0,0,1430,1180],[(A.bounds[0]+A.bounds[2])/2,(A.bounds[1]+A.bounds[3])/2,A.bounds[2]-A.bounds[0],A.bounds[3]-A.bounds[1]]];
+let X,Y,Z,W,H,R,visible=[],marker,queued=false;
+function center(){
+ const [x,y,w,h]=focus[$('jump').selectedIndex];
+ X=x;Y=y;Z=Math.min(W/w,H/h)*.94;closeInfo();draw()
+}
+const mapPoint=(x,y)=>[(x-W/2)/Z+X,(y-H/2)/Z+Y],screenPoint=(x,y)=>[(x-X)*Z+W/2,(y-Y)*Z+H/2];
+function viewport(){return [...mapPoint(0,0),...mapPoint(W,H)]}
+function position(x,y){
+ const u=(x-.402-y+205.975)*q,v=(x-.402+y-205.975)*q;
+ $('readout').textContent='XY '+x.toFixed(1)+', '+y.toFixed(1)+'  /  UV '+u.toFixed(1)+', '+v.toFixed(1)
+}
+function resize(){
+ R=Math.min(2,window.devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*R;c.height=H*R;
+ if(!Z)center();else draw()
+}
+function trace([type,a]){
+ const path=new Path2D();
+ function line(p,ring=false){path.moveTo(...p[0]);for(let i=1;i<p.length;i++)path.lineTo(...p[i]);if(ring)path.closePath()}
+ function poly(p){for(const ring of p)line(ring,true)}
+ if(type==='Polygon')poly(a);else if(type==='MultiPolygon')a.forEach(poly);else if(type==='LineString')line(a);else a.forEach(p=>line(p))
+ return path
+}
+for(const layer of Object.values(L))for(const feature of layer)feature.path=trace(feature.geom);
+const ground=A.patches.map(a=>trace(['Polygon',a]));
+function habitat(p){return p.VEGCOV_TREE>=60?'#aec6a4':p.VEGCOV_SHRUB>=30?'#bed19f':p.DOMGRASS1==='Kentucky Bluegrass'?'#c3dab1':p.VEGCOV_GRASS>=60?'#d8deb3':'#dddbbc'}
+const labels=[[326,342,'Commons Park'],[95,645,'Confluence'],[749,-301,'Cuernavaca'],[-581,1385,'Gates Crescent'],[-212,792,'Fishback'],[-65,881,'Centennial'],[544,65,'Skate Park'],[-117,-13,'Hirshorn'],[265,-182,'Highland Gateway'],[-1116,1119,'Jefferson Park'],[-280,1209,'Elitch Gardens'],[355,912,'Speer Blvd'],[857,609,'Union Station'],[409,-221,'Community Plaza']];
+function selectVisible(){
+ const [x0,y0,x1,y1]=viewport(),term=$('search').value.trim().toLowerCase(),f=$('filter').value;
+ visible=sites.filter(s=>s.x>=x0&&s.y>=y0&&s.x<=x1&&s.y<=y1&&(f==='all'||s.screen===f)&&(!$('commons').checked||s.location==='Commons Park')&&(!$('newer').checked||s.inventory_date>='2020-01-01')&&s.search.includes(term));
+ $('seen').textContent=fmt(visible.length);$('diversity').textContent=fmt(new Set(visible.map(s=>s.species)).size);$('screen').textContent=fmt(visible.filter(s=>s.screen==='review').length);
+ $('download').disabled=!visible.length;
+}
+function legend(){
+ $('legend').innerHTML=Object.entries($('status').checked?statuses:palette).map(([k,v])=>'<span><i class="dot" style="background:'+v+'"></i>'+k+'</span>').join('')
+}
+function drawBridge(){
+ const {deck_xy:d,center_xy:t,intersections:r}=A.bridge;
+ const city=L.Bridges.find(f=>f.props.STRUCTURE_NUM===A.bridge.city_bridge.structure);
+ ctx.fillStyle='#353e8028';ctx.fill(city.path,'evenodd');
+ ctx.strokeStyle='#233a72';ctx.lineWidth=2.3/Z;ctx.stroke(city.path);
+ ctx.beginPath();ctx.moveTo(...d[0]);for(let i=1;i<4;i++)ctx.lineTo(...d[i]);ctx.closePath();
+ ctx.fillStyle='#ca5e2b29';ctx.fill();ctx.lineWidth=1.65/Z;ctx.strokeStyle='#ae4824';ctx.stroke();
+ ctx.beginPath();ctx.moveTo(...t[0]);ctx.lineTo(...t[1]);ctx.setLineDash([3,2]);ctx.lineWidth=1.6/Z;ctx.stroke();ctx.setLineDash([]);
+ for(const h of r){
+  ctx.beginPath();ctx.arc(...h.xy,6/Z,0,Math.PI*2);
+  ctx.strokeStyle='#fff';ctx.lineWidth=5/Z;ctx.stroke();ctx.strokeStyle='#105f63';ctx.lineWidth=2/Z;ctx.stroke();
+ }
+}
+function draw(){
+ queued=false;selectVisible();position(X,Y);
+ ctx.setTransform(R,0,0,R,0,0);ctx.clearRect(0,0,W,H);
+ ctx.save();ctx.translate(W/2,H/2);ctx.scale(Z,Z);ctx.translate(-X,-Y);
+ ctx.fillStyle='#f4f1e9';ctx.fillRect(A.bounds[0],A.bounds[1],A.bounds[2]-A.bounds[0],A.bounds[3]-A.bounds[1]);
+ ctx.lineCap='round';ctx.lineJoin='round';
+ for(const p of L.Parks){ctx.fillStyle='#dfe8d0';ctx.fill(p.path,'evenodd');ctx.strokeStyle='#9cb29e';ctx.lineWidth=.8/Z;ctx.stroke(p.path)}
+ if($('land').checked)for(const f of L.Land){ctx.fillStyle=habitat(f.props);ctx.fill(f.path,'evenodd')}
+ for(const w of L.Water){ctx.fillStyle='#81b7ca';ctx.fill(w.path,'evenodd');ctx.strokeStyle='#639cad';ctx.lineWidth=1/Z;ctx.stroke(w.path)}
+ if($('roads').checked)for(const f of L.Streets){ctx.strokeStyle='#d9d6cb';ctx.lineWidth=Math.max(1/Z,f.props.VOLCLASS==='ARTERIAL'?5:2);ctx.stroke(f.path)}
+ if($('paths').checked)for(const f of L.Trails){
+  const w=Math.max(1/Z,(f.props.WIDTH_FT||12)*.3048);
+  if(!f.props.WIDTH_FT)ctx.setLineDash([5,5]);
+  ctx.lineWidth=w+1.6/Z;ctx.strokeStyle='#988e77';ctx.stroke(f.path);
+  ctx.lineWidth=w;ctx.strokeStyle=f.props.SURFACE_TYPE==='Concrete'?'#fffcf2':'#e6c48e';ctx.stroke(f.path);ctx.setLineDash([])
+ }
+ if($('patch').checked)for(const p of ground){ctx.fillStyle='#e8ab182b';ctx.strokeStyle='#b88713';ctx.lineWidth=1.2/Z;ctx.fill(p,'evenodd');ctx.stroke(p)}
+ $('decknote').hidden=!$('bridge').checked;
+ if($('bridge').checked)drawBridge();
+ const byStatus=$('status').checked,rad=Math.min(6,Math.max(1.35,Z*1.95));
+ for(const s of visible){
+  ctx.fillStyle=byStatus?(s.screen==='review'?statuses['For review']:statuses.Held):palette[s.family];
+  ctx.beginPath();ctx.arc(s.x,s.y,rad/Z,0,2*Math.PI);ctx.fill();
+  if(rad>2.1){ctx.lineWidth=.7/Z;ctx.strokeStyle='#ffffec';ctx.stroke()}
+ }
+ ctx.restore();
+ if($('names').checked){
+  ctx.font='650 13px system-ui';ctx.textAlign='center';ctx.lineJoin='round';ctx.lineWidth=4;ctx.strokeStyle='#fffef0ef';ctx.fillStyle='#214d40';
+  for(const [x,y,n] of labels){if(Z<.5&&!['Commons Park','Cuernavaca','Gates Crescent','Jefferson Park'].includes(n))continue;let [a,b]=screenPoint(x,y);if(a<48||b<57||a>W-48||b>H-55)continue;ctx.strokeText(n,a,b);ctx.fillText(n,a,b)}
+ }
+ if(marker){
+  let [x,y]=screenPoint(...marker);ctx.beginPath();ctx.arc(x,y,11,0,2*Math.PI);ctx.strokeStyle='#fff';ctx.lineWidth=5;ctx.stroke();ctx.strokeStyle='#112f26';ctx.lineWidth=2.5;ctx.stroke()
+ }
+ const bar=[1,2,5,10,20,50,100,200,500,1000].filter(a=>a*Z<=Math.min(110,W*.28)).at(-1)||1;
+ ctx.font='600 12px system-ui';ctx.fillStyle='#fffef1ee';ctx.fillRect(W-bar*Z-32,H-50,bar*Z+22,40);
+ ctx.fillStyle='#243c31';ctx.textAlign='center';ctx.fillText(bar+' m',W-bar*Z/2-21,H-30);
+ ctx.fillRect(W-bar*Z-21,H-24,bar*Z,2.5);ctx.fillRect(W-22,H-29,2,7);ctx.fillRect(W-bar*Z-21,H-29,2,7);
+}
+function schedule(){if(!queued){requestAnimationFrame(draw);queued=true}}
+function zoom(f,x=W/2,y=H/2){
+ const [a,b]=mapPoint(x,y);Z=Math.min(38,Math.max(Math.min(W/3550,H/3800)*.75,Z*f));X=a-(x-W/2)/Z;Y=b-(y-H/2)/Z;schedule()
+}
+function closeInfo(){marker=null;$('info').hidden=true}
+function card(type,title,entries,note,x,y){
+ marker=[x,y];position(x,y);
+ const root=$('record');root.replaceChildren();
+ function add(tag,value,parent=root,style=''){const n=document.createElement(tag);n.textContent=value;n.className=style;parent.appendChild(n);return n}
+ add('div',type,root,'eyebrow');add('h2',title);
+ const dl=add('dl','');for(const [key,value] of entries)if(value!=null&&value!==''&&value!=='<Null>'){add('dt',key,dl);add('dd',value,dl)}
+ add('p',note,root,'small');$('info').hidden=false;draw();position(x,y)
+}
+function pick(a,b){
+ let [x,y]=mapPoint(a,b),distance=12/Z,hit;
+ for(const s of visible){const d=Math.hypot(s.x-x,s.y-y);if(d<distance){distance=d;hit=s}}
+ if(hit){
+  const s=hit;
+  return card('Site '+s.site_id+'  /  '+(s.screen==='review'?'For review':'Held'),s.species,[['Botanical',s.botanical],['Location',s.location],['Inventory',s.inventory_date],['Condition',s.condition],['Diameter class',s.diameter_class],['District XY',s.x+', '+s.y],['Commons UV',s.u+', '+s.v],['Flags',s.reasons.replaceAll('_',' ').replaceAll('|',', ')]],
+   s.screen==='review'?'Check game geometry, duplicate trunks and ground level before placement.':'Held by the 2D screen. Do not place automatically.',s.x,s.y)
+ }
+ ctx.save();ctx.resetTransform();
+ if($('paths').checked)for(const f of L.Trails){
+  const p=f.props;ctx.lineWidth=Math.max(9/Z,(p.WIDTH_FT||12)*.3048);
+  if(ctx.isPointInStroke(f.path,x,y)){
+   ctx.restore();return card('Path '+p.OBJECTID,p.TRAIL_NAME||p.LOCATION,[['Location',p.LOCATION],['Type',p.TYPE_CLASS],['Surface',p.SURFACE_TYPE],['Width',p.WIDTH_FT?p.WIDTH_FT+' ft / '+(p.WIDTH_FT*.3048).toFixed(2)+' m':'Unknown, drawn at 12 ft']], 'Denver trail alignment. Walkable surfaces in the game can be offset.',x,y)
+  }
+ }
+ if($('bridge').checked){
+  const b=A.bridge.city_bridge,g=L.Bridges.find(f=>f.props.STRUCTURE_NUM===b.structure);
+  if(ctx.isPointInPath(g.path,x,y,'evenodd')){
+   ctx.restore();return card(b.structure,'15th Street bridge',[['City length',b.length_m+' m'],['City width',b.width_m+' m'],['Year built',b.built],['Game length','105 m'],['Toward Platte','+'+b.west_extension+' m'],['Toward Raven','+'+b.east_extension+' m']], 'Extensions measured along the game axis against the GIS polygon. This view cannot show vertical clearance.',x,y)
+  }
+ }
+ if($('land').checked)for(const f of L.Land){
+  if(ctx.isPointInPath(f.path,x,y,'evenodd')){
+   const p=f.props;ctx.restore();return card('Habitat '+p.OBJECTID+'  /  '+p.Mapping_Yr,p.LOCATION,[['Tree',p.DOMTREE1],['Shrub',p.DOMSHRUB1],['Herb',p.DOMFORB1],['Grass',p.DOMGRASS1],['Bank',p.BANKMATERIAL],['Tree cover',p.VEGCOV_TREE==null?null:p.VEGCOV_TREE+'%'],['Grass cover',p.VEGCOV_GRASS==null?null:p.VEGCOV_GRASS+'%']], 'DPR landscape survey. Layers overlap vertically and cover values can sum above 100%.',x,y)
+  }
+ }
+ ctx.restore();closeInfo();draw();position(x,y)
+}
+const fingers=new Map();let start,moved,pinch;
+function touch(e){const rect=c.getBoundingClientRect();return [e.clientX-rect.left,e.clientY-rect.top]}
+function gesture(){const [[a,b],[x,y]]=[...fingers.values()];return [(x+a)/2,(y+b)/2,Math.hypot(x-a,y-b)]}
+c.onpointerdown=e=>{
+ c.setPointerCapture(e.pointerId);const pt=touch(e);fingers.set(e.pointerId,pt);
+ if(fingers.size===1){start=pt;moved=false}else if(fingers.size===2){moved=true;pinch=gesture()}
+};
+c.onpointermove=e=>{
+ const pt=touch(e);position(...mapPoint(...pt));if(!fingers.has(e.pointerId))return;
+ const old=fingers.get(e.pointerId);fingers.set(e.pointerId,pt);
+ if(fingers.size===1){
+  moved||=Math.hypot(pt[0]-start[0],pt[1]-start[1])>4;
+  if(moved){X-=(pt[0]-old[0])/Z;Y-=(pt[1]-old[1])/Z;schedule()}
+ } else if(fingers.size===2){
+  const next=gesture();zoom(next[2]/Math.max(1,pinch[2]),next[0],next[1]);pinch=next
+ }
+};
+c.onpointerup=e=>{fingers.delete(e.pointerId);if(!moved&&!fingers.size)pick(...touch(e))};
+c.onpointercancel=e=>fingers.delete(e.pointerId);
+c.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-Math.max(-220,Math.min(220,e.deltaY))*.003),...touch(e))},{passive:false});
+$('plus').onclick=()=>zoom(1.6);$('minus').onclick=()=>zoom(.625);$('reset').onclick=center;$('jump').onchange=()=>{$('bridge').checked=$('jump').selectedIndex===1;center()};
+for(const id of ['search','filter','paths','land','roads','patch','names','status','bridge','commons','newer'])$(id).oninput=()=>{closeInfo();legend();draw()};
+$('mobile').onclick=()=>$('panel').classList.remove('fold');$('dismiss').onclick=()=>$('panel').classList.add('fold');
+$('close').onclick=()=>{closeInfo();draw()};
+document.onkeydown=e=>{if(e.key==='Escape'){closeInfo();$('panel').classList.add('fold');draw()}};
+$('download').onclick=()=>{
+ const encode=r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',');
+ const blob=new Blob([[encode(A.keys),...visible.map(s=>encode(A.keys.map(k=>s[k])))].join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8;'});
+ const a=document.createElement('a');a.download='LoHi-Trees-'+visible.length+'.csv';a.href=URL.createObjectURL(blob);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+};
+A.sources.forEach((id,i)=>{const a=document.createElement('a');a.href='https://www.arcgis.com/home/item.html?id='+id;a.target='_blank';a.rel='noopener';a.textContent=['Denver tree inventory','Trails and sidewalks','DPR landscape survey','Park boundaries','Street centerlines','USGS hydrography','Denver bridge footprints'][i];$('sources').appendChild(a)});
+window.addEventListener('resize',resize);legend();resize();
+</script>
+</html>

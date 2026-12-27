@@ -1,0 +1,65 @@
+#pragma once
+#include "VisitPlan.h"
+
+// Sidewalk stops in world cm. The restaurant interior belongs to a
+// separate scene below the map. Use only the open end of the deck.
+namespace LoHiUmatilla {
+enum Stop {West29,Planters,Bend,Corner,Front,Alma,Shops,Count};
+struct Point {double X,Y;};
+inline Point Deck(double X,double Y){
+    constexpr double Yaw=45.19*3.141592653589793/180.;
+    const double C=std::cos(Yaw),S=std::sin(Yaw);
+    return {-20337+C*X-S*Y,22584+S*X+C*Y};
+}
+inline Point End(Stop Where){
+    switch(Where){
+    case West29:return {-22122,20710};
+    case Planters:return {-22122,22160};
+    case Bend:return {-22191,20519};
+    case Front:return {-20660,22480};
+    case Corner:return {-20816,22320};
+    case Alma:return Deck(55,-95);
+    default:return Deck(1530,-292);
+    }
+}
+template<class Add>
+void Route(Stop Where,Add Append){
+    if(Where>=Alma){
+        Append({-20718,21860});
+        Append(Deck(-428,-206));
+        if(Where==Alma){
+            Append(Deck(-116,-112));Append(Deck(-58,-95));
+        }else{
+            // The approach beyond the hydrant follows SocialWalk in reverse.
+            Append(Deck(-221,-319));Append(Deck(40,-379));
+            Append(Deck(480,-379));Append(Deck(680,-292));
+        }
+    }
+    Append(End(Where));
+}
+inline float Stay(Stop Here,unsigned Seed){
+    const unsigned R=LoHiVisit::Mix(Seed);
+    if(Here==Alma)return 34+R%21;
+    if(Here==Shops)return 23+R%23;
+    return Here==Planters?20+R%22:14+R%18;
+}
+// Prefer a different stop on each return to the block. A busy shop
+// can fall back to a pavement stop. No closed dining stop as fallback.
+template<class Open>
+int Choose(bool East,int Last,float Hour,unsigned Seed,Open Try){
+    const bool Lunch=(Hour>=11&&Hour<14)||(Hour>=17&&Hour<21);
+    const unsigned R=LoHiVisit::Mix(Seed);
+    const bool PreferDeck=R%100<(Lunch?78u:35u);
+    const Stop West[]={Bend,West29,Planters};
+    const int K=(R/100)%3;
+    const Stop Order[]={PreferDeck?Alma:Shops,PreferDeck?Shops:Alma,
+        R%2?Corner:Front,R%2?Front:Corner,West[K],West[(K+1)%3],West[(K+2)%3]};
+    for(int Pass=0;Pass<2;++Pass)for(Stop Goal:Order){
+        if((Goal>=Corner)!=East||(Goal==Last)!=(Pass==1))continue;
+        if(Goal==Alma&&(Hour<11||Hour>=22))continue;
+        if(Goal==Shops&&(Hour<8||Hour>=23))continue;
+        if(Try(Goal))return Goal;
+    }
+    return -1;
+}
+}

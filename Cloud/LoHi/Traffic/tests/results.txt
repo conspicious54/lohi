@@ -1,0 +1,3 @@
+5836800 combinations checked, 345600 choices varied, 277200 predicted stops retained when needed.
+Paired synthetic schedules: 24000 per policy, 1920000 arrivals per policy.
+Overlapping four-stop repeat windows: 24061 -> 16941. Same-side last reused: 379871 -> 379902. Retry counts: 6418 -> 6418.

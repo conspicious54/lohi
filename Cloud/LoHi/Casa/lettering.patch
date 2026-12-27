@@ -1,0 +1,27 @@
+--- a/Tools/CasaBonita/Arrival.mjs
++++ b/Tools/CasaBonita/Arrival.mjs
+@@ -50,7 +50,24 @@
+    if(Math.abs(area)>1e-6)ids.push(a,b,c)
+   }
+   g.setIndex(ids)
++  const dst=kit.batch(0),start=dst.p.length/3
+   emit(g.rotateZ(tilt).rotateY(PI),color,pos(x,y,z))
++  if(!bow)return
++  // Test only the new bowed letters after float32 centimetre packing.
++  // Coordinates in the batch are X,Z,Y. Normal and position use the
++  // same order, so a correctly oriented face has a positive dot.
++  const vec=(i,k)=>Math.fround(dst.p[3*i+k]*100)
++  for(let i=start;i<dst.p.length/3;i+=3){
++   const edge=j=>new T.Vector3(...[0,1,2].map(k=>vec(i+j,k)-vec(i,k)))
++   if(edge(1).cross(edge(2)).dot(new T.Vector3().fromArray(dst.n,3*i))>=0)continue
++   // Retain the entire glyph, including the narrow serif triangles.
++   for(const [attr,stride] of [[dst.p,3],[dst.n,3],[dst.uv,2],[dst.rgb,3]]){
++    for(let k=0;k<stride;k++){
++     const a=(i+1)*stride+k,b=a+stride
++     const tmp=attr[a];attr[a]=attr[b];attr[b]=tmp
++    }
++   }
++  }
+  }
+  // Same stair footprint and 9 cm rises as the old threshold. Door leaves
+  // swing into the room at V158. The full 3.47 m opening stays clear.

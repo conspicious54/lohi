@@ -1,0 +1,8 @@
+ThroughCheck PASS drivers=26 switches=21 arrived=16 repeats=3 seconds=177.4
+PatrolCheck PASS units=3 switches=6 arrivals=5 repeat=2 districts=5 t=290.1
+SidewalkCheck PASS changed=12 visitors=1 recrossed=1 seconds=307.1
+RiderRoutes PASS riders=5 switches=3 arrived=4 repeats=2 seconds=330.1
+VisitorCheck PASS done=4 garage=1 reverse=1 linked=1 t=782.6 exitWait=0.00 padWait=1.73
+RosterCheck PASS passed=31 required=31 frames=46953
+QueueCheck PASS cars=71 visitors=4 carWait=35 car=83 footWait=35 person=283 frames=54000
+Car, lot group and place by visitor {'285': [('71', 1, '1'), ('71', 2, '0'), ('71', 0, '3')], '286': [('72', 1, '2'), ('72', 1, '1'), ('72', 2, '2'), ('72', 2, '0')], '283': [('43', 0, '0'), ('43', 1, '1')], '284': [('44', 0, '2'), ('44', 0, '0'), ('44', 1, '1')]}

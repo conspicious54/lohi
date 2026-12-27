@@ -1,0 +1,33 @@
+[
+  {
+    "scene": "Bridge/Review.blend",
+    "glb": "Bridge/StreetData.glb",
+    "cameras": [
+      "River",
+      "WestTrail",
+      "EastTrail",
+      "Crossing",
+      "Structure"
+    ],
+    "glb_triangles_reloaded": 54616
+  },
+  {
+    "scene": "Casa/Arrival.blend",
+    "glb": "Casa/Arrival.glb",
+    "cameras": [
+      "Arrival",
+      "Clock",
+      "Fountain"
+    ],
+    "glb_triangles_reloaded": 43585
+  },
+  {
+    "scene": "Neighborhood/West34.blend",
+    "glb": "Neighborhood/West34.glb",
+    "cameras": [
+      "02. 2232 front porch",
+      "01. Street study"
+    ],
+    "glb_triangles_reloaded": 19412
+  }
+]

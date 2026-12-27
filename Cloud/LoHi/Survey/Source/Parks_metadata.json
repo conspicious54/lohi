@@ -1,0 +1,93 @@
+{
+  "id": "e752556524024fbfac700b35f33c0f2c",
+  "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_PARK_PARKLAND_A/FeatureServer",
+  "title": "Parks",
+  "licenseInfo": "USE CONSTRAINTS — The City and County of Denver is not responsible and shall not be liable to any user or recipient for damages of any kind arising out of the use of data or information provided by the City and County of Denver, including the installation of the data or information, its use, or the results obtained from its use. ANY DATA OR INFORMATION PROVIDED BY THE City and County of Denver IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, AND THE RECIPIENT HEREBY WAIVES ANY AND ALL SUCH WARRANTIES, INCLUDING, BUT NOT LIMITED TO, ANY WARANTY AS TO THE ACCURACY OR COMPLETENESS OF THE INFORMATION AND THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Data or information provided by the City and County of Denver shall be used and relied upon only at the user's sole risk, and the user agrees to indemnify and hold harmless the City and County of Denver, its officials, officers and employees from any liability arising out of the use, reproduction or dissemination of the data/information provided. NOT FOR ENGINEERING PURPOSES.",
+  "accessInformation": "The City and County of Denver",
+  "modified": 1798026859000,
+  "layer": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_PARK_PARKLAND_A/FeatureServer/87",
+  "queried": "2026-12-27T22:02:12.035937+00:00",
+  "bbox": [
+    -105.026,
+    39.738,
+    -104.988,
+    39.771
+  ],
+  "features": 34,
+  "domains": {
+    "PARK_CLASS": [
+      {
+        "name": "Athletic Complex",
+        "code": "Athletic Complex"
+      },
+      {
+        "name": "Community",
+        "code": "Community"
+      },
+      {
+        "name": "Golf",
+        "code": "Golf"
+      },
+      {
+        "name": "Greenway",
+        "code": "Greenway"
+      },
+      {
+        "name": "Grounds",
+        "code": "Grounds"
+      },
+      {
+        "name": "Median",
+        "code": "Median"
+      },
+      {
+        "name": "Mountain",
+        "code": "Mountain"
+      },
+      {
+        "name": "Neighborhood",
+        "code": "Neighborhood"
+      },
+      {
+        "name": "Parkway",
+        "code": "Parkway"
+      },
+      {
+        "name": "Pocket",
+        "code": "Pocket"
+      },
+      {
+        "name": "Recreation Center",
+        "code": "Recreation Center"
+      },
+      {
+        "name": "Regional",
+        "code": "Regional"
+      },
+      {
+        "name": "Right of Way",
+        "code": "Right of Way"
+      },
+      {
+        "name": "Special Use",
+        "code": "Special Use"
+      },
+      {
+        "name": "Trail",
+        "code": "Trail"
+      },
+      {
+        "name": "Undeveloped",
+        "code": "Undeveloped"
+      },
+      {
+        "name": "Open Space",
+        "code": "Open Space"
+      },
+      {
+        "name": "Linear",
+        "code": "Linear"
+      }
+    ]
+  }
+}

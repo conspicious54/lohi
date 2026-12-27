@@ -1,0 +1,18 @@
+{
+  "id": "3baa7e654681491e9612d7e398ad9915",
+  "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_BRIDGE_A/FeatureServer",
+  "title": "Denver Bridges and Retaining Walls",
+  "licenseInfo": "USE CONSTRAINTS — The City and County of Denver is not responsible and shall not be liable to any user or recipient for damages of any kind arising out of the use of data or information provided by the City and County of Denver, including the installation of the data or information, its use, or the results obtained from its use. ANY DATA OR INFORMATION PROVIDED BY THE City and County of Denver IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, AND THE RECIPIENT HEREBY WAIVES ANY AND ALL SUCH WARRANTIES, INCLUDING, BUT NOT LIMITED TO, ANY WARANTY AS TO THE ACCURACY OR COMPLETENESS OF THE INFORMATION AND THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Data or information provided by the City and County of Denver shall be used and relied upon only at the user's sole risk, and the user agrees to indemnify and hold harmless the City and County of Denver, its officials, officers and employees from any liability arising out of the use, reproduction or dissemination of the data/information provided. NOT FOR ENGINEERING PURPOSES.",
+  "accessInformation": "The City and County of Denver",
+  "modified": 1716922910000,
+  "layer": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_TRANS_BRIDGE_A/FeatureServer/129",
+  "queried": "2026-12-27T22:08:07.254001+00:00",
+  "bbox": [
+    -105.026,
+    39.738,
+    -104.988,
+    39.771
+  ],
+  "features": 164,
+  "domains": {}
+}

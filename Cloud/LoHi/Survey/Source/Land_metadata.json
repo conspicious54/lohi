@@ -1,0 +1,253 @@
+{
+  "id": "21e0b05bf43f4121a765cedf76a1d1bd",
+  "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_PARK_LANDSCAPETYPOLOGIES_A/FeatureServer",
+  "title": "DPR Landscape Typology",
+  "licenseInfo": "USE CONSTRAINTS — The City and County of Denver is not responsible and shall not be liable to any user or recipient for damages of any kind arising out of the use of data or information provided by the City and County of Denver, including the installation of the data or information, its use, or the results obtained from its use. ANY DATA OR INFORMATION PROVIDED BY THE City and County of Denver IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, AND THE RECIPIENT HEREBY WAIVES ANY AND ALL SUCH WARRANTIES, INCLUDING, BUT NOT LIMITED TO, ANY WARANTY AS TO THE ACCURACY OR COMPLETENESS OF THE INFORMATION AND THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Data or information provided by the City and County of Denver shall be used and relied upon only at the user's sole risk, and the user agrees to indemnify and hold harmless the City and County of Denver, its officials, officers and employees from any liability arising out of the use, reproduction or dissemination of the data/information provided. NOT FOR ENGINEERING PURPOSES.",
+  "accessInformation": "The City and County of Denver",
+  "modified": 1786124814000,
+  "layer": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_PARK_LANDSCAPETYPOLOGIES_A/FeatureServer/418",
+  "queried": "2026-12-27T22:02:12.782289+00:00",
+  "bbox": [
+    -105.026,
+    39.738,
+    -104.988,
+    39.771
+  ],
+  "features": 122,
+  "domains": {
+    "HAB_TYPE": [
+      {
+        "name": "Native short-grass prairie",
+        "code": "Native short-grass prairie"
+      },
+      {
+        "name": "Native mixed-grass prairie",
+        "code": "Native mixed-grass prairie"
+      },
+      {
+        "name": "Shrubs",
+        "code": "Shrubs"
+      },
+      {
+        "name": "Non-native herbaceous",
+        "code": "Non-native herbaceous"
+      }
+    ],
+    "IRRIGATION": [
+      {
+        "name": "Non-irrigated",
+        "code": "Non-irrigated"
+      },
+      {
+        "name": "Potable",
+        "code": "Irrigated Potable"
+      },
+      {
+        "name": "Non-potable",
+        "code": "Irrigated Non-potable"
+      },
+      {
+        "name": "NA",
+        "code": "NA"
+      }
+    ],
+    "DOMTREE1": [
+      {
+        "name": "Plains Cottonwood",
+        "code": "Plains Cottonwood"
+      },
+      {
+        "name": "Narrowleaf Cottonwood",
+        "code": "Narrowleaf Cottonwood"
+      },
+      {
+        "name": "Green Ash",
+        "code": "Green Ash"
+      },
+      {
+        "name": "Crack Willow",
+        "code": "Crack Willow"
+      },
+      {
+        "name": "Peachleaf Willow",
+        "code": "Peachleaf Willow"
+      },
+      {
+        "name": "Ponderosa Pine",
+        "code": "Ponderosa Pine"
+      },
+      {
+        "name": "Hackberry",
+        "code": "Hackberry"
+      },
+      {
+        "name": "Other",
+        "code": "Other"
+      }
+    ],
+    "DOMSHRUB1": [
+      {
+        "name": "Coyote Willow",
+        "code": "Coyote Willow"
+      },
+      {
+        "name": "Rubber Rabbitbrush",
+        "code": "Rubber Rabbitbrush"
+      },
+      {
+        "name": "Skunkbush Sumac",
+        "code": "Skunkbush Sumac"
+      },
+      {
+        "name": "Chokecherry",
+        "code": "Chokecherry"
+      },
+      {
+        "name": "American Plum",
+        "code": "American Plum"
+      },
+      {
+        "name": "Buckthorn",
+        "code": "Buckthorn"
+      },
+      {
+        "name": "Snowberry",
+        "code": "Snowberry"
+      },
+      {
+        "name": "Other",
+        "code": "Other"
+      }
+    ],
+    "DOMFORB1": [
+      {
+        "name": "Dandelion",
+        "code": "Dandelion"
+      },
+      {
+        "name": "Alfalfa",
+        "code": "Alfalfa"
+      },
+      {
+        "name": "Sweet Clover",
+        "code": "Sweet Clover"
+      },
+      {
+        "name": "Prickly Lettuce",
+        "code": "Prickly Lettuce"
+      },
+      {
+        "name": "Kochia",
+        "code": "Kochia"
+      },
+      {
+        "name": "Curly Dock",
+        "code": "Curly Dock"
+      },
+      {
+        "name": "Showy Milkweed",
+        "code": "Showy Milkweed"
+      },
+      {
+        "name": "Annual Sunflower",
+        "code": "Annual Sunflower"
+      },
+      {
+        "name": "Western Ragweed",
+        "code": "Western Ragweed"
+      },
+      {
+        "name": "Knotweed",
+        "code": "Knotweed"
+      },
+      {
+        "name": "Hairy False Goldenaster",
+        "code": "Hairy False Goldenaster"
+      },
+      {
+        "name": "Other",
+        "code": "Other"
+      }
+    ],
+    "DOMGRASS1": [
+      {
+        "name": "Smooth Brome",
+        "code": "Smooth Brome"
+      },
+      {
+        "name": "Western Wheatgrass",
+        "code": "Western Wheatgrass"
+      },
+      {
+        "name": "Blue Grama",
+        "code": "Blue Grama"
+      },
+      {
+        "name": "Crested Wheatgrass",
+        "code": "Crested Wheatgrass"
+      },
+      {
+        "name": "Bulrush",
+        "code": "Bulrush"
+      },
+      {
+        "name": "Reed Canarygrass",
+        "code": "Reed Canarygrass"
+      },
+      {
+        "name": "Switchgrass",
+        "code": "Switchgrass"
+      },
+      {
+        "name": "Intermediate Wheatgrass",
+        "code": "Intermediate Wheatgrass"
+      },
+      {
+        "name": "Slender Wheatgrass",
+        "code": "Slender Wheatgrass"
+      },
+      {
+        "name": "Kentucky Bluegrass",
+        "code": "Kentucky Bluegrass"
+      },
+      {
+        "name": "Other",
+        "code": "Other"
+      }
+    ],
+    "BANKMATERIAL": [
+      {
+        "name": "N/A",
+        "code": "N/A"
+      },
+      {
+        "name": "Bedrock",
+        "code": "Bedrock"
+      },
+      {
+        "name": "Boulders",
+        "code": "Boulders"
+      },
+      {
+        "name": "Riprap",
+        "code": "Riprap"
+      },
+      {
+        "name": "Gravel",
+        "code": "Gravel"
+      },
+      {
+        "name": "Sand",
+        "code": "Sand"
+      },
+      {
+        "name": "Silt/Clay",
+        "code": "Silt/Clay"
+      },
+      {
+        "name": "Concrete",
+        "code": "Concrete"
+      }
+    ]
+  }
+}

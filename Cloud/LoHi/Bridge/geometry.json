@@ -1,0 +1,78 @@
+{
+  "Road.hall": [
+    {
+      "section": 0,
+      "vertices": 12231,
+      "triangles": 4077,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 0.10104495198920999,
+      "min_xyz": [
+        29.60862,
+        441.6341,
+        -14.6261
+      ],
+      "max_xyz": [
+        301.60262,
+        656.50805,
+        -9.72
+      ]
+    }
+  ],
+  "Span.hall": [
+    {
+      "section": 0,
+      "vertices": 81987,
+      "triangles": 27329,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 0.00014923439025938,
+      "min_xyz": [
+        26.0979,
+        441.6341,
+        -22.76
+      ],
+      "max_xyz": [
+        308.67369,
+        660.01891,
+        -7.43599
+      ]
+    },
+    {
+      "section": 1,
+      "vertices": 2352,
+      "triangles": 784,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 0.0012171872204283004,
+      "min_xyz": [
+        71.46421,
+        484.71449,
+        -10.555
+      ],
+      "max_xyz": [
+        291.44385,
+        630.62574,
+        -6.97299
+      ]
+    },
+    {
+      "section": 2,
+      "vertices": 67278,
+      "triangles": 22426,
+      "degenerate": 0,
+      "opposed_normals": 0,
+      "min_area_m2": 1.0518460559518272e-07,
+      "min_xyz": [
+        28.57235,
+        441.93926,
+        -15.29808
+      ],
+      "max_xyz": [
+        308.67369,
+        659.76078,
+        -6.72999
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+YieldSummary hz=60 walks=20 stops=3 releases=3 passes=11 directions=1 early=0 overlap=0 waiting=0 {'491': ['0', '5', '1', '3', '2', '5', '1', '3', '2', '5'], '490': ['4', '2', '6', '0', '4', '2', '6', '0', '3', '1']}
