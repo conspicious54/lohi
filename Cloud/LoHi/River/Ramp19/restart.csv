@@ -1,0 +1,17 @@
+direction,du_m,dv_m,stride_m,arrival_inside,restart_inside,front_distance_m,center_distance_m,rear_distance_m
+west_to_east,0.0,0.0,0.001,True,True,0.0,0.0,0.539
+west_to_east,-0.12,-0.18,0.001,True,False,0.09624,0.179,0.71848
+west_to_east,0.0,0.0,0.03,True,True,0.0,0.0,0.51
+west_to_east,-0.12,-0.18,0.03,True,False,0.09497,0.15003,0.68951
+west_to_east,0.0,0.0,0.06,True,True,0.0,0.0,0.48
+west_to_east,-0.12,-0.18,0.06,True,False,0.09365,0.12006,0.65954
+west_to_east,0.0,0.0,0.12,True,True,0.0,0.0,0.42
+west_to_east,-0.12,-0.18,0.12,True,True,0.09102,0.06012,0.59959
+east_to_west,0.0,0.0,0.001,True,True,0.0,0.0,0.539
+east_to_west,0.18,0.12,0.001,True,False,0.10857,0.179,0.71888
+east_to_west,0.0,0.0,0.03,True,True,0.0,0.0,0.51
+east_to_west,0.18,0.12,0.03,True,False,0.10796,0.15001,0.68989
+east_to_west,0.0,0.0,0.06,True,True,0.0,0.0,0.48
+east_to_west,0.18,0.12,0.06,True,False,0.10733,0.12001,0.65989
+east_to_west,0.0,0.0,0.12,True,True,0.0,0.0,0.42
+east_to_west,0.18,0.12,0.12,True,True,0.10606,0.06003,0.59991
