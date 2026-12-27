@@ -15,15 +15,17 @@ jobs:
     timeout-minutes: 18
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 8
       matrix:
         include:
           - {part: bridge, revision: '83539c50e134e45477abb1b1c87faaaedf497466'}
-          - {part: casa, revision: '83539c50e134e45477abb1b1c87faaaedf497466'}
-          - {part: traffic, revision: '83539c50e134e45477abb1b1c87faaaedf497466'}
-          - {part: platte, revision: '4cfe5313bfbfe03a3f0f183cb83f01417e21930b'}
-          - {part: river, revision: '13b50a9d6eece3634bff240f371683a12efa3370'}
-          - {part: shotgun, revision: '08b4d89a4f5ca414011ffaa24d8216589e0aa421'}
+          - {part: casa, revision: '5a2e52d760eee8f18490b97b30e903a40b5fa0d5'}
+          - {part: shotgun, revision: '5a2e52d760eee8f18490b97b30e903a40b5fa0d5'}
+          - {part: bay, revision: '5a2e52d760eee8f18490b97b30e903a40b5fa0d5'}
+          - {part: platte, revision: '80d3e41b25aad89411acd6e44de8d75449b1a937'}
+          - {part: rei, revision: '80d3e41b25aad89411acd6e44de8d75449b1a937'}
+          - {part: traffic, revision: 'bb2f8bde4a544fe2166e3b98ec230343251ca4f8'}
+          - {part: river, revision: 'b57ef7d5332ad14c2ae656072c00782a46bc1704'}
     env:
       PART: ${{ matrix.part }}
       REVISION: ${{ matrix.revision }}
@@ -36,8 +38,10 @@ jobs:
           packages="git ca-certificates python3 python3-venv python3-numpy"
           case "$PART" in
             bridge|casa|shotgun) packages="$packages blender nodejs npm" ;;
-            platte) packages="$packages blender" ;;
-            traffic|river) packages="$packages g++" ;;
+            bay) packages="$packages blender nodejs" ;;
+            platte|rei) packages="$packages blender" ;;
+            river) packages="$packages g++ nodejs" ;;
+            traffic) packages="$packages g++" ;;
           esac
           apt-get install -y --no-install-recommends $packages
           python3 -m venv /tmp/py
