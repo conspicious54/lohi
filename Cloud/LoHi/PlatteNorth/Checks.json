@@ -1,0 +1,41 @@
+{
+  "buildings": 24,
+  "openings": 2,
+  "outline_area_m2": 38212.86,
+  "max_height_m": 48.1584,
+  "base_overlap_m2": 0,
+  "point_xy": [
+    444.531,
+    -28.536
+  ],
+  "point_uv": [
+    479.8709,
+    148.2223
+  ],
+  "axis_m": {
+    "Rockmont": 433.281,
+    "19th": 217.997,
+    "20th eastbound": 206.328,
+    "20th westbound": 203.261,
+    "Little Raven": 271.23
+  },
+  "spans": {
+    "394": {
+      "street": "19th",
+      "axis_in_outline_m": 71.438,
+      "inventory_length_m": 62.728
+    },
+    "148": {
+      "street": "20th eastbound",
+      "axis_in_outline_m": 82.109,
+      "inventory_length_m": 83.271
+    },
+    "247": {
+      "street": "20th westbound",
+      "axis_in_outline_m": 82.67,
+      "inventory_length_m": 83.271
+    }
+  },
+  "rockmont_in_structure_360_m": 34.363,
+  "review": "Separate Rockmont from 20th at bridge 360. No inferred lane transfers, heights or clearances for roads."
+}
