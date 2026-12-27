@@ -1,0 +1,330 @@
+{
+  "original": {
+    "trees": 271,
+    "triangles": 57736,
+    "forms": {},
+    "roots_checked": 0,
+    "low_hull_touches": 1,
+    "within_1m": [
+      "11914",
+      "11915",
+      "12272"
+    ],
+    "nearest": [
+      {
+        "id": "11914",
+        "path": 420,
+        "gap_m": 0.0,
+        "overhang": true
+      },
+      {
+        "id": "11915",
+        "path": 420,
+        "gap_m": 0.122,
+        "overhang": false
+      },
+      {
+        "id": "12272",
+        "path": 423,
+        "gap_m": 0.941,
+        "overhang": false
+      },
+      {
+        "id": "12214",
+        "path": 233,
+        "gap_m": 1.6,
+        "overhang": true
+      },
+      {
+        "id": "11692",
+        "path": 124,
+        "gap_m": 1.737,
+        "overhang": true
+      },
+      {
+        "id": "11894",
+        "path": 423,
+        "gap_m": 1.85,
+        "overhang": false
+      },
+      {
+        "id": "12230",
+        "path": 233,
+        "gap_m": 1.96,
+        "overhang": true
+      },
+      {
+        "id": "12231",
+        "path": 233,
+        "gap_m": 2.028,
+        "overhang": true
+      },
+      {
+        "id": "12134",
+        "path": 231,
+        "gap_m": 2.032,
+        "overhang": true
+      },
+      {
+        "id": "11972",
+        "path": 131,
+        "gap_m": 2.059,
+        "overhang": false
+      }
+    ],
+    "projected_overlaps": [
+      "11692",
+      "11768",
+      "11892",
+      "11900",
+      "11914",
+      "11921",
+      "11964",
+      "11988",
+      "11989",
+      "12107",
+      "12125",
+      "12130",
+      "12134",
+      "12135",
+      "12137",
+      "12138",
+      "12139",
+      "12140",
+      "12147",
+      "12155",
+      "12205",
+      "12210",
+      "12214",
+      "12227",
+      "12230",
+      "12231",
+      "12233",
+      "12234",
+      "12240",
+      "12264",
+      "314903"
+    ]
+  },
+  "first_pass": {
+    "trees": 271,
+    "triangles": 400972,
+    "forms": {
+      "broadleaf": 31,
+      "cottonwood": 22,
+      "fir": 6,
+      "gambel": 18,
+      "locust": 31,
+      "narrowleaf": 11,
+      "oak": 39,
+      "pinyon": 5,
+      "ponderosa": 99,
+      "spruce": 1,
+      "understory": 7,
+      "willow": 1
+    },
+    "roots_checked": 366,
+    "low_hull_touches": 1,
+    "within_1m": [
+      "11692",
+      "12140",
+      "12107",
+      "12214",
+      "11989",
+      "12134",
+      "11964",
+      "11915"
+    ],
+    "nearest": [
+      {
+        "id": "11692",
+        "path": 124,
+        "gap_m": 0.0,
+        "overhang": true
+      },
+      {
+        "id": "12140",
+        "path": 233,
+        "gap_m": 0.301,
+        "overhang": true
+      },
+      {
+        "id": "12107",
+        "path": 224,
+        "gap_m": 0.687,
+        "overhang": false
+      },
+      {
+        "id": "12214",
+        "path": 233,
+        "gap_m": 0.69,
+        "overhang": false
+      },
+      {
+        "id": "11989",
+        "path": 131,
+        "gap_m": 0.702,
+        "overhang": false
+      },
+      {
+        "id": "12134",
+        "path": 231,
+        "gap_m": 0.727,
+        "overhang": true
+      },
+      {
+        "id": "11964",
+        "path": 420,
+        "gap_m": 0.74,
+        "overhang": false
+      },
+      {
+        "id": "11915",
+        "path": 420,
+        "gap_m": 0.742,
+        "overhang": false
+      },
+      {
+        "id": "11926",
+        "path": 420,
+        "gap_m": 1.034,
+        "overhang": false
+      },
+      {
+        "id": "11892",
+        "path": 423,
+        "gap_m": 1.146,
+        "overhang": false
+      }
+    ],
+    "projected_overlaps": [
+      "11692",
+      "11740",
+      "11921",
+      "12125",
+      "12130",
+      "12134",
+      "12135",
+      "12138",
+      "12139",
+      "12140",
+      "12205",
+      "12207",
+      "12230",
+      "12231",
+      "12233",
+      "12234",
+      "12240",
+      "12269"
+    ]
+  },
+  "replacement": {
+    "trees": 271,
+    "triangles": 400972,
+    "forms": {
+      "broadleaf": 31,
+      "cottonwood": 22,
+      "fir": 6,
+      "gambel": 18,
+      "locust": 31,
+      "narrowleaf": 11,
+      "oak": 39,
+      "pinyon": 5,
+      "ponderosa": 99,
+      "spruce": 1,
+      "understory": 7,
+      "willow": 1
+    },
+    "roots_checked": 366,
+    "low_hull_touches": 0,
+    "within_1m": [
+      "12107",
+      "12214",
+      "11989",
+      "11964",
+      "11915"
+    ],
+    "nearest": [
+      {
+        "id": "12107",
+        "path": 224,
+        "gap_m": 0.687,
+        "overhang": false
+      },
+      {
+        "id": "12214",
+        "path": 233,
+        "gap_m": 0.69,
+        "overhang": false
+      },
+      {
+        "id": "11989",
+        "path": 131,
+        "gap_m": 0.702,
+        "overhang": false
+      },
+      {
+        "id": "11964",
+        "path": 420,
+        "gap_m": 0.74,
+        "overhang": false
+      },
+      {
+        "id": "11915",
+        "path": 420,
+        "gap_m": 0.742,
+        "overhang": false
+      },
+      {
+        "id": "11926",
+        "path": 420,
+        "gap_m": 1.034,
+        "overhang": false
+      },
+      {
+        "id": "11892",
+        "path": 423,
+        "gap_m": 1.146,
+        "overhang": false
+      },
+      {
+        "id": "12137",
+        "path": 231,
+        "gap_m": 1.21,
+        "overhang": false
+      },
+      {
+        "id": "12147",
+        "path": 233,
+        "gap_m": 1.254,
+        "overhang": false
+      },
+      {
+        "id": "12204",
+        "path": 420,
+        "gap_m": 1.294,
+        "overhang": false
+      }
+    ],
+    "projected_overlaps": [
+      "11692",
+      "11740",
+      "11921",
+      "12125",
+      "12130",
+      "12134",
+      "12135",
+      "12138",
+      "12139",
+      "12140",
+      "12205",
+      "12207",
+      "12230",
+      "12231",
+      "12233",
+      "12234",
+      "12240",
+      "12269"
+    ]
+  }
+}
