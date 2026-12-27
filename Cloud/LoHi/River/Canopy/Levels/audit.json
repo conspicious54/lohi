@@ -1,0 +1,185 @@
+{
+  "near": {
+    "triangles": 400972,
+    "materials": 60,
+    "primitives": 1355,
+    "sites": 271,
+    "roots": 366,
+    "low_touches": 0,
+    "within_1m": [
+      "12107",
+      "12214",
+      "11989",
+      "11964",
+      "11915"
+    ],
+    "nearest": {
+      "id": "12107",
+      "path": 224,
+      "gap_m": 0.687,
+      "overhang": false
+    },
+    "overhangs": [
+      "11692",
+      "11740",
+      "11921",
+      "12125",
+      "12130",
+      "12134",
+      "12135",
+      "12138",
+      "12139",
+      "12140",
+      "12205",
+      "12207",
+      "12230",
+      "12231",
+      "12233",
+      "12234",
+      "12240",
+      "12269"
+    ]
+  },
+  "middle": {
+    "triangles": 158780,
+    "materials": 1,
+    "primitives": 271,
+    "sites": 271,
+    "roots": 366,
+    "low_touches": 0,
+    "within_1m": [
+      "12107",
+      "12214",
+      "11989",
+      "11964",
+      "11915"
+    ],
+    "nearest": {
+      "id": "12107",
+      "path": 224,
+      "gap_m": 0.687,
+      "overhang": false
+    },
+    "overhangs": [
+      "11692",
+      "11740",
+      "11921",
+      "12125",
+      "12130",
+      "12134",
+      "12135",
+      "12138",
+      "12139",
+      "12140",
+      "12205",
+      "12207",
+      "12230",
+      "12231",
+      "12233",
+      "12234",
+      "12240",
+      "12269"
+    ],
+    "triangle_savings_pct": 60.4,
+    "silhouettes": {
+      "count": 1084,
+      "median": 0.9742,
+      "p05": 0.9551,
+      "worst": 0.9311,
+      "worst_site": "12246",
+      "form_means": {
+        "broadleaf": 0.9749,
+        "cottonwood": 0.9712,
+        "fir": 0.9598,
+        "gambel": 0.9773,
+        "locust": 0.9843,
+        "narrowleaf": 0.9564,
+        "oak": 0.9761,
+        "pinyon": 0.976,
+        "ponderosa": 0.9702,
+        "spruce": 0.9609,
+        "understory": 0.9767,
+        "willow": 0.9648
+      }
+    },
+    "largest_low_gap_decrease_m": 0.384,
+    "gap_site": "12131"
+  },
+  "far": {
+    "triangles": 47994,
+    "materials": 1,
+    "primitives": 271,
+    "sites": 271,
+    "roots": 366,
+    "low_touches": 0,
+    "within_1m": [
+      "12107",
+      "12214",
+      "11989",
+      "11964",
+      "11915"
+    ],
+    "nearest": {
+      "id": "12107",
+      "path": 224,
+      "gap_m": 0.687,
+      "overhang": false
+    },
+    "overhangs": [
+      "11692",
+      "11740",
+      "11921",
+      "12125",
+      "12130",
+      "12134",
+      "12135",
+      "12138",
+      "12139",
+      "12140",
+      "12205",
+      "12207",
+      "12230",
+      "12231",
+      "12234",
+      "12240",
+      "12269"
+    ],
+    "triangle_savings_pct": 88.03,
+    "silhouettes": {
+      "count": 1084,
+      "median": 0.9053,
+      "p05": 0.852,
+      "worst": 0.8112,
+      "worst_site": "12244",
+      "form_means": {
+        "broadleaf": 0.926,
+        "cottonwood": 0.9141,
+        "fir": 0.856,
+        "gambel": 0.9376,
+        "locust": 0.8916,
+        "narrowleaf": 0.8884,
+        "oak": 0.9332,
+        "pinyon": 0.9174,
+        "ponderosa": 0.8852,
+        "spruce": 0.8471,
+        "understory": 0.9312,
+        "willow": 0.9176
+      }
+    },
+    "largest_low_gap_decrease_m": 0.613,
+    "gap_site": "11760"
+  },
+  "view": {
+    "near_px": 450,
+    "middle_px": 180,
+    "candidates": {
+      "Far": 5,
+      "Middle": 13,
+      "Near": 8
+    },
+    "detailed_triangles": 38848,
+    "mixed_triangles": 20396,
+    "detailed_primitives": 130,
+    "mixed_primitives": 58
+  }
+}
