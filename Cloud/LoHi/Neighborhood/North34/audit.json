@@ -1,0 +1,91 @@
+{
+  "buildings": [
+    {
+      "id": 51673,
+      "area_m2": 235.628,
+      "height_m": 4.2672,
+      "ground_offset_m": 0.9144,
+      "corners": 18,
+      "triangles": 1060
+    },
+    {
+      "id": 51674,
+      "area_m2": 143.081,
+      "height_m": 8.5344,
+      "ground_offset_m": 0.9144,
+      "corners": 19,
+      "triangles": 1316
+    },
+    {
+      "id": 51895,
+      "area_m2": 147.359,
+      "height_m": 7.0104,
+      "ground_offset_m": 0.6096,
+      "corners": 16,
+      "triangles": 1404
+    },
+    {
+      "id": 51691,
+      "area_m2": 172.784,
+      "height_m": 11.2776,
+      "ground_offset_m": 0.6096,
+      "corners": 49,
+      "triangles": 3160
+    },
+    {
+      "id": 51684,
+      "area_m2": 130.997,
+      "height_m": 7.62,
+      "ground_offset_m": 0.3048,
+      "corners": 16,
+      "triangles": 1324
+    },
+    {
+      "id": 51903,
+      "area_m2": 273.015,
+      "height_m": 9.144,
+      "ground_offset_m": 0.0,
+      "corners": 22,
+      "triangles": 3340
+    },
+    {
+      "id": 51877,
+      "area_m2": 217.413,
+      "height_m": 9.144,
+      "ground_offset_m": -0.3048,
+      "corners": 26,
+      "triangles": 2640
+    },
+    {
+      "id": 51639,
+      "area_m2": 121.698,
+      "height_m": 6.7056,
+      "ground_offset_m": -0.3048,
+      "corners": 10,
+      "triangles": 1252
+    },
+    {
+      "id": 51977,
+      "area_m2": 522.537,
+      "height_m": 16.764,
+      "ground_offset_m": -0.9144,
+      "corners": 27,
+      "triangles": 6732
+    }
+  ],
+  "excluded_prior_ids": [
+    50629,
+    50689,
+    50691
+  ],
+  "footprint_area_m2": 1964.513,
+  "triangles": 22228,
+  "narrowest_gap_m": 0.261,
+  "closest_ids": [
+    51673,
+    51674
+  ],
+  "nearest_old_outline_m": 28.555,
+  "nearest_centerline_m": 9.687,
+  "nearest_tree_point_m": 3.993
+}
